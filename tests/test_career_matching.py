@@ -207,6 +207,93 @@ class CareerMatchingTests(unittest.TestCase):
         m=CareerMatcher(self.db,{'selections':['skill'],'related_experience_years_by_soc':{'A':10}},requirements=req)
         self.assertEqual(m.compare('B')['qualification_status'],'unknown')
 
+    def add_experience_fixture(self):
+        """A needs 4 years (median RW category 8); 11-1011.00 is a top executive needing 10."""
+        self.db.execute("INSERT INTO occupations VALUES ('11-1011.00','Chief Executives','Chief Executives',1,1)")
+        self.db.execute("INSERT INTO occupations VALUES ('D','No experience ratings','No experience ratings',1,1)")
+        self.db.execute("INSERT INTO scales VALUES ('RW','Related work experience',1,11)")
+        self.db.execute("INSERT INTO elements VALUES ('3.A.1','Related Work Experience',NULL,NULL)")
+        self.db.execute("INSERT INTO categories VALUES ('job_zones','job_zones','job_zones')")
+        self.db.execute("INSERT INTO categories VALUES ('training_experience','training_experience','training_experience')")
+        self.db.execute("INSERT INTO features VALUES ('element:3.A.1','training_experience','Related Work Experience','related work experience',NULL,'3.A.1',1,1)")
+        for zone in ('job_zone:3',):
+            self.db.execute('INSERT INTO features VALUES (?,?,?,?,NULL,NULL,1,1)',(zone,'job_zones',zone,zone))
+        rows=[('A','7',20),('A','8',40),('A','9',40),('11-1011.00','9',30),('11-1011.00','11',70)]
+        for index,(soc,category,value) in enumerate(rows,100):
+            self.db.execute("INSERT INTO occupation_ratings(soc_code,feature_id,scale_id,category_code,value,sheet_id,row_number) "
+                            "VALUES (?,'element:3.A.1','RW',?,?,1,?)",(soc,category,value,index))
+        self.db.execute("INSERT INTO occupation_ratings(soc_code,feature_id,scale_id,value,sheet_id,row_number) VALUES ('11-1011.00','skill','IM',5,1,200)")
+        self.db.execute("INSERT INTO occupation_ratings(soc_code,feature_id,scale_id,value,sheet_id,row_number) VALUES ('D','skill','IM',5,1,201)")
+        for soc,row in (('A',300),('D',301)):
+            self.db.execute("INSERT INTO occupation_features VALUES (?,'job_zone:3','job_zone',NULL,1,?)",(soc,row))
+
+    def experienced(self,jobs,**kwargs):
+        return CareerMatcher(self.db,{'selections':['skill'],'work_experience':jobs},**kwargs)
+
+    def test_experience_is_unassessed_without_years(self):
+        self.add_experience_fixture()
+        r=self.matcher(['skill']).compare('A')
+        self.assertEqual(r['experience']['status'],'unassessed')
+        self.assertEqual(r['experience']['typical_years'],4)
+        self.assertEqual(r['score'],r['skill_score'])
+        blank=self.experienced([{'years':None,'responsibility':'lead'}]).compare('A')
+        self.assertEqual(blank['experience']['status'],'unassessed')
+
+    def test_years_below_typical_experience_reduce_the_score(self):
+        self.add_experience_fixture()
+        short=self.experienced([{'years':2,'responsibility':'mid'}]).compare('A')
+        self.assertEqual(short['experience']['fit'],0.5)
+        self.assertEqual(short['experience']['multiplier'],0.75)
+        self.assertEqual(short['experience']['status'],'below_typical')
+        self.assertAlmostEqual(short['score'],short['skill_score']*0.75,places=3)
+        enough=self.experienced([{'years':3,'responsibility':'junior'},{'years':1.5,'responsibility':'mid'}]).compare('A')
+        self.assertEqual(enough['experience']['status'],'met')
+        self.assertEqual(enough['experience']['total_years'],4.5)
+        self.assertEqual(enough['score'],enough['skill_score'])
+
+    def test_executive_roles_count_lower_level_years_at_half_credit(self):
+        self.add_experience_fixture()
+        lead=self.experienced([{'years':4,'responsibility':'junior'},{'years':5,'responsibility':'lead'}]).compare('11-1011.00')
+        self.assertEqual(lead['experience']['responsibility_level'],'executive')
+        self.assertEqual(lead['experience']['typical_years'],10)
+        self.assertEqual(lead['experience']['qualifying_years'],4.5)
+        self.assertEqual(lead['experience']['multiplier'],0.725)
+        executive=self.experienced([{'years':10,'responsibility':'executive'}]).compare('11-1011.00')
+        self.assertEqual(executive['experience']['status'],'met')
+        # The same years fully qualify for a career without a leadership level.
+        self.assertEqual(self.experienced([{'years':4,'responsibility':'junior'}]).compare('A')['experience']['fit'],1)
+
+    def test_experience_moves_an_executive_below_a_better_fitting_career(self):
+        self.add_experience_fixture()
+        jobs=[{'years':4,'responsibility':'junior'},{'years':5,'responsibility':'lead'}]
+        without=[r['soc_code'] for r in self.matcher(['skill']).rank(5)['results']]
+        self.assertEqual(without[0],'11-1011.00')
+        ranked=[r['soc_code'] for r in self.experienced(jobs).rank(5)['results']]
+        self.assertEqual(ranked[0],'D')  # same skill score, but no executive-level years needed
+        self.assertLess(ranked.index('D'),ranked.index('11-1011.00'))
+        unadjusted=[r['soc_code'] for r in self.experienced(jobs,experience_share=0).rank(5)['results']]
+        self.assertEqual(unadjusted,without)
+
+    def test_target_specific_related_years_replace_the_work_history_estimate(self):
+        self.add_experience_fixture()
+        profile={'selections':['skill'],'work_experience':[{'years':20,'responsibility':'executive'}],
+                 'related_experience_years_by_soc':{'11-1011.00':2}}
+        r=CareerMatcher(self.db,profile).compare('11-1011.00')
+        self.assertEqual(r['experience']['qualifying_basis'],'user_report_for_target')
+        self.assertEqual(r['experience']['fit'],0.2)
+
+    def test_occupations_without_ratings_use_their_job_zone_median(self):
+        self.add_experience_fixture()
+        r=self.experienced([{'years':1,'responsibility':'mid'}]).compare('D')
+        self.assertEqual(r['experience']['typical_years'],4)
+        self.assertEqual(r['experience']['typical_years_basis'],'job_zone_median')
+        self.assertEqual(self.matcher(['skill']).compare('B')['experience']['typical_years'],None)
+
+    def test_invalid_work_experience_is_rejected(self):
+        for work in ['5',[5],[{'years':-1}],[{'years':float('nan')}],[{'years':3,'responsibility':'boss'}],[{'years':True}]]:
+            with self.assertRaises(ValueError):
+                CareerMatcher(self.db,{'selections':['skill'],'work_experience':work})
+
     def test_invalid_numeric_values_sources_and_unknown_ids_are_rejected(self):
         for profile in [{'selections':['missing']},{'selections':[{'feature_id':'skill','level':float('nan'),'scale_id':'LV'}]},
                         {'selections':[{'feature_id':'skill','priority':True}]}]:

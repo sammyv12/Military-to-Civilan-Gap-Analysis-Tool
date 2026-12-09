@@ -15,7 +15,7 @@ import re
 from .catalog import connect, pagination
 from .build_catalog import DEFAULT_DATABASE
 
-VERSION = 'career-matching-v3'
+VERSION = 'career-matching-v4'
 # Product hypotheses, not coefficients established by research.
 DEFAULT_WEIGHTS = {'skills':30, 'knowledge':20, 'activities':20, 'tools':10,
                    'interests':10, 'abilities':0}
@@ -35,6 +35,22 @@ COVERAGE_CATEGORIES = ('essential_skills','transferable_skills','knowledge','wor
 _TOTALS_CACHE = {}
 DEGREES = {'none':0, 'high_school':1, 'associates':2, 'bachelors':3,
            'masters':4, 'doctorate':5}
+
+# Years of related work experience (O*NET 31.0 Training and Experience, element
+# 3.A.1, scale RW). Each response category maps to the years at its lower bound,
+# so "Over 10 years" means at least 10.
+RW_CATEGORY_YEARS = {1:0, 2:0, 3:1/12, 4:0.25, 5:0.5, 6:1, 7:2, 8:4, 9:6, 10:8, 11:10}
+RELATED_EXPERIENCE_ELEMENT = 'element:3.A.1'
+# Responsibility levels recorded for each job, lowest to highest. "unknown" has no rank.
+RESPONSIBILITY_RANK = {'entry':0, 'junior':1, 'mid':2, 'senior':3, 'lead':4, 'manager':5, 'executive':6}
+# Years in a job below the responsibility level a career is built on (for example
+# team-lead years toward a chief executive role) count at this share. Product
+# hypothesis, like the weights.
+BELOW_LEVEL_CREDIT = 0.5
+# Share of the score an experience shortfall can remove: score * (1 - s*(1 - fit)),
+# where fit = min(1, qualifying years / typical years). 0 turns the adjustment off.
+DEFAULT_EXPERIENCE_SHARE = 0.5
+_EXPERIENCE_CACHE = {}
 
 
 def number(value, name, minimum=0, maximum=None):
@@ -88,7 +104,80 @@ def normalize_profile(db, profile):
         raise ValueError('Related experience must be entered separately for each target SOC')
     for value in experience.values():
         number(value,'related experience years')
+    work=profile.get('work_experience',[])
+    if not isinstance(work,list) or len(work)>50:
+        raise ValueError('work_experience must be a list of at most 50 jobs')
+    for job in work:
+        if not isinstance(job,dict):
+            raise ValueError('Each work_experience entry must be an object')
+        if job.get('years') is not None:
+            number(job['years'],'years in a job',0,70)
+        if job.get('responsibility') not in (None,'','unknown',*RESPONSIBILITY_RANK):
+            raise ValueError('Unrecognized responsibility level')
     return selections
+
+
+def required_responsibility(soc,title):
+    """The responsibility level a career is built on, from its SOC group.
+
+    Top executives (SOC 11-1000) need executive experience, other management
+    occupations (SOC 11) need manager experience, and first-line supervisors need
+    team-lead experience. Other careers accept years at any level.
+    """
+    if soc.startswith('11-1'):
+        return 'executive'
+    if soc.startswith('11-'):
+        return 'manager'
+    if title.startswith('First-Line Supervisors'):
+        return 'lead'
+    return None
+
+
+def typical_experience_years(db):
+    """Median years of related work experience O*NET respondents report per occupation.
+
+    Occupations without RW ratings use the median of their Job Zone. Returns
+    {soc: (years, basis)}; occupations with neither are left out.
+    """
+    path=next((row[2] for row in db.execute('PRAGMA database_list') if row[1]=='main'),'')
+    key=(path,Path(path).stat().st_mtime_ns) if path and Path(path).is_file() else None
+    if key in _EXPERIENCE_CACHE:
+        return _EXPERIENCE_CACHE[key]
+    distributions=defaultdict(dict)
+    for row in db.execute("SELECT soc_code,category_code,value FROM occupation_ratings "
+                          "WHERE feature_id=? AND scale_id='RW' AND COALESCE(recommend_suppress,'N')<>'Y'",
+                          (RELATED_EXPERIENCE_ELEMENT,)):
+        try:
+            category=int(row[1])
+        except (TypeError,ValueError):
+            continue
+        if category in RW_CATEGORY_YEARS and row[2] is not None:
+            distributions[row[0]][category]=row[2]
+    result={}
+    for soc,distribution in distributions.items():
+        total=sum(distribution.values())
+        if total<=0:
+            continue
+        running=0.0
+        for category in sorted(distribution):
+            running+=distribution[category]
+            if running>=total/2:
+                result[soc]=(RW_CATEGORY_YEARS[category],'onet_related_work_experience')
+                break
+    zones={row[0]:row[1] for row in db.execute(
+        "SELECT soc_code,feature_id FROM occupation_features WHERE relation='job_zone'")}
+    by_zone=defaultdict(list)
+    for soc,(years,_) in result.items():
+        if soc in zones:
+            by_zone[zones[soc]].append(years)
+    for soc,zone in zones.items():
+        if soc not in result and by_zone.get(zone):
+            values=sorted(by_zone[zone])
+            result[soc]=(values[(len(values)-1)//2],'job_zone_median')
+    if key is not None:
+        _EXPERIENCE_CACHE.clear()
+        _EXPERIENCE_CACHE[key]=result
+    return result
 
 
 def validate_requirements(db, requirements):
@@ -177,9 +266,12 @@ def nonblank(value, name):
 
 
 class CareerMatcher:
-    def __init__(self,db,profile,weights=None,requirements=None,coverage_share=DEFAULT_COVERAGE_SHARE):
+    def __init__(self,db,profile,weights=None,requirements=None,coverage_share=DEFAULT_COVERAGE_SHARE,
+                 experience_share=DEFAULT_EXPERIENCE_SHARE):
         self.db=db;self.profile=profile
         self.coverage_share=number(coverage_share,'coverage_share',0,1)
+        self.experience_share=number(experience_share,'experience_share',0,1)
+        self._typical_years=None
         self._importance_totals=None
         self.selections=normalize_profile(db,profile)
         self.weights=dict(DEFAULT_WEIGHTS)
@@ -251,6 +343,40 @@ class CareerMatcher:
                 _TOTALS_CACHE[key]=self._importance_totals
         return self._importance_totals
 
+    def experience(self,soc):
+        """Compare the user's years of work with the years the occupation typically needs.
+
+        Years in jobs at or above the occupation's responsibility level count in
+        full; years below it count at BELOW_LEVEL_CREDIT. Years the user entered
+        for this exact target (related_experience_years_by_soc) replace that
+        estimate. None for fit means experience is unassessed: no adjustment.
+        """
+        if self._typical_years is None:
+            self._typical_years=typical_experience_years(self.db)
+        required,basis=self._typical_years.get(soc,(None,None))
+        level=required_responsibility(soc,self.jobs[soc]['title'])
+        jobs=[j for j in self.profile.get('work_experience',[]) if j.get('years') is not None]
+        reported=self.profile.get('related_experience_years_by_soc',{}).get(soc)
+        if reported is not None:
+            qualifying,source=float(reported),'user_report_for_target'
+        elif jobs:
+            needed=RESPONSIBILITY_RANK.get(level)
+            qualifying=sum(j['years']*(1.0 if needed is None or RESPONSIBILITY_RANK.get(j.get('responsibility'),-1)>=needed
+                                       else BELOW_LEVEL_CREDIT) for j in jobs)
+            source='work_history'
+        else:
+            qualifying,source=None,None
+        if required is None or qualifying is None:
+            fit=None
+        else:
+            fit=1.0 if required<=0 else min(1.0,qualifying/required)
+        return {'typical_years':required,'typical_years_basis':basis,'responsibility_level':level,
+                'total_years':sum(j['years'] for j in jobs) if jobs else None,
+                'qualifying_years':None if qualifying is None else round(qualifying,4),
+                'qualifying_basis':source,'fit':None if fit is None else round(fit,4),
+                'status':'unassessed' if fit is None else 'met' if fit>=1 else 'below_typical',
+                'multiplier':1.0 if fit is None else round(1-self.experience_share*(1-fit),4)}
+
     def coverage(self,soc):
         """Importance-weighted share of the target's rated profile the user holds.
 
@@ -291,7 +417,9 @@ class CareerMatcher:
         coverage=self.coverage(soc)
         # An occupation without a rated profile earns no coverage credit, rather than
         # being ranked on relevance alone from a handful of unrated associations.
-        score=None if relevance is None else (1-self.coverage_share)*relevance+self.coverage_share*(coverage or 0)
+        skill_score=None if relevance is None else (1-self.coverage_share)*relevance+self.coverage_share*(coverage or 0)
+        experience=self.experience(soc)
+        score=None if skill_score is None else skill_score*experience['multiplier']
         for group in groups.values():
             group['effective_weight_pct']=100*group['weight']/denominator
             group['points']=group['score']*group['weight']/denominator
@@ -301,11 +429,13 @@ class CareerMatcher:
                 'score_kind':'relevance_and_coverage',
                 'relevance_score':round(relevance,4) if relevance is not None else None,
                 'coverage_pct':round(coverage,4) if coverage is not None else None,
-                'coverage_share':self.coverage_share,'groups':groups,
+                'coverage_share':self.coverage_share,
+                'skill_score':round(skill_score,4) if skill_score is not None else None,
+                'experience':experience,'experience_share':self.experience_share,'groups':groups,
                 'qualification_status':qualification_status(checks),'qualification_checks':checks,
                 'education_status':'assessed' if education and all(c['status']!='unknown' for c in education) else 'unassessed',
                 'features':features,'unscored_selections':[i['feature_id'] for i in self.selections.values() if i['group'] is None or self.weights.get(i['group'],0)==0],
-                'interpretation':'Experimental score blending selected-input relevance with coverage of the occupation\'s importance-rated skills, knowledge, and activities. Not a hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Effective weights and the coverage share are shown.'}
+                'interpretation':'Experimental score blending selected-input relevance with coverage of the occupation\'s importance-rated skills, knowledge, and activities, reduced when the years of work entered fall short of the related experience the occupation typically needs. Not a hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Effective weights, the coverage share, and the experience adjustment are shown.'}
         if include_gaps:
             result['assessment']=self.assessment(soc)
         return result
@@ -489,6 +619,8 @@ def main():
     parser.add_argument('--offset',type=int,default=0)
     parser.add_argument('--coverage-share',type=float,default=DEFAULT_COVERAGE_SHARE,
                         help='Share of the score from target coverage, 0 to 1 (default 0.5)')
+    parser.add_argument('--experience-share',type=float,default=DEFAULT_EXPERIENCE_SHARE,
+                        help='Largest share of the score an experience shortfall removes, 0 to 1 (default 0.5)')
     args=parser.parse_args()
     if args.listing and args.target:
         parser.error('Choose --listing for posting comparison or --target for occupation comparison')
@@ -496,7 +628,8 @@ def main():
         parser.error('Listing comparisons take their criteria and weights from the listing file')
     read=lambda path: json.loads(path.read_text(encoding='utf-8')) if path else None
     with connect(args.database) as db:
-        matcher=CareerMatcher(db,read(args.profile),read(args.weights),read(args.requirements),args.coverage_share)
+        matcher=CareerMatcher(db,read(args.profile),read(args.weights),read(args.requirements),args.coverage_share,
+                             args.experience_share)
         if args.listing:
             result=[matcher.compare_listing(read(path)) for path in args.listing]
         else:

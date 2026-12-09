@@ -64,6 +64,18 @@ assert.notEqual(profileStore.active, 'mine');
 assert.equal(roleSelections.size, 2, 'both jobs restored');
 assert.equal(mode, 'insights');
 assert.ok(profilePayload().selections.length > 30);
+// The stub select has no options, so only the inactive job keeps its responsibility here.
+assert.deepEqual(profilePayload().work_experience.map((job) => job.years), [4, 5], 'each job sends its years');
+assert.equal(profilePayload().work_experience[0].responsibility, 'junior');
+assert.equal($('role-years').value, 5, 'the active job shows its years');
+const ceo = {typical_years: 10, typical_years_basis: 'onet_related_work_experience', responsibility_level: 'executive',
+  qualifying_years: 4.5, qualifying_basis: 'work_history', status: 'below_typical', multiplier: 0.725};
+const note = experienceNote(ceo);
+for (const expected of ['at least 10 years', '4.5 years that count', 'below executive level count half', '27.5%']) {
+  assert.ok(note.includes(expected), 'experience note shows ' + expected);
+}
+assert.ok(experienceNote({...ceo, status: 'unassessed', qualifying_years: null}).includes('Add years'));
+assert.equal(experienceNote({status: 'unassessed', typical_years: null}), '');
 loadDemoProfile(demos.profiles[0]);
 loadDemoProfile(demos.profiles[2]);
 assert.equal(profileStore.profiles.length, 3, 'reloading a demo reuses its saved copy');

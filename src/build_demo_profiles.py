@@ -1,8 +1,8 @@
 """Build the fictional demo profiles that the app can load with one click.
 
 Each profile is assembled the same way the browser builds one: an MOS is chosen,
-its skills are attached through /api/skills/automatic, and a responsibility and
-pay grade are recorded. Certifications and qualifications are added on top.
+its skills are attached through /api/skills/automatic, and a responsibility, pay
+grade and years in the job are recorded. Certifications and qualifications are added on top.
 Each person also has a variant: the same military jobs, but with some suggested
 skills removed and others added by hand, plus different certifications, so the
 same background leads Discover to a different best-matching career.
@@ -33,7 +33,7 @@ PROFILES = [
         "degree": ("associates", "Information technology"),
         "credentials": ["certification:0642"],  # CompTIA Network+
         "jobs": [
-            {"branch": "Army", "code": "25B", "grade": "E6", "scope": "lead",
+            {"branch": "Army", "code": "25B", "grade": "E6", "scope": "lead", "years": 8,
              "credentials": ["certification:3497"],  # CompTIA Security+ (DoD 8140 requirement)
              "qualifications": ["Basic Leader Course", "Information System Security Officer (ISSO) appointment"]},
         ],
@@ -45,7 +45,7 @@ PROFILES = [
         "degree": ("high_school", None),
         "credentials": [],
         "jobs": [
-            {"branch": "Army", "code": "68W", "grade": "E5", "scope": "mid",
+            {"branch": "Army", "code": "68W", "grade": "E5", "scope": "mid", "years": 5,
              "credentials": ["certification:0291", "certification:8650"],  # NREMT EMT, BLS
              "qualifications": ["Tactical Combat Casualty Care (TCCC)", "Combat Lifesaver Course instructor"]},
         ],
@@ -57,10 +57,10 @@ PROFILES = [
         "degree": ("high_school", None),
         "credentials": ["certification:6505"],  # Certified Logistics Associate
         "jobs": [
-            {"branch": "Army", "code": "91B", "grade": "E4", "scope": "junior",
+            {"branch": "Army", "code": "91B", "grade": "E4", "scope": "junior", "years": 4,
              "credentials": ["certification:5234"],  # ASE A1 Engine Repair
              "qualifications": ["Wheeled Vehicle Recovery Operations"]},
-            {"branch": "Army", "code": "92Y", "grade": "E6", "scope": "lead",
+            {"branch": "Army", "code": "92Y", "grade": "E6", "scope": "lead", "years": 5,
              "credentials": [],
              "qualifications": ["Basic Leader Course", "Unit Supply Sergeant duty appointment"]},
         ],
@@ -195,7 +195,7 @@ def build_job(db, spec, key):
     selections += [added_skill(db, fid) for fid in spec.get("add", ())]
     context = json.dumps([code_id, spec["grade"], "mos", spec["scope"]], separators=(",", ":"))
     entry = {
-        "selections": as_map(selections), "scope": spec["scope"], "title": "", "roleId": "mos",
+        "selections": as_map(selections), "scope": spec["scope"], "years": spec["years"], "title": "", "roleId": "mos",
         "credentials": as_map(credential(db, fid) for fid in spec["credentials"]),
         "qualifications": as_map((str(uuid.uuid5(NAMESPACE, key + label)), {"label": label, "status": "self_reported"})
                                  for label in spec["qualifications"]),
@@ -218,7 +218,7 @@ def build_profile(db, spec, posting):
     level, field = spec["degree"]
     state = {
         "fields": {"name": spec["name"], "branch": job["branch"], "grade": job["grade"], "custom-title": "",
-                   "role-scope": job["scope"], "degree": level, "degree-field": field or "",
+                   "role-scope": job["scope"], "role-years": str(job["years"]), "degree": level, "degree-field": field or "",
                    "course-branch": job["branch"], "category": "all", "zip-code": ""},
         "manualSelections": as_map([]), "roleSelections": as_map(roles),
         "credentials": as_map(credential(db, fid) for fid in spec["credentials"]),
