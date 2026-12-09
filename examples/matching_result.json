@@ -1,0 +1,3675 @@
+{
+  "note": "Synthetic, sparse demonstration. Scores describe selected-input relevance.",
+  "discovery": {
+    "algorithm_version": "career-matching-v2",
+    "total": 911,
+    "limit": 10,
+    "offset": 0,
+    "has_more": true,
+    "results": [
+      {
+        "soc_code": "15-1299.04",
+        "title": "Penetration Testers",
+        "description": "Evaluate network system security by conducting simulated internal and external cyberattacks using adversary tools and techniques. Attempt to breach and exploit critical systems and gain access to sensitive information to assess system security.",
+        "algorithm_version": "career-matching-v2",
+        "score": 83.887,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 69.9029,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 29.958391123439664
+          },
+          "knowledge": {
+            "score": 88.75,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 25.357142857142858
+          },
+          "activities": {
+            "score": 100.0,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 28.571428571428573
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.72,
+            "level_adequacy": 0.970873786407767,
+            "level_assessed": true,
+            "target_level": 4.12,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.88,
+              "sheet_id": 44,
+              "row_number": 6124
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.04",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 4.12,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 6125
+            },
+            "contribution": 0.6990291262135923
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9875,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.55,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.95,
+              "sheet_id": 20,
+              "row_number": 8070
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.04",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.55,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 8071
+            },
+            "contribution": 0.9875
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.7875000000000001,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.2,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.15,
+              "sheet_id": 20,
+              "row_number": 8114
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.04",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 5.2,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 8115
+            },
+            "contribution": 0.7875000000000001
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 1,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.4,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 5.0,
+              "sheet_id": 45,
+              "row_number": 10044
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.04",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 6.4,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 10045
+            },
+            "contribution": 1.0
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 7.1047,
+          "alignment_among_assessed_pct": 99.4,
+          "documented_support_pct": 7.0621,
+          "confirmed_or_reported_gaps": [
+            {
+              "feature_id": "element:2.B.3.e",
+              "label": "Programming",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 6124,
+              "reason": "reported_level_below_target"
+            }
+          ],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 4.65,
+              "sheet_id": 45,
+              "row_number": 10052
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.6,
+              "sheet_id": 45,
+              "row_number": 10024
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.58,
+              "sheet_id": 45,
+              "row_number": 10006
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 4.55,
+              "sheet_id": 45,
+              "row_number": 10020
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.45,
+              "sheet_id": 45,
+              "row_number": 10028
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.42,
+              "sheet_id": 45,
+              "row_number": 10022
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.4,
+              "sheet_id": 45,
+              "row_number": 10018
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 4.38,
+              "sheet_id": 12,
+              "row_number": 2454
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.25,
+              "sheet_id": 45,
+              "row_number": 10026
+            },
+            {
+              "feature_id": "element:4.A.4.a.1",
+              "label": "Interpreting the Meaning of Information for Others",
+              "importance": 4.25,
+              "sheet_id": 45,
+              "row_number": 10054
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 4.2,
+              "sheet_id": 45,
+              "row_number": 10010
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.15,
+              "sheet_id": 45,
+              "row_number": 10056
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 4.05,
+              "sheet_id": 45,
+              "row_number": 10034
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2442
+            },
+            {
+              "feature_id": "element:2.A.1.c",
+              "label": "Writing",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2446
+            },
+            {
+              "feature_id": "element:2.C.3.b",
+              "label": "Engineering and Technology",
+              "importance": 3.95,
+              "sheet_id": 20,
+              "row_number": 8072
+            },
+            {
+              "feature_id": "element:4.A.4.a.3",
+              "label": "Communicating with People Outside the Organization",
+              "importance": 3.95,
+              "sheet_id": 45,
+              "row_number": 10058
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2444
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 6114
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 3.8,
+              "sheet_id": 20,
+              "row_number": 8100
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1241.00",
+        "title": "Computer Network Architects",
+        "description": "Design and implement computer and information networks, such as local area networks (LAN), wide area networks (WAN), intranets, extranets, and other data communications networks. Perform network modeling, analysis, and planning, including analysis of capacity needs for network infrastructures. May also design network and computer security measures. May research and recommend network and data communications hardware and software.",
+        "algorithm_version": "career-matching-v2",
+        "score": 82.3929,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 72.0,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 30.857142857142858
+          },
+          "knowledge": {
+            "score": 86.625,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 24.75
+          },
+          "activities": {
+            "score": 93.75,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 26.785714285714285
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.72,
+            "level_adequacy": 1,
+            "level_assessed": true,
+            "target_level": 3.62,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.88,
+              "sheet_id": 44,
+              "row_number": 5374
+            },
+            "level_source_reference": {
+              "soc_code": "15-1241.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 3.62,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5375
+            },
+            "contribution": 0.72
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9199999999999999,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.05,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.68,
+              "sheet_id": 20,
+              "row_number": 7080
+            },
+            "level_source_reference": {
+              "soc_code": "15-1241.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.05,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7081
+            },
+            "contribution": 0.9199999999999999
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.8125,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.0,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.25,
+              "sheet_id": 20,
+              "row_number": 7124
+            },
+            "level_source_reference": {
+              "soc_code": "15-1241.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 5.0,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7125
+            },
+            "contribution": 0.8125
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9375,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.8,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.75,
+              "sheet_id": 45,
+              "row_number": 8814
+            },
+            "level_source_reference": {
+              "soc_code": "15-1241.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 5.8,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 8815
+            },
+            "contribution": 0.9375
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.5921,
+          "alignment_among_assessed_pct": 100.0,
+          "documented_support_pct": 6.5921,
+          "confirmed_or_reported_gaps": [],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.4,
+              "sheet_id": 45,
+              "row_number": 8776
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.3,
+              "sheet_id": 45,
+              "row_number": 8798
+            },
+            {
+              "feature_id": "element:2.C.3.b",
+              "label": "Engineering and Technology",
+              "importance": 4.25,
+              "sheet_id": 20,
+              "row_number": 7082
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 4.15,
+              "sheet_id": 45,
+              "row_number": 8790
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 4.12,
+              "sheet_id": 12,
+              "row_number": 2154
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.05,
+              "sheet_id": 45,
+              "row_number": 8794
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2142
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.0,
+              "sheet_id": 45,
+              "row_number": 8826
+            },
+            {
+              "feature_id": "element:4.A.1.a.2",
+              "label": "Monitoring Processes, Materials, or Surroundings",
+              "importance": 3.95,
+              "sheet_id": 45,
+              "row_number": 8778
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.95,
+              "sheet_id": 45,
+              "row_number": 8780
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 3.9,
+              "sheet_id": 45,
+              "row_number": 8792
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.9,
+              "sheet_id": 45,
+              "row_number": 8822
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 5364
+            },
+            {
+              "feature_id": "element:2.B.4.h",
+              "label": "Systems Evaluation",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 5392
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 3.85,
+              "sheet_id": 45,
+              "row_number": 8788
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 3.8,
+              "sheet_id": 20,
+              "row_number": 7110
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2144
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 3.75,
+              "sheet_id": 44,
+              "row_number": 5388
+            },
+            {
+              "feature_id": "element:2.B.4.g",
+              "label": "Systems Analysis",
+              "importance": 3.75,
+              "sheet_id": 44,
+              "row_number": 5390
+            },
+            {
+              "feature_id": "element:2.A.1.c",
+              "label": "Writing",
+              "importance": 3.62,
+              "sheet_id": 12,
+              "row_number": 2146
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1251.00",
+        "title": "Computer Programmers",
+        "description": "Create, modify, and test the code and scripts that allow computer applications to run. Work from specifications drawn up by software and web developers or other individuals. May develop and write computer programs to store, locate, and retrieve specific documents, data, and information.",
+        "algorithm_version": "career-matching-v2",
+        "score": 79.969,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 76.8443,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 32.93325526932084
+          },
+          "knowledge": {
+            "score": 65.875,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 18.821428571428573
+          },
+          "activities": {
+            "score": 98.75,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 28.214285714285715
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9375,
+            "level_adequacy": 0.819672131147541,
+            "level_assessed": true,
+            "target_level": 4.88,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.75,
+              "sheet_id": 44,
+              "row_number": 5674
+            },
+            "level_source_reference": {
+              "soc_code": "15-1251.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 4.88,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5675
+            },
+            "contribution": 0.7684426229508197
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9675,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.16,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.87,
+              "sheet_id": 20,
+              "row_number": 7476
+            },
+            "level_source_reference": {
+              "soc_code": "15-1251.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.16,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7477
+            },
+            "contribution": 0.9675
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.35,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 2.07,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 2.4,
+              "sheet_id": 20,
+              "row_number": 7520
+            },
+            "level_source_reference": {
+              "soc_code": "15-1251.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 2.07,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7521
+            },
+            "contribution": 0.35
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9875,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.99,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.95,
+              "sheet_id": 45,
+              "row_number": 9306
+            },
+            "level_source_reference": {
+              "soc_code": "15-1251.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 5.99,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 9307
+            },
+            "contribution": 0.9875
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 7.2084,
+          "alignment_among_assessed_pct": 94.7862,
+          "documented_support_pct": 6.8325,
+          "confirmed_or_reported_gaps": [
+            {
+              "feature_id": "element:2.B.3.e",
+              "label": "Programming",
+              "importance": 4.75,
+              "sheet_id": 44,
+              "row_number": 5674,
+              "reason": "reported_level_below_target"
+            }
+          ],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.59,
+              "sheet_id": 45,
+              "row_number": 9280
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.52,
+              "sheet_id": 45,
+              "row_number": 9284
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.51,
+              "sheet_id": 45,
+              "row_number": 9268
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.45,
+              "sheet_id": 45,
+              "row_number": 9286
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.35,
+              "sheet_id": 45,
+              "row_number": 9288
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 4.22,
+              "sheet_id": 45,
+              "row_number": 9272
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.16,
+              "sheet_id": 45,
+              "row_number": 9290
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.13,
+              "sheet_id": 45,
+              "row_number": 9318
+            },
+            {
+              "feature_id": "element:4.A.1.b.3",
+              "label": "Estimating the Quantifiable Characteristics of Products, Events, or Information",
+              "importance": 3.88,
+              "sheet_id": 45,
+              "row_number": 9276
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.82,
+              "sheet_id": 45,
+              "row_number": 9314
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2264
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2274
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.75,
+              "sheet_id": 44,
+              "row_number": 5664
+            },
+            {
+              "feature_id": "element:4.A.2.b.4",
+              "label": "Developing Objectives and Strategies",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9292
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 3.59,
+              "sheet_id": 45,
+              "row_number": 9296
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 3.55,
+              "sheet_id": 45,
+              "row_number": 9282
+            },
+            {
+              "feature_id": "element:4.A.4.b.2",
+              "label": "Developing and Building Teams",
+              "importance": 3.55,
+              "sheet_id": 45,
+              "row_number": 9334
+            },
+            {
+              "feature_id": "element:2.C.4.a",
+              "label": "Mathematics",
+              "importance": 3.53,
+              "sheet_id": 20,
+              "row_number": 7486
+            },
+            {
+              "feature_id": "element:4.A.4.a.1",
+              "label": "Interpreting the Meaning of Information for Others",
+              "importance": 3.51,
+              "sheet_id": 45,
+              "row_number": 9316
+            },
+            {
+              "feature_id": "element:2.B.3.m",
+              "label": "Quality Control Analysis",
+              "importance": 3.5,
+              "sheet_id": 44,
+              "row_number": 5686
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1252.00",
+        "title": "Software Developers",
+        "description": "Research, design, and develop computer and network software or specialized utility programs. Analyze user needs and develop software solutions, applying principles and techniques of computer science, engineering, and mathematical analysis. Update software or enhance existing software capabilities. May work with computer hardware engineers to integrate hardware and software systems, and develop specifications and performance requirements. May maintain databases within an application area, working individually or coordinating database development as part of a team.",
+        "algorithm_version": "career-matching-v2",
+        "score": 77.1071,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 75.0,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 32.142857142857146
+          },
+          "knowledge": {
+            "score": 67.125,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 19.178571428571427
+          },
+          "activities": {
+            "score": 90.25,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 25.78571428571429
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.75,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": null,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.0,
+              "sheet_id": 44,
+              "row_number": 5724
+            },
+            "level_source_reference": null,
+            "contribution": 0.75
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9375,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.23,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.75,
+              "sheet_id": 20,
+              "row_number": 7542
+            },
+            "level_source_reference": {
+              "soc_code": "15-1252.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.23,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7543
+            },
+            "contribution": 0.9375
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.405,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 2.91,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 2.62,
+              "sheet_id": 20,
+              "row_number": 7586
+            },
+            "level_source_reference": {
+              "soc_code": "15-1252.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 2.91,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7587
+            },
+            "contribution": 0.405
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9025000000000001,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 4.92,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.61,
+              "sheet_id": 45,
+              "row_number": 9388
+            },
+            "level_source_reference": {
+              "soc_code": "15-1252.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 4.92,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 9389
+            },
+            "contribution": 0.9025000000000001
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 7.0013,
+          "alignment_among_assessed_pct": 100.0,
+          "documented_support_pct": 7.0013,
+          "confirmed_or_reported_gaps": [],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.38,
+              "sheet_id": 45,
+              "row_number": 9362
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.34,
+              "sheet_id": 45,
+              "row_number": 9368
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.33,
+              "sheet_id": 45,
+              "row_number": 9370
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.23,
+              "sheet_id": 45,
+              "row_number": 9400
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.2,
+              "sheet_id": 45,
+              "row_number": 9366
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.1,
+              "sheet_id": 45,
+              "row_number": 9372
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 4.06,
+              "sheet_id": 45,
+              "row_number": 9378
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.04,
+              "sheet_id": 45,
+              "row_number": 9350
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 3.94,
+              "sheet_id": 45,
+              "row_number": 9364
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2294
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.78,
+              "sheet_id": 45,
+              "row_number": 9396
+            },
+            {
+              "feature_id": "element:4.A.2.b.4",
+              "label": "Developing Objectives and Strategies",
+              "importance": 3.76,
+              "sheet_id": 45,
+              "row_number": 9374
+            },
+            {
+              "feature_id": "element:4.A.1.a.2",
+              "label": "Monitoring Processes, Materials, or Surroundings",
+              "importance": 3.7,
+              "sheet_id": 45,
+              "row_number": 9352
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.66,
+              "sheet_id": 45,
+              "row_number": 9354
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5738
+            },
+            {
+              "feature_id": "element:4.A.4.a.1",
+              "label": "Interpreting the Meaning of Information for Others",
+              "importance": 3.61,
+              "sheet_id": 45,
+              "row_number": 9398
+            },
+            {
+              "feature_id": "element:2.C.4.a",
+              "label": "Mathematics",
+              "importance": 3.57,
+              "sheet_id": 20,
+              "row_number": 7552
+            },
+            {
+              "feature_id": "element:2.C.1.e",
+              "label": "Customer and Personal Service",
+              "importance": 3.56,
+              "sheet_id": 20,
+              "row_number": 7534
+            },
+            {
+              "feature_id": "element:4.A.4.a.4",
+              "label": "Establishing and Maintaining Interpersonal Relationships",
+              "importance": 3.54,
+              "sheet_id": 45,
+              "row_number": 9404
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.5,
+              "sheet_id": 12,
+              "row_number": 2282
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1254.00",
+        "title": "Web Developers",
+        "description": "Develop and implement websites, web applications, application databases, and interactive web interfaces. Evaluate code to ensure that it is properly structured, meets industry standards, and is compatible with browsers and devices. Optimize website performance, scalability, and server-side code and processes. May develop website infrastructure and integrate websites with other computer applications.",
+        "algorithm_version": "career-matching-v2",
+        "score": 76.4622,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 73.4118,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 31.462184873949575
+          },
+          "knowledge": {
+            "score": 60.5,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 17.285714285714285
+          },
+          "activities": {
+            "score": 97.0,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 27.714285714285715
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.78,
+            "level_adequacy": 0.9411764705882353,
+            "level_assessed": true,
+            "target_level": 4.25,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.12,
+              "sheet_id": 44,
+              "row_number": 5824
+            },
+            "level_source_reference": {
+              "soc_code": "15-1254.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 4.25,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5825
+            },
+            "contribution": 0.7341176470588235
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.845,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.75,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.38,
+              "sheet_id": 20,
+              "row_number": 7674
+            },
+            "level_source_reference": {
+              "soc_code": "15-1254.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 5.75,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7675
+            },
+            "contribution": 0.845
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.365,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 2.12,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 2.46,
+              "sheet_id": 20,
+              "row_number": 7718
+            },
+            "level_source_reference": {
+              "soc_code": "15-1254.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 2.12,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7719
+            },
+            "contribution": 0.365
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.97,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 4.79,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.88,
+              "sheet_id": 45,
+              "row_number": 9552
+            },
+            "level_source_reference": {
+              "soc_code": "15-1254.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 4.79,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 9553
+            },
+            "contribution": 0.97
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.9533,
+          "alignment_among_assessed_pct": 98.4499,
+          "documented_support_pct": 6.8455,
+          "confirmed_or_reported_gaps": [
+            {
+              "feature_id": "element:2.B.3.e",
+              "label": "Programming",
+              "importance": 4.12,
+              "sheet_id": 44,
+              "row_number": 5824,
+              "reason": "reported_level_below_target"
+            }
+          ],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.48,
+              "sheet_id": 45,
+              "row_number": 9514
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.38,
+              "sheet_id": 45,
+              "row_number": 9534
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.29,
+              "sheet_id": 45,
+              "row_number": 9536
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.25,
+              "sheet_id": 45,
+              "row_number": 9532
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.13,
+              "sheet_id": 45,
+              "row_number": 9526
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 3.91,
+              "sheet_id": 45,
+              "row_number": 9542
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 3.88,
+              "sheet_id": 45,
+              "row_number": 9564
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2334
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.67,
+              "sheet_id": 45,
+              "row_number": 9518
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.62,
+              "sheet_id": 12,
+              "row_number": 2322
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5814
+            },
+            {
+              "feature_id": "element:2.B.3.a",
+              "label": "Operations Analysis",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5816
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 3.54,
+              "sheet_id": 20,
+              "row_number": 7704
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 3.54,
+              "sheet_id": 45,
+              "row_number": 9530
+            },
+            {
+              "feature_id": "element:4.A.4.a.4",
+              "label": "Establishing and Maintaining Interpersonal Relationships",
+              "importance": 3.54,
+              "sheet_id": 45,
+              "row_number": 9568
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.5,
+              "sheet_id": 12,
+              "row_number": 2324
+            },
+            {
+              "feature_id": "element:2.A.2.b",
+              "label": "Active Learning",
+              "importance": 3.5,
+              "sheet_id": 12,
+              "row_number": 2336
+            },
+            {
+              "feature_id": "element:4.A.2.b.5",
+              "label": "Scheduling Work and Activities",
+              "importance": 3.46,
+              "sheet_id": 45,
+              "row_number": 9540
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.46,
+              "sheet_id": 45,
+              "row_number": 9560
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 3.38,
+              "sheet_id": 44,
+              "row_number": 5838
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1244.00",
+        "title": "Network and Computer Systems Administrators",
+        "description": "Install, configure, and maintain an organization's local area network (LAN), wide area network (WAN), data communications network, operating systems, and physical and virtual servers. Perform system monitoring and verify the integrity and availability of hardware, network, and server resources and systems. Review system and application logs and verify completion of scheduled jobs, including system backups. Analyze network and server resource consumption and control user access. Install and upgrade software and maintain software licenses. May assist in network modeling, analysis, planning, and coordination between network and data communications hardware and software.",
+        "algorithm_version": "career-matching-v2",
+        "score": 76.2857,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 62.5,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 26.785714285714285
+          },
+          "knowledge": {
+            "score": 77.5,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 22.14285714285714
+          },
+          "activities": {
+            "score": 95.75,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 27.357142857142858
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.625,
+            "level_adequacy": 1,
+            "level_assessed": true,
+            "target_level": 3.75,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.5,
+              "sheet_id": 44,
+              "row_number": 5624
+            },
+            "level_source_reference": {
+              "soc_code": "15-1244.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 3.75,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5625
+            },
+            "contribution": 0.625
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9075,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.76,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.63,
+              "sheet_id": 20,
+              "row_number": 7410
+            },
+            "level_source_reference": {
+              "soc_code": "15-1244.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 5.76,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7411
+            },
+            "contribution": 0.9075
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.6425,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 4.45,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.57,
+              "sheet_id": 20,
+              "row_number": 7454
+            },
+            "level_source_reference": {
+              "soc_code": "15-1244.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 4.45,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7455
+            },
+            "contribution": 0.6425
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9575,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.3,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.83,
+              "sheet_id": 45,
+              "row_number": 9224
+            },
+            "level_source_reference": {
+              "soc_code": "15-1244.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 6.3,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 9225
+            },
+            "contribution": 0.9575
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.7034,
+          "alignment_among_assessed_pct": 100.0,
+          "documented_support_pct": 6.7034,
+          "confirmed_or_reported_gaps": [],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.23,
+              "sheet_id": 45,
+              "row_number": 9186
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.2,
+              "sheet_id": 45,
+              "row_number": 9204
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.1,
+              "sheet_id": 45,
+              "row_number": 9202
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.1,
+              "sheet_id": 45,
+              "row_number": 9208
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.03,
+              "sheet_id": 45,
+              "row_number": 9198
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2244
+            },
+            {
+              "feature_id": "element:2.B.3.k",
+              "label": "Troubleshooting",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5632
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5638
+            },
+            {
+              "feature_id": "element:2.B.4.g",
+              "label": "Systems Analysis",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5640
+            },
+            {
+              "feature_id": "element:2.B.4.h",
+              "label": "Systems Evaluation",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5642
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 4.0,
+              "sheet_id": 45,
+              "row_number": 9232
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 3.9,
+              "sheet_id": 45,
+              "row_number": 9200
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 3.9,
+              "sheet_id": 45,
+              "row_number": 9236
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2242
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2254
+            },
+            {
+              "feature_id": "element:2.A.2.d",
+              "label": "Monitoring",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2260
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 5614
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.7,
+              "sheet_id": 45,
+              "row_number": 9190
+            },
+            {
+              "feature_id": "element:4.A.1.a.2",
+              "label": "Monitoring Processes, Materials, or Surroundings",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9188
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9206
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1299.08",
+        "title": "Computer Systems Engineers/Architects",
+        "description": "Design and develop solutions to complex applications problems, system administration issues, or network concerns. Perform systems management and integration functions.",
+        "algorithm_version": "career-matching-v2",
+        "score": 75.9958,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 58.8235,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 25.210084033613445
+          },
+          "knowledge": {
+            "score": 85.75,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 24.5
+          },
+          "activities": {
+            "score": 92.0,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 26.285714285714285
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.625,
+            "level_adequacy": 0.9411764705882353,
+            "level_assessed": true,
+            "target_level": 4.25,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.5,
+              "sheet_id": 44,
+              "row_number": 6324
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.08",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 4.25,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 6325
+            },
+            "contribution": 0.5882352941176471
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9775,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.32,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.91,
+              "sheet_id": 20,
+              "row_number": 8334
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.08",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.32,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 8335
+            },
+            "contribution": 0.9775
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.7375,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 4.41,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.95,
+              "sheet_id": 20,
+              "row_number": 8378
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.08",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 4.41,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 8379
+            },
+            "contribution": 0.7375
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9199999999999999,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.77,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.68,
+              "sheet_id": 45,
+              "row_number": 10372
+            },
+            "level_source_reference": {
+              "soc_code": "15-1299.08",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 5.77,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 10373
+            },
+            "contribution": 0.9199999999999999
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.3887,
+          "alignment_among_assessed_pct": 98.8722,
+          "documented_support_pct": 6.3167,
+          "confirmed_or_reported_gaps": [
+            {
+              "feature_id": "element:2.B.3.e",
+              "label": "Programming",
+              "importance": 3.5,
+              "sheet_id": 44,
+              "row_number": 6324,
+              "reason": "reported_level_below_target"
+            }
+          ],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.45,
+              "sheet_id": 45,
+              "row_number": 10352
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.41,
+              "sheet_id": 45,
+              "row_number": 10334
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 4.09,
+              "sheet_id": 20,
+              "row_number": 8364
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.05,
+              "sheet_id": 45,
+              "row_number": 10346
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.05,
+              "sheet_id": 45,
+              "row_number": 10356
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2522
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2524
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2534
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 4.0,
+              "sheet_id": 45,
+              "row_number": 10362
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.0,
+              "sheet_id": 45,
+              "row_number": 10384
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.95,
+              "sheet_id": 45,
+              "row_number": 10338
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 3.91,
+              "sheet_id": 45,
+              "row_number": 10348
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.9,
+              "sheet_id": 45,
+              "row_number": 10380
+            },
+            {
+              "feature_id": "element:2.A.1.c",
+              "label": "Writing",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2526
+            },
+            {
+              "feature_id": "element:2.A.1.d",
+              "label": "Speaking",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2528
+            },
+            {
+              "feature_id": "element:2.B.4.g",
+              "label": "Systems Analysis",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 6340
+            },
+            {
+              "feature_id": "element:2.B.4.h",
+              "label": "Systems Evaluation",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 6342
+            },
+            {
+              "feature_id": "element:2.C.1.e",
+              "label": "Customer and Personal Service",
+              "importance": 3.86,
+              "sheet_id": 20,
+              "row_number": 8326
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 3.86,
+              "sheet_id": 45,
+              "row_number": 10350
+            },
+            {
+              "feature_id": "element:2.C.3.b",
+              "label": "Engineering and Technology",
+              "importance": 3.77,
+              "sheet_id": 20,
+              "row_number": 8336
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1242.00",
+        "title": "Database Administrators",
+        "description": "Administer, test, and implement computer databases, applying knowledge of database management systems. Coordinate changes to computer databases. Identify, investigate, and resolve database performance issues, database capacity, and database scalability. May plan, coordinate, and implement security measures to safeguard computer databases.",
+        "algorithm_version": "career-matching-v2",
+        "score": 75.4643,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 59.5,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 25.5
+          },
+          "knowledge": {
+            "score": 79.125,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 22.607142857142858
+          },
+          "activities": {
+            "score": 95.75,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 27.357142857142858
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.595,
+            "level_adequacy": 1,
+            "level_assessed": true,
+            "target_level": 3.88,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.38,
+              "sheet_id": 44,
+              "row_number": 5474
+            },
+            "level_source_reference": {
+              "soc_code": "15-1242.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 3.88,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5475
+            },
+            "contribution": 0.595
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9475,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.11,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.79,
+              "sheet_id": 20,
+              "row_number": 7212
+            },
+            "level_source_reference": {
+              "soc_code": "15-1242.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.11,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7213
+            },
+            "contribution": 0.9475
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.635,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 3.33,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.54,
+              "sheet_id": 20,
+              "row_number": 7256
+            },
+            "level_source_reference": {
+              "soc_code": "15-1242.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 3.33,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7257
+            },
+            "contribution": 0.635
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9575,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.95,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.83,
+              "sheet_id": 45,
+              "row_number": 8978
+            },
+            "level_source_reference": {
+              "soc_code": "15-1242.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 5.95,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 8979
+            },
+            "contribution": 0.9575
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 7.0291,
+          "alignment_among_assessed_pct": 100.0,
+          "documented_support_pct": 7.0291,
+          "confirmed_or_reported_gaps": [],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.18,
+              "sheet_id": 45,
+              "row_number": 8958
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.12,
+              "sheet_id": 45,
+              "row_number": 8940
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 4.11,
+              "sheet_id": 45,
+              "row_number": 8944
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.0,
+              "sheet_id": 45,
+              "row_number": 8956
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 3.96,
+              "sheet_id": 20,
+              "row_number": 7242
+            },
+            {
+              "feature_id": "element:2.C.1.e",
+              "label": "Customer and Personal Service",
+              "importance": 3.93,
+              "sheet_id": 20,
+              "row_number": 7204
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 3.92,
+              "sheet_id": 45,
+              "row_number": 8952
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2194
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.88,
+              "sheet_id": 44,
+              "row_number": 5464
+            },
+            {
+              "feature_id": "element:4.A.4.a.4",
+              "label": "Establishing and Maintaining Interpersonal Relationships",
+              "importance": 3.86,
+              "sheet_id": 45,
+              "row_number": 8994
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 3.84,
+              "sheet_id": 45,
+              "row_number": 8990
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2182
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2184
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 3.75,
+              "sheet_id": 44,
+              "row_number": 5488
+            },
+            {
+              "feature_id": "element:4.A.2.a.3",
+              "label": "Evaluating Information to Determine Compliance with Standards",
+              "importance": 3.75,
+              "sheet_id": 45,
+              "row_number": 8954
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 3.73,
+              "sheet_id": 45,
+              "row_number": 8960
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 3.68,
+              "sheet_id": 45,
+              "row_number": 8962
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 3.62,
+              "sheet_id": 45,
+              "row_number": 8968
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.61,
+              "sheet_id": 45,
+              "row_number": 8986
+            },
+            {
+              "feature_id": "element:2.C.4.a",
+              "label": "Mathematics",
+              "importance": 3.55,
+              "sheet_id": 20,
+              "row_number": 7222
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1255.01",
+        "title": "Video Game Designers",
+        "description": "Design core features of video games. Specify innovative game and role-play mechanics, story lines, and character biographies. Create and maintain design documentation. Guide and collaborate with production staff to produce games as designed.",
+        "algorithm_version": "career-matching-v2",
+        "score": 74.6429,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 75.0,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 32.142857142857146
+          },
+          "knowledge": {
+            "score": 52.5,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 15.0
+          },
+          "activities": {
+            "score": 96.25,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 27.499999999999996
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.75,
+            "level_adequacy": 1,
+            "level_assessed": true,
+            "target_level": 3.88,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.0,
+              "sheet_id": 44,
+              "row_number": 5924
+            },
+            "level_source_reference": {
+              "soc_code": "15-1255.01",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 3.88,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5925
+            },
+            "contribution": 0.75
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.7875000000000001,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 5.15,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.15,
+              "sheet_id": 20,
+              "row_number": 7806
+            },
+            "level_source_reference": {
+              "soc_code": "15-1255.01",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 5.15,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7807
+            },
+            "contribution": 0.7875000000000001
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.26249999999999996,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 1.65,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 2.05,
+              "sheet_id": 20,
+              "row_number": 7850
+            },
+            "level_source_reference": {
+              "soc_code": "15-1255.01",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 1.65,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 7851
+            },
+            "contribution": 0.26249999999999996
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9624999999999999,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 4.3,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.85,
+              "sheet_id": 45,
+              "row_number": 9716
+            },
+            "level_source_reference": {
+              "soc_code": "15-1255.01",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 4.3,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 9717
+            },
+            "contribution": 0.9624999999999999
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.3917,
+          "alignment_among_assessed_pct": 100.0,
+          "documented_support_pct": 6.3917,
+          "confirmed_or_reported_gaps": [],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.9,
+              "sheet_id": 45,
+              "row_number": 9698
+            },
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.7,
+              "sheet_id": 45,
+              "row_number": 9696
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.3,
+              "sheet_id": 45,
+              "row_number": 9728
+            },
+            {
+              "feature_id": "element:2.C.3.c",
+              "label": "Design",
+              "importance": 4.26,
+              "sheet_id": 20,
+              "row_number": 7810
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.05,
+              "sheet_id": 45,
+              "row_number": 9678
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 3.95,
+              "sheet_id": 45,
+              "row_number": 9690
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.88,
+              "sheet_id": 12,
+              "row_number": 2364
+            },
+            {
+              "feature_id": "element:4.A.4.a.4",
+              "label": "Establishing and Maintaining Interpersonal Relationships",
+              "importance": 3.8,
+              "sheet_id": 45,
+              "row_number": 9732
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2362
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2374
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 3.75,
+              "sheet_id": 45,
+              "row_number": 9694
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 3.7,
+              "sheet_id": 45,
+              "row_number": 9700
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 3.65,
+              "sheet_id": 45,
+              "row_number": 9682
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5914
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5938
+            },
+            {
+              "feature_id": "element:4.A.2.b.4",
+              "label": "Developing Objectives and Strategies",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9702
+            },
+            {
+              "feature_id": "element:4.A.2.b.6",
+              "label": "Organizing, Planning, and Prioritizing Work",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9706
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 3.6,
+              "sheet_id": 45,
+              "row_number": 9724
+            },
+            {
+              "feature_id": "element:2.A.2.b",
+              "label": "Active Learning",
+              "importance": 3.5,
+              "sheet_id": 12,
+              "row_number": 2376
+            },
+            {
+              "feature_id": "element:2.C.9.b",
+              "label": "Communications and Media",
+              "importance": 3.47,
+              "sheet_id": 20,
+              "row_number": 7852
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      },
+      {
+        "soc_code": "15-1221.00",
+        "title": "Computer and Information Research Scientists",
+        "description": "Conduct research into fundamental computer and information science as theorists, designers, or inventors. Develop solutions to problems in the field of computer hardware and software.",
+        "algorithm_version": "career-matching-v2",
+        "score": 73.5238,
+        "score_kind": "selected_input_relevance",
+        "groups": {
+          "skills": {
+            "score": 58.2222,
+            "weight": 30.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 42.857142857142854,
+            "points": 24.952380952380953
+          },
+          "knowledge": {
+            "score": 70.75,
+            "weight": 20.0,
+            "selected_count": 2,
+            "catalog_linked_count": 2,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 20.214285714285715
+          },
+          "activities": {
+            "score": 99.25,
+            "weight": 20.0,
+            "selected_count": 1,
+            "catalog_linked_count": 1,
+            "effective_weight_pct": 28.571428571428573,
+            "points": 28.357142857142858
+          }
+        },
+        "qualification_status": "not_assessed",
+        "qualification_checks": [],
+        "education_status": "unassessed",
+        "features": [
+          {
+            "feature_id": "element:2.B.3.e",
+            "label": "Programming",
+            "group": "skills",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.655,
+            "level_adequacy": 0.8888888888888888,
+            "level_assessed": true,
+            "target_level": 4.5,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.62,
+              "sheet_id": 44,
+              "row_number": 5224
+            },
+            "level_source_reference": {
+              "soc_code": "15-1221.00",
+              "feature_id": "element:2.B.3.e",
+              "scale_id": "LV",
+              "value": 4.5,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 44,
+              "row_number": 5225
+            },
+            "contribution": 0.5822222222222222
+          },
+          {
+            "feature_id": "element:2.C.3.a",
+            "label": "Computers and Electronics",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.8925000000000001,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.11,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.57,
+              "sheet_id": 20,
+              "row_number": 6882
+            },
+            "level_source_reference": {
+              "soc_code": "15-1221.00",
+              "feature_id": "element:2.C.3.a",
+              "scale_id": "LV",
+              "value": 6.11,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 6883
+            },
+            "contribution": 0.8925000000000001
+          },
+          {
+            "feature_id": "element:2.C.9.a",
+            "label": "Telecommunications",
+            "group": "knowledge",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.5225,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 3.89,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 3.09,
+              "sheet_id": 20,
+              "row_number": 6926
+            },
+            "level_source_reference": {
+              "soc_code": "15-1221.00",
+              "feature_id": "element:2.C.9.a",
+              "scale_id": "LV",
+              "value": 3.89,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 20,
+              "row_number": 6927
+            },
+            "contribution": 0.5225
+          },
+          {
+            "feature_id": "element:4.A.3.b.1",
+            "label": "Working with Computers",
+            "group": "activities",
+            "status": "self_reported",
+            "priority": 1.0,
+            "catalog_salience": 0.9924999999999999,
+            "level_adequacy": 1.0,
+            "level_assessed": false,
+            "target_level": 6.0,
+            "source_reference": {
+              "scale_id": "IM",
+              "value": 4.97,
+              "sheet_id": 45,
+              "row_number": 8568
+            },
+            "level_source_reference": {
+              "soc_code": "15-1221.00",
+              "feature_id": "element:4.A.3.b.1",
+              "scale_id": "LV",
+              "value": 6.0,
+              "minimum": 0.0,
+              "maximum": 7.0,
+              "sheet_id": 45,
+              "row_number": 8569
+            },
+            "contribution": 0.9924999999999999
+          }
+        ],
+        "unscored_selections": [],
+        "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+        "assessment": {
+          "assessed_importance_coverage_pct": 6.0226,
+          "alignment_among_assessed_pct": 97.6236,
+          "documented_support_pct": 5.8795,
+          "confirmed_or_reported_gaps": [
+            {
+              "feature_id": "element:2.B.3.e",
+              "label": "Programming",
+              "importance": 3.62,
+              "sheet_id": 44,
+              "row_number": 5224,
+              "reason": "reported_level_below_target"
+            }
+          ],
+          "important_unassessed_features": [
+            {
+              "feature_id": "element:4.A.2.b.1",
+              "label": "Making Decisions and Solving Problems",
+              "importance": 4.65,
+              "sheet_id": 45,
+              "row_number": 8548
+            },
+            {
+              "feature_id": "element:4.A.1.a.1",
+              "label": "Getting Information",
+              "importance": 4.62,
+              "sheet_id": 45,
+              "row_number": 8530
+            },
+            {
+              "feature_id": "element:4.A.2.b.3",
+              "label": "Updating and Using Relevant Knowledge",
+              "importance": 4.57,
+              "sheet_id": 45,
+              "row_number": 8552
+            },
+            {
+              "feature_id": "element:4.A.2.a.4",
+              "label": "Analyzing Data or Information",
+              "importance": 4.56,
+              "sheet_id": 45,
+              "row_number": 8546
+            },
+            {
+              "feature_id": "element:4.A.2.b.2",
+              "label": "Thinking Creatively",
+              "importance": 4.53,
+              "sheet_id": 45,
+              "row_number": 8550
+            },
+            {
+              "feature_id": "element:4.A.3.b.6",
+              "label": "Documenting/Recording Information",
+              "importance": 4.37,
+              "sheet_id": 45,
+              "row_number": 8576
+            },
+            {
+              "feature_id": "element:4.A.2.a.2",
+              "label": "Processing Information",
+              "importance": 4.32,
+              "sheet_id": 45,
+              "row_number": 8542
+            },
+            {
+              "feature_id": "element:4.A.1.b.1",
+              "label": "Identifying Objects, Actions, and Events",
+              "importance": 4.31,
+              "sheet_id": 45,
+              "row_number": 8534
+            },
+            {
+              "feature_id": "element:4.A.4.a.2",
+              "label": "Communicating with Supervisors, Peers, or Subordinates",
+              "importance": 4.3,
+              "sheet_id": 45,
+              "row_number": 8580
+            },
+            {
+              "feature_id": "element:4.A.4.a.1",
+              "label": "Interpreting the Meaning of Information for Others",
+              "importance": 4.27,
+              "sheet_id": 45,
+              "row_number": 8578
+            },
+            {
+              "feature_id": "element:4.A.4.a.3",
+              "label": "Communicating with People Outside the Organization",
+              "importance": 4.22,
+              "sheet_id": 45,
+              "row_number": 8582
+            },
+            {
+              "feature_id": "element:4.A.1.b.3",
+              "label": "Estimating the Quantifiable Characteristics of Products, Events, or Information",
+              "importance": 4.2,
+              "sheet_id": 45,
+              "row_number": 8538
+            },
+            {
+              "feature_id": "element:2.C.4.a",
+              "label": "Mathematics",
+              "importance": 4.06,
+              "sheet_id": 20,
+              "row_number": 6892
+            },
+            {
+              "feature_id": "element:2.A.2.a",
+              "label": "Critical Thinking",
+              "importance": 4.0,
+              "sheet_id": 12,
+              "row_number": 2094
+            },
+            {
+              "feature_id": "element:2.B.2.i",
+              "label": "Complex Problem Solving",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5214
+            },
+            {
+              "feature_id": "element:2.B.4.e",
+              "label": "Judgment and Decision Making",
+              "importance": 4.0,
+              "sheet_id": 44,
+              "row_number": 5238
+            },
+            {
+              "feature_id": "element:2.C.3.b",
+              "label": "Engineering and Technology",
+              "importance": 3.95,
+              "sheet_id": 20,
+              "row_number": 6884
+            },
+            {
+              "feature_id": "element:2.C.7.a",
+              "label": "English Language",
+              "importance": 3.89,
+              "sheet_id": 20,
+              "row_number": 6912
+            },
+            {
+              "feature_id": "element:2.A.1.a",
+              "label": "Reading Comprehension",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2082
+            },
+            {
+              "feature_id": "element:2.A.1.b",
+              "label": "Active Listening",
+              "importance": 3.75,
+              "sheet_id": 12,
+              "row_number": 2084
+            }
+          ],
+          "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+        }
+      }
+    ],
+    "note": "Mandatory qualification flags are shown without hiding career-change options. Compare explicit target SOCs to inspect zero-score or unscorable occupations."
+  },
+  "selected_careers": [
+    {
+      "soc_code": "15-1244.00",
+      "title": "Network and Computer Systems Administrators",
+      "description": "Install, configure, and maintain an organization's local area network (LAN), wide area network (WAN), data communications network, operating systems, and physical and virtual servers. Perform system monitoring and verify the integrity and availability of hardware, network, and server resources and systems. Review system and application logs and verify completion of scheduled jobs, including system backups. Analyze network and server resource consumption and control user access. Install and upgrade software and maintain software licenses. May assist in network modeling, analysis, planning, and coordination between network and data communications hardware and software.",
+      "algorithm_version": "career-matching-v2",
+      "score": 76.2857,
+      "score_kind": "selected_input_relevance",
+      "groups": {
+        "skills": {
+          "score": 62.5,
+          "weight": 30.0,
+          "selected_count": 1,
+          "catalog_linked_count": 1,
+          "effective_weight_pct": 42.857142857142854,
+          "points": 26.785714285714285
+        },
+        "knowledge": {
+          "score": 77.5,
+          "weight": 20.0,
+          "selected_count": 2,
+          "catalog_linked_count": 2,
+          "effective_weight_pct": 28.571428571428573,
+          "points": 22.14285714285714
+        },
+        "activities": {
+          "score": 95.75,
+          "weight": 20.0,
+          "selected_count": 1,
+          "catalog_linked_count": 1,
+          "effective_weight_pct": 28.571428571428573,
+          "points": 27.357142857142858
+        }
+      },
+      "qualification_status": "not_assessed",
+      "qualification_checks": [],
+      "education_status": "unassessed",
+      "features": [
+        {
+          "feature_id": "element:2.B.3.e",
+          "label": "Programming",
+          "group": "skills",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.625,
+          "level_adequacy": 1,
+          "level_assessed": true,
+          "target_level": 3.75,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 3.5,
+            "sheet_id": 44,
+            "row_number": 5624
+          },
+          "level_source_reference": {
+            "soc_code": "15-1244.00",
+            "feature_id": "element:2.B.3.e",
+            "scale_id": "LV",
+            "value": 3.75,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 44,
+            "row_number": 5625
+          },
+          "contribution": 0.625
+        },
+        {
+          "feature_id": "element:2.C.3.a",
+          "label": "Computers and Electronics",
+          "group": "knowledge",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.9075,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 5.76,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 4.63,
+            "sheet_id": 20,
+            "row_number": 7410
+          },
+          "level_source_reference": {
+            "soc_code": "15-1244.00",
+            "feature_id": "element:2.C.3.a",
+            "scale_id": "LV",
+            "value": 5.76,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 20,
+            "row_number": 7411
+          },
+          "contribution": 0.9075
+        },
+        {
+          "feature_id": "element:2.C.9.a",
+          "label": "Telecommunications",
+          "group": "knowledge",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.6425,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 4.45,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 3.57,
+            "sheet_id": 20,
+            "row_number": 7454
+          },
+          "level_source_reference": {
+            "soc_code": "15-1244.00",
+            "feature_id": "element:2.C.9.a",
+            "scale_id": "LV",
+            "value": 4.45,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 20,
+            "row_number": 7455
+          },
+          "contribution": 0.6425
+        },
+        {
+          "feature_id": "element:4.A.3.b.1",
+          "label": "Working with Computers",
+          "group": "activities",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.9575,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 6.3,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 4.83,
+            "sheet_id": 45,
+            "row_number": 9224
+          },
+          "level_source_reference": {
+            "soc_code": "15-1244.00",
+            "feature_id": "element:4.A.3.b.1",
+            "scale_id": "LV",
+            "value": 6.3,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 45,
+            "row_number": 9225
+          },
+          "contribution": 0.9575
+        }
+      ],
+      "unscored_selections": [],
+      "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+      "assessment": {
+        "assessed_importance_coverage_pct": 6.7034,
+        "alignment_among_assessed_pct": 100.0,
+        "documented_support_pct": 6.7034,
+        "confirmed_or_reported_gaps": [],
+        "important_unassessed_features": [
+          {
+            "feature_id": "element:4.A.1.a.1",
+            "label": "Getting Information",
+            "importance": 4.23,
+            "sheet_id": 45,
+            "row_number": 9186
+          },
+          {
+            "feature_id": "element:4.A.2.b.1",
+            "label": "Making Decisions and Solving Problems",
+            "importance": 4.2,
+            "sheet_id": 45,
+            "row_number": 9204
+          },
+          {
+            "feature_id": "element:4.A.2.a.4",
+            "label": "Analyzing Data or Information",
+            "importance": 4.1,
+            "sheet_id": 45,
+            "row_number": 9202
+          },
+          {
+            "feature_id": "element:4.A.2.b.3",
+            "label": "Updating and Using Relevant Knowledge",
+            "importance": 4.1,
+            "sheet_id": 45,
+            "row_number": 9208
+          },
+          {
+            "feature_id": "element:4.A.2.a.2",
+            "label": "Processing Information",
+            "importance": 4.03,
+            "sheet_id": 45,
+            "row_number": 9198
+          },
+          {
+            "feature_id": "element:2.A.1.b",
+            "label": "Active Listening",
+            "importance": 4.0,
+            "sheet_id": 12,
+            "row_number": 2244
+          },
+          {
+            "feature_id": "element:2.B.3.k",
+            "label": "Troubleshooting",
+            "importance": 4.0,
+            "sheet_id": 44,
+            "row_number": 5632
+          },
+          {
+            "feature_id": "element:2.B.4.e",
+            "label": "Judgment and Decision Making",
+            "importance": 4.0,
+            "sheet_id": 44,
+            "row_number": 5638
+          },
+          {
+            "feature_id": "element:2.B.4.g",
+            "label": "Systems Analysis",
+            "importance": 4.0,
+            "sheet_id": 44,
+            "row_number": 5640
+          },
+          {
+            "feature_id": "element:2.B.4.h",
+            "label": "Systems Evaluation",
+            "importance": 4.0,
+            "sheet_id": 44,
+            "row_number": 5642
+          },
+          {
+            "feature_id": "element:4.A.3.b.6",
+            "label": "Documenting/Recording Information",
+            "importance": 4.0,
+            "sheet_id": 45,
+            "row_number": 9232
+          },
+          {
+            "feature_id": "element:4.A.2.a.3",
+            "label": "Evaluating Information to Determine Compliance with Standards",
+            "importance": 3.9,
+            "sheet_id": 45,
+            "row_number": 9200
+          },
+          {
+            "feature_id": "element:4.A.4.a.2",
+            "label": "Communicating with Supervisors, Peers, or Subordinates",
+            "importance": 3.9,
+            "sheet_id": 45,
+            "row_number": 9236
+          },
+          {
+            "feature_id": "element:2.A.1.a",
+            "label": "Reading Comprehension",
+            "importance": 3.88,
+            "sheet_id": 12,
+            "row_number": 2242
+          },
+          {
+            "feature_id": "element:2.A.2.a",
+            "label": "Critical Thinking",
+            "importance": 3.88,
+            "sheet_id": 12,
+            "row_number": 2254
+          },
+          {
+            "feature_id": "element:2.A.2.d",
+            "label": "Monitoring",
+            "importance": 3.88,
+            "sheet_id": 12,
+            "row_number": 2260
+          },
+          {
+            "feature_id": "element:2.B.2.i",
+            "label": "Complex Problem Solving",
+            "importance": 3.88,
+            "sheet_id": 44,
+            "row_number": 5614
+          },
+          {
+            "feature_id": "element:4.A.1.b.1",
+            "label": "Identifying Objects, Actions, and Events",
+            "importance": 3.7,
+            "sheet_id": 45,
+            "row_number": 9190
+          },
+          {
+            "feature_id": "element:4.A.1.a.2",
+            "label": "Monitoring Processes, Materials, or Surroundings",
+            "importance": 3.6,
+            "sheet_id": 45,
+            "row_number": 9188
+          },
+          {
+            "feature_id": "element:4.A.2.b.2",
+            "label": "Thinking Creatively",
+            "importance": 3.6,
+            "sheet_id": 45,
+            "row_number": 9206
+          }
+        ],
+        "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+      }
+    },
+    {
+      "soc_code": "15-1212.00",
+      "title": "Information Security Analysts",
+      "description": "Plan, implement, upgrade, or monitor security measures for the protection of computer networks and information. Assess system vulnerabilities for security risks and propose and implement risk mitigation strategies. May ensure appropriate security controls are in place that will safeguard digital files and vital electronic infrastructure. May respond to computer security breaches and viruses.",
+      "algorithm_version": "career-matching-v2",
+      "score": 65.1786,
+      "score_kind": "selected_input_relevance",
+      "groups": {
+        "skills": {
+          "score": 40.5,
+          "weight": 30.0,
+          "selected_count": 1,
+          "catalog_linked_count": 1,
+          "effective_weight_pct": 42.857142857142854,
+          "points": 17.357142857142858
+        },
+        "knowledge": {
+          "score": 74.875,
+          "weight": 20.0,
+          "selected_count": 2,
+          "catalog_linked_count": 2,
+          "effective_weight_pct": 28.571428571428573,
+          "points": 21.392857142857142
+        },
+        "activities": {
+          "score": 92.5,
+          "weight": 20.0,
+          "selected_count": 1,
+          "catalog_linked_count": 1,
+          "effective_weight_pct": 28.571428571428573,
+          "points": 26.428571428571427
+        }
+      },
+      "qualification_status": "not_assessed",
+      "qualification_checks": [],
+      "education_status": "unassessed",
+      "features": [
+        {
+          "feature_id": "element:2.B.3.e",
+          "label": "Programming",
+          "group": "skills",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.405,
+          "level_adequacy": 1,
+          "level_assessed": true,
+          "target_level": 2.25,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 2.62,
+            "sheet_id": 44,
+            "row_number": 5174
+          },
+          "level_source_reference": {
+            "soc_code": "15-1212.00",
+            "feature_id": "element:2.B.3.e",
+            "scale_id": "LV",
+            "value": 2.25,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 44,
+            "row_number": 5175
+          },
+          "contribution": 0.405
+        },
+        {
+          "feature_id": "element:2.C.3.a",
+          "label": "Computers and Electronics",
+          "group": "knowledge",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.8374999999999999,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 5.97,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 4.35,
+            "sheet_id": 20,
+            "row_number": 6816
+          },
+          "level_source_reference": {
+            "soc_code": "15-1212.00",
+            "feature_id": "element:2.C.3.a",
+            "scale_id": "LV",
+            "value": 5.97,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 20,
+            "row_number": 6817
+          },
+          "contribution": 0.8374999999999999
+        },
+        {
+          "feature_id": "element:2.C.9.a",
+          "label": "Telecommunications",
+          "group": "knowledge",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.66,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 3.95,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 3.64,
+            "sheet_id": 20,
+            "row_number": 6860
+          },
+          "level_source_reference": {
+            "soc_code": "15-1212.00",
+            "feature_id": "element:2.C.9.a",
+            "scale_id": "LV",
+            "value": 3.95,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 20,
+            "row_number": 6861
+          },
+          "contribution": 0.66
+        },
+        {
+          "feature_id": "element:4.A.3.b.1",
+          "label": "Working with Computers",
+          "group": "activities",
+          "status": "self_reported",
+          "priority": 1.0,
+          "catalog_salience": 0.925,
+          "level_adequacy": 1.0,
+          "level_assessed": false,
+          "target_level": 5.26,
+          "source_reference": {
+            "scale_id": "IM",
+            "value": 4.7,
+            "sheet_id": 45,
+            "row_number": 8486
+          },
+          "level_source_reference": {
+            "soc_code": "15-1212.00",
+            "feature_id": "element:4.A.3.b.1",
+            "scale_id": "LV",
+            "value": 5.26,
+            "minimum": 0.0,
+            "maximum": 7.0,
+            "sheet_id": 45,
+            "row_number": 8487
+          },
+          "contribution": 0.925
+        }
+      ],
+      "unscored_selections": [],
+      "interpretation": "Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.",
+      "assessment": {
+        "assessed_importance_coverage_pct": 6.181,
+        "alignment_among_assessed_pct": 100.0,
+        "documented_support_pct": 6.181,
+        "confirmed_or_reported_gaps": [],
+        "important_unassessed_features": [
+          {
+            "feature_id": "element:4.A.1.a.1",
+            "label": "Getting Information",
+            "importance": 4.5,
+            "sheet_id": 45,
+            "row_number": 8448
+          },
+          {
+            "feature_id": "element:4.A.1.b.1",
+            "label": "Identifying Objects, Actions, and Events",
+            "importance": 4.29,
+            "sheet_id": 45,
+            "row_number": 8452
+          },
+          {
+            "feature_id": "element:2.C.7.a",
+            "label": "English Language",
+            "importance": 4.26,
+            "sheet_id": 20,
+            "row_number": 6846
+          },
+          {
+            "feature_id": "element:4.A.2.a.3",
+            "label": "Evaluating Information to Determine Compliance with Standards",
+            "importance": 4.12,
+            "sheet_id": 45,
+            "row_number": 8462
+          },
+          {
+            "feature_id": "element:4.A.2.a.2",
+            "label": "Processing Information",
+            "importance": 4.09,
+            "sheet_id": 45,
+            "row_number": 8460
+          },
+          {
+            "feature_id": "element:4.A.2.a.4",
+            "label": "Analyzing Data or Information",
+            "importance": 4.08,
+            "sheet_id": 45,
+            "row_number": 8464
+          },
+          {
+            "feature_id": "element:4.A.2.b.3",
+            "label": "Updating and Using Relevant Knowledge",
+            "importance": 4.05,
+            "sheet_id": 45,
+            "row_number": 8470
+          },
+          {
+            "feature_id": "element:4.A.3.b.6",
+            "label": "Documenting/Recording Information",
+            "importance": 4.03,
+            "sheet_id": 45,
+            "row_number": 8494
+          },
+          {
+            "feature_id": "element:2.A.1.a",
+            "label": "Reading Comprehension",
+            "importance": 4.0,
+            "sheet_id": 12,
+            "row_number": 2062
+          },
+          {
+            "feature_id": "element:4.A.4.a.2",
+            "label": "Communicating with Supervisors, Peers, or Subordinates",
+            "importance": 4.0,
+            "sheet_id": 45,
+            "row_number": 8498
+          },
+          {
+            "feature_id": "element:4.A.2.b.1",
+            "label": "Making Decisions and Solving Problems",
+            "importance": 3.94,
+            "sheet_id": 45,
+            "row_number": 8466
+          },
+          {
+            "feature_id": "element:4.A.1.a.2",
+            "label": "Monitoring Processes, Materials, or Surroundings",
+            "importance": 3.92,
+            "sheet_id": 45,
+            "row_number": 8450
+          },
+          {
+            "feature_id": "element:2.A.2.a",
+            "label": "Critical Thinking",
+            "importance": 3.88,
+            "sheet_id": 12,
+            "row_number": 2074
+          },
+          {
+            "feature_id": "element:2.A.1.b",
+            "label": "Active Listening",
+            "importance": 3.75,
+            "sheet_id": 12,
+            "row_number": 2064
+          },
+          {
+            "feature_id": "element:2.B.2.i",
+            "label": "Complex Problem Solving",
+            "importance": 3.75,
+            "sheet_id": 44,
+            "row_number": 5164
+          },
+          {
+            "feature_id": "element:4.A.4.a.1",
+            "label": "Interpreting the Meaning of Information for Others",
+            "importance": 3.74,
+            "sheet_id": 45,
+            "row_number": 8496
+          },
+          {
+            "feature_id": "element:2.C.1.a",
+            "label": "Administration and Management",
+            "importance": 3.68,
+            "sheet_id": 20,
+            "row_number": 6800
+          },
+          {
+            "feature_id": "element:4.A.2.b.6",
+            "label": "Organizing, Planning, and Prioritizing Work",
+            "importance": 3.67,
+            "sheet_id": 45,
+            "row_number": 8476
+          },
+          {
+            "feature_id": "element:2.C.3.b",
+            "label": "Engineering and Technology",
+            "importance": 3.64,
+            "sheet_id": 20,
+            "row_number": 6818
+          },
+          {
+            "feature_id": "element:2.A.1.d",
+            "label": "Speaking",
+            "importance": 3.62,
+            "sheet_id": 12,
+            "row_number": 2068
+          }
+        ],
+        "scope": "Importance-rated leaf skills, knowledge, and general activities only. Self-reported presence does not establish tested proficiency."
+      }
+    }
+  ]
+}

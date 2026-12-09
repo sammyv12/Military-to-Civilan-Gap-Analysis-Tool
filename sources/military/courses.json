@@ -1,0 +1,78 @@
+[
+  {
+    "id": "army-25s-ait", "branch": "Army", "school": "U.S. Army Signal School",
+    "title": "25S Satellite Communication Systems Specialist Advanced Individual Training",
+    "search": "satcom signal 25S 25S1O operator maintainer AIT",
+    "source": "https://cybercoe.army.mil/Cyber-Center-of-Excellence/Schools/Signal-School/Signal-Courses/Enlisted-Courses/25S-Satellite-Communication-Systems-Specialist/",
+    "skills": {
+      "2.C.9.a": "Work with multichannel satellite communication systems.",
+      "2.B.3.j": "Maintain satellite communications equipment."
+    }
+  },
+  {
+    "id": "army-bsncoc", "branch": "Army", "school": "Noncommissioned Officer Leadership Center of Excellence",
+    "title": "Battle Staff Noncommissioned Officer Course",
+    "search": "BSNCOC battle staff MDMP joint planning",
+    "source": "https://www.ncoworldwide.army.mil/Academics/Battle-Staff/",
+    "skills": {
+      "4.A.2.b.6": "Practice military and joint staff planning.",
+      "2.B.4.e": "Apply military decision-making processes."
+    }
+  },
+  {
+    "id": "army-cfd-ic", "branch": "Army", "school": "Henry H. Lind Noncommissioned Officer Academy",
+    "title": "Common Faculty Development – Instructor Course",
+    "search": "CFD-IC CFDIC faculty instructor trainer",
+    "source": "https://www.ncoworldwide.army.mil/Academics/NCO-Academies/Henry-H-Lind-NCO-Academy/Common-Faculty-Development-Instructor-Course/",
+    "skills": {
+      "2.B.1.e": "Deliver and facilitate adult instruction.",
+      "2.C.6": "Apply principles of adult teaching and learning."
+    }
+  },
+  {
+    "id": "air-force-als", "branch": "Air Force", "school": "Airman Leadership School",
+    "title": "Airman Leadership School",
+    "search": "ALS enlisted professional military education supervision",
+    "source": "https://www.hurlburt.af.mil/Vincent-Airman-Leadership-School/",
+    "skills": {
+      "2.B.5.d": "Develop first-line supervisory skills.",
+      "2.B.2.i": "Apply problem-solving skills in a military setting."
+    }
+  },
+  {
+    "id": "navy-sea", "branch": "Navy", "school": "Naval Education and Training Command",
+    "title": "Senior Enlisted Academy",
+    "search": "SEA chief senior enlisted leadership",
+    "source": "https://www.netc.navy.mil/Commands/Senior-Enlisted-Academy/Program-Overview/SEA-Funding/",
+    "skills": {
+      "2.B.5.d": "Develop leadership capabilities for greater responsibilities."
+    }
+  },
+  {
+    "id": "marine-corps-corporals", "branch": "Marine Corps", "school": "1st Marine Division Schools",
+    "title": "Corporals Course",
+    "search": "corporal corporals small unit leadership PME",
+    "source": "https://www.1stmardiv.marines.mil/Units/DIVISION-SCHOOLS/Corporals-Course/",
+    "skills": {
+      "2.B.5.d": "Develop leadership for small-unit responsibilities."
+    }
+  },
+  {
+    "id": "coast-guard-lams", "branch": "Coast Guard", "school": "Leadership and Management School",
+    "title": "Leadership and Management School",
+    "search": "LAMS 340720 petty officer first line supervision",
+    "source": "https://www.mycg.uscg.mil/Resources/Article/2484967/leadership-development-resources/",
+    "skills": {
+      "2.B.5.d": "Develop supervisory skills for first-line leadership and management."
+    }
+  },
+  {
+    "id": "space-force-otc", "branch": "Space Force", "school": "Space Training and Readiness Command",
+    "title": "Officer Training Course",
+    "search": "OTC guardian officer initial skills space cyber intelligence",
+    "source": "https://www.spaceforce.mil/News/Article-Display/Article/3884705/first-consolidated-officer-training-course-for-guardians-to-begin/",
+    "skills": {
+      "2.C.3.a": "Learn foundations of cyber operations alongside space and intelligence operations."
+    }
+  }
+]

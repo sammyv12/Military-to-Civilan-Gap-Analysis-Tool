@@ -1,0 +1,32 @@
+local_task_id,user_id,evidence_status,evidence_notes,evidence_source,review_status
+15-1241.00-S01,U001,unknown,No confirmed disaster-recovery planning,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S02,U001,partial,ACL configuration and Security+; not evidence of designing security programs,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S03,U001,confirmed,IP routing and network troubleshooting,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S04,U001,partial,Network deployment and leadership; coordination of upgrades unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S05,U001,confirmed,Led deployment of tactical networks,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S06,U001,partial,Network deployments and testing; upgrade planning unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S07,U001,unknown,Used predetermined configurations; independent design unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.00-S08,U001,confirmed,Platoon sergeant instruction and teaching,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S01,U001,unknown,Technical documentation of specs not explicitly confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S02,U001,confirmed,Helpdesk and network troubleshooting,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S03,U001,partial,"Civilian AutoCAD drafting, but network CAD diagram duties unconfirmed",User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S04,U001,unknown,No confirmed disaster recovery planning,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S05,U001,confirmed,Tactical SATCOM / equipment and network setup,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S06,U001,partial,"Platoon leadership and SATCOM duties, specific maintenance supervision unconfirmed",User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S07,U001,confirmed,Teaching SATCOM-related skills,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1241.01-S08,U001,confirmed,User account and permissions management,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S01,U001,partial,ACL configuration and Security+; full security planning unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S02,U001,unknown,No backup or disaster recovery experience confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S03,U001,confirmed,Cisco/IP routing troubleshooting and helpdesk,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S04,U001,confirmed,Cisco Linux and server administration,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S05,U001,confirmed,Helpdesk support,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S06,U001,partial,Configured and tested predesigned networks; design not confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+15-1244.00-S07,U001,confirmed,Technical instruction / leadership,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S01,U001,partial,Platoon leadership; civilian IT department-level responsibility unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S02,U001,unknown,Meeting/vendor responsibilities not established,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S03,U001,partial,Team deployments and leadership; formal IT project plans unconfirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S04,U001,partial,Supervised five personnel; technical worker assignments not specified,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S05,U001,confirmed,Helpdesk support,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S06,U001,unknown,Strategic resource management and disaster recovery not confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S07,U001,partial,Supervised and trained personnel; recruiting and hiring not confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review
+11-3021.00-S08,U001,unknown,Budget authority not confirmed,User-reported military duties and prior civilian context,Manual preliminary assessment; requires review

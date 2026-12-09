@@ -1,0 +1,366 @@
+[
+  {
+    "branch": "Army",
+    "school": "Henry H. Lind Noncommissioned Officer Academy",
+    "title": "Basic Leader Course",
+    "source": "https://www.ncoworldwide.army.mil/Academics/NCO-Academies/Henry-H-Lind-NCO-Academy/Basic-Leader-Course/",
+    "locator": "BLC overview",
+    "identifier": "BLC",
+    "description": "Develop written and oral communication, critical thinking, problem solving, counseling, team building, and techniques for training Soldiers.",
+    "skills": {
+      "2.A.1.c": "Practice written communication.",
+      "2.B.5.d": "Build and lead effective teams in preparation for sergeant responsibilities."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "The Sabalauski Air Assault School",
+    "title": "Air Assault Course",
+    "source": "https://www.army.mil/article/248936/sabalauski_air_assault_school_provides_training_to_cadets_faculty",
+    "locator": "Air Assault course description and sling-load practical training",
+    "identifier": "AASLT",
+    "description": "Training includes combat assault, sling-load preparation and inspection, and rappelling.",
+    "skills": {
+      "4.A.3.a.2": "Prepare and handle equipment for helicopter sling loads."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "Airborne and Ranger Training Brigade",
+    "title": "Jumpmaster Course",
+    "source": "https://www.goarmy.com/careers-and-jobs/job-training/leadership-schools",
+    "locator": "Jumpmaster School",
+    "description": "Learn to teach Soldiers airborne jumping techniques.",
+    "skills": {
+      "2.B.1.e": "Instruct other Soldiers in airborne techniques."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Drill Sergeant Academy",
+    "title": "Drill Sergeant Course",
+    "source": "https://www.army.mil/drillsergeant/?trk=public_profile_see-credential",
+    "locator": "Army Drill Sergeant Academy",
+    "description": "Develop the ability to execute and teach basic combat training tasks, including physical readiness training, drill, basic rifle marksmanship, and battle drills.",
+    "skills": {
+      "2.B.1.e": "Teach core basic combat training tasks.",
+      "4.A.4.b.5": "Coach and mentor trainees."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Signal Basic Officer Leader Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, SBOLC",
+    "description": "Develops signal officers who use technical platforms to deliver tactical communications in support of mission command.",
+    "identifier": "SBOLC",
+    "skills": {
+      "2.C.9.a": "Use signal platforms to deliver tactical communications."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Signal Captains Career Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, SCCC",
+    "description": "Develops technical and tactical signal capabilities for officers leading company-sized units and serving as a battalion S-6.",
+    "identifier": "SCCC",
+    "skills": {
+      "2.B.5.d": "Prepare to lead company-sized units.",
+      "2.C.9.a": "Apply technical signal knowledge to battalion operations."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Signal Captains Career Course — Reserve Component",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, SCCC-RC",
+    "description": "Uses a reserve component curriculum to develop the critical signal officer tasks taught in SCCC.",
+    "identifier": "SCCC-RC",
+    "skills": {
+      "2.C.9.a": "Develop the signal knowledge needed for company and battalion communications duties."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Brigade S-6 Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, Brigade S-6",
+    "description": "Covers brigade communications systems, the relationship of the S-6 to supporting units, cybersecurity, and cyberspace operations.",
+    "identifier": "SI6N",
+    "skills": {
+      "2.C.9.a": "Review communications systems in the brigade combat team."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Battalion S-6 Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, Battalion S-6",
+    "description": "Covers capabilities, limitations and employment of battalion signal equipment in a capstone exercise.",
+    "identifier": "SI6B",
+    "skills": {
+      "2.C.9.a": "Evaluate capabilities and employment of battalion communications equipment."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Cyber Network Defender Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, 25D3O",
+    "description": "",
+    "identifier": "25D3O",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Electromagnetic Spectrum Manager Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, 25E3O",
+    "description": "",
+    "identifier": "25E3O",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Antenna Installation Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, ASI J2, Tower School",
+    "description": "",
+    "identifier": "J2",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Basic Installer Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, SQI I",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Signal Warrant Officer Intermediate Level Education Course",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, Signal Warrant Officer Intermediate Level Education Course",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Advanced Leader Course — Signal",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, Advanced Leader Course",
+    "description": "Technical and tactical preparation to lead at squad and platoon level in an MOS-specific setting.",
+    "identifier": "ALC",
+    "skills": {
+      "2.B.5.d": "Develop the skills to lead at squad and platoon levels."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Signal School",
+    "title": "Senior Leader Course — Signal",
+    "source": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/A07A1C7B-4A2D-46A0-A910-5DE9C06B0C9D-1531918810765/tc6_02x1.pdf",
+    "locator": "TC 6-02.1, Appendix D, Senior Leader Course",
+    "description": "",
+    "identifier": "SLC",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "Airborne and Ranger Training Brigade",
+    "title": "Basic Airborne Course",
+    "source": "https://myarmybenefits.us.army.mil/Benefit-Library/Federal-Benefits/Specialized-Skills-Training?serv=122",
+    "locator": "Airborne School",
+    "description": "Progressive parachute training culminating in jumps from an aircraft.",
+    "identifier": "BAC",
+    "skills": {}
+  },
+  {
+    "branch": "Army",
+    "school": "Airborne and Ranger Training Brigade",
+    "title": "Ranger School",
+    "source": "https://www.benning.army.mil/Infantry/ARTB/History.html",
+    "locator": "Ranger training phases",
+    "description": "Students plan, resource and lead combat patrols at squad and platoon scale.",
+    "identifier": "",
+    "skills": {
+      "4.A.2.b.6": "Plan and resource combat patrols.",
+      "2.B.5.d": "Lead squads and platoon-sized patrols."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "Warrior Training Battalion",
+    "title": "Pathfinder Course",
+    "source": "https://www.benning.army.mil/tenant/wtc/PF.html",
+    "locator": "Course description",
+    "description": "Sling loads, helicopter landing zones, drop zone operations, and air assault planning.",
+    "identifier": "",
+    "skills": {
+      "4.A.2.b.6": "Plan air assault operations and helicopter landing zones."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "U.S. Army Engineer School",
+    "title": "Sapper Leader Course",
+    "source": "https://home.army.mil/wood/units-tenants/USAES/Sapper?trk=public_profile_see-credential",
+    "locator": "Scope",
+    "description": "Practices troop leading procedures, conventional and expedient demolitions, and mountaineering operations.",
+    "identifier": "",
+    "skills": {
+      "2.B.5.d": "Practice troop leading procedures during engineer training."
+    }
+  },
+  {
+    "branch": "Army",
+    "school": "Maneuver Center of Excellence",
+    "title": "United States Army Sniper Course",
+    "source": "https://www.benning.army.mil/armor/316thCav/Sniper/Description.html",
+    "locator": "Course description",
+    "description": "Instruction includes sniper fieldcraft and precision marksmanship.",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Air Force",
+    "school": "Air University, Barnes Center",
+    "title": "Noncommissioned Officer Academy Resident Course",
+    "source": "https://www.airuniversity.af.edu/Barnes/NCO-Academy/",
+    "locator": "NCO Academy overview",
+    "description": "Outcomes include team leadership, joint warfighting and strategic thinking.",
+    "identifier": "NCOA",
+    "skills": {
+      "2.B.5.d": "Develop team leadership for increased NCO responsibilities."
+    }
+  },
+  {
+    "branch": "Air Force",
+    "school": "Air University, Global College of PME",
+    "title": "Senior Noncommissioned Officer Academy Distance Learning",
+    "source": "https://www.airuniversity.af.edu/GCPME/SNCO/",
+    "locator": "Program overview",
+    "description": "Prepares senior NCOs to lead the enlisted force, shape culture and improve organizations.",
+    "identifier": "SNCOA DL",
+    "skills": {
+      "2.B.5.d": "Develop leadership for senior enlisted responsibilities."
+    }
+  },
+  {
+    "branch": "Air Force",
+    "school": "Air University, Barnes Center",
+    "title": "Chief Master Sergeant Leadership Course",
+    "source": "https://www.airuniversity.af.edu/Portals/10/Registrar/catalogs/AY24-25-Catalog.pdf",
+    "locator": "CMSgt Leadership Course, program learning outcomes",
+    "description": "Apply adaptive problem-solving approaches and use leadership tools to evaluate organizational situations.",
+    "identifier": "CMSA-CLC001",
+    "skills": {
+      "2.B.5.d": "Apply leadership tools as a chief master sergeant."
+    }
+  },
+  {
+    "branch": "Navy",
+    "school": "Naval Justice School",
+    "title": "Basic Lawyer Course",
+    "source": "https://jag.navy.mil/about/organization/ojag/njs/curriculum/",
+    "locator": "FY2027 course listing",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Navy",
+    "school": "Naval Justice School",
+    "title": "Legal Clerk Course",
+    "source": "https://jag.navy.mil/about/organization/ojag/njs/curriculum/",
+    "locator": "FY2027 course listing",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Navy",
+    "school": "Naval Justice School",
+    "title": "Legalman Accession Course",
+    "source": "https://jag.navy.mil/about/organization/ojag/njs/curriculum/",
+    "locator": "FY2027 course listing",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Navy",
+    "school": "Naval Justice School",
+    "title": "Legal Officer Course",
+    "source": "https://jag.navy.mil/about/organization/ojag/njs/curriculum/",
+    "locator": "FY2027 course listing",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Navy",
+    "school": "Naval Justice School",
+    "title": "Senior Leader Legal Course",
+    "source": "https://jag.navy.mil/about/organization/ojag/njs/curriculum/",
+    "locator": "FY2027 course listing",
+    "description": "",
+    "identifier": "",
+    "skills": {}
+  },
+  {
+    "branch": "Marine Corps",
+    "school": "The Basic School",
+    "title": "Basic Officer Course",
+    "source": "https://www.tecom.marines.mil/Portals/90/New%20Files/TECOM%20Command%20Brief_Sep_8_21v.pdf",
+    "locator": "Officer training pipeline",
+    "description": "",
+    "identifier": "BOC",
+    "skills": {}
+  },
+  {
+    "branch": "Marine Corps",
+    "school": "School of Infantry",
+    "title": "Marine Combat Training",
+    "source": "https://www.soieast.marines.mil/Units/Infantry-Training-Battalion/",
+    "locator": "School of Infantry training history",
+    "description": "Builds foundational infantry skills for Marines in non-infantry specialties.",
+    "identifier": "MCT",
+    "skills": {}
+  },
+  {
+    "branch": "Marine Corps",
+    "school": "School of Infantry East",
+    "title": "Infantry Marine Course",
+    "source": "https://www.soieast.marines.mil/Units/Infantry-Training-Battalion/",
+    "locator": "Infantry Training Battalion history",
+    "description": "",
+    "identifier": "IMC",
+    "skills": {}
+  },
+  {
+    "branch": "Marine Corps",
+    "school": "Reconnaissance Training Company",
+    "title": "Basic Reconnaissance Course",
+    "source": "https://www.tecom.marines.mil/In-the-News/Stories/News-Article-Display/Article/4475779/training-command-updates-reconnaissance-training/",
+    "locator": "Public Training Command announcement",
+    "description": "",
+    "identifier": "BRC",
+    "skills": {}
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-11-09",
+  "index_url": "https://www.mynavyhr.navy.mil/References/NOOCS-Manual/NOOCS-VOL-1/",
+  "index_edition": "October 2026",
+  "note": "Public index read through browser. Direct public file retrieval returned HTTP 403. No file content imported.",
+  "files": [
+    {
+      "filename": "navy_designators_oct26.xlsx",
+      "url": "https://www.mynavyhr.navy.mil/Portals/55/Reference/NOOCS/Vol1/EXCEL%20Spreadsheet%20for%20Designators_Oct.xlsx?ver=ym_wYAH7o7L_28H5RoNbYA%3d%3d",
+      "result": "HTTP 403 Forbidden"
+    },
+    {
+      "filename": "navy_nobc_oct26.xlsx",
+      "url": "https://www.mynavyhr.navy.mil/Portals/55/Reference/NOOCS/Vol1/EXCEL%20Spreadsheet%20for%20NOBCs_Oct.xlsx?ver=heOfL3x8sajDUu0YVI2VPQ%3d%3d",
+      "result": "HTTP 403 Forbidden"
+    },
+    {
+      "filename": "navy_aqd_oct26.xlsx",
+      "url": "https://www.mynavyhr.navy.mil/Portals/55/Reference/NOOCS/Vol1/EXCEL%20Spreadsheet%20for%20AQDs_Oct%20_26.xlsx?ver=fi9Rrl7Hy25ZI8jR2ZAFQw%3d%3d",
+      "result": "HTTP 403 Forbidden"
+    }
+  ]
+}

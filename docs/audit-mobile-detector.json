@@ -1,0 +1,14 @@
+[
+  {
+    "antipattern": "straggler",
+    "name": "Straggler",
+    "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "http://127.0.0.1:8766/",
+    "line": 0,
+    "snippet": "\"certifications.\" alone on the last of 3 lines (21% of the measure)",
+    "advisory": true,
+    "selector": "div.intro > p.hint"
+  }
+]

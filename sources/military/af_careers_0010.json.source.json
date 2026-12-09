@@ -1,0 +1,9 @@
+{
+  "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=10",
+  "final_url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=10",
+  "retrieved_at_utc": "2026-11-09T21:23:31.305414+00:00",
+  "sha256": "82e7b6f0c94f16b9b73675a14fc6c687621b36c5bded76a8ed7c6b70cdb817d6",
+  "bytes": 78940,
+  "content_type": "application/json;charset=utf-8",
+  "public_access": true
+}

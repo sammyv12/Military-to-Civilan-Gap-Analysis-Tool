@@ -1,0 +1,11 @@
+field_name,input_type,lookup_table,allow_custom,notes
+mos,searchable_single_select,military_mos,false,MOS code and title
+rank,searchable_single_select,ranks,false,Current rank
+military_component,searchable_single_select,components,false,Active/Reserve/National Guard periods stored separately
+skill,searchable_multi_select,skills + skill_aliases,review_queue,"Store skill_id only, not free-text alias"
+certification,searchable_multi_select,credentials_catalog,review_queue,Include status and expiry
+leadership_role,searchable_single_select,leadership_roles,review_queue,Separate role records
+proficiency,fixed_select,proficiency_levels,false,0 to 5
+years_experience,number,,false,"Skill-specific, not inferred from total service"
+additional_duties,searchable_multi_select,duty_catalog,review_queue,Standardized duties and aliases
+notes,text,,true,Optional non-sensitive descriptions

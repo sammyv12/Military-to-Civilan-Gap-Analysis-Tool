@@ -1,0 +1,28 @@
+user_id,skill_id,proficiency_0_to_5,years_experience,evidence_source,verification_status,notes
+U001,NET001,,,Self-reported military duties,User confirmed,
+U001,NET002,,,Self-reported military duties,User confirmed,
+U001,NET003,,,Self-reported military duties,User confirmed,
+U001,NET004,,,Self-reported military duties,User confirmed,
+U001,NET005,,,Self-reported military duties,User confirmed,
+U001,NET006,,,Self-reported military duties,User confirmed,
+U001,NET007,,,Self-reported military duties,User confirmed,
+U001,NET008,,,Self-reported military duties,User confirmed,
+U001,SYS001,,,Self-reported military duties,User confirmed,
+U001,SYS002,,,Self-reported military duties,User confirmed,
+U001,SYS003,,,Self-reported military duties,User confirmed,
+U001,SYS004,,,Self-reported military duties,User confirmed,
+U001,SYS005,,,Self-reported military duties,User confirmed,
+U001,SUP001,,,Self-reported military duties,User confirmed,
+U001,SUP002,,,Self-reported military duties,User confirmed,
+U001,SAT001,,,Self-reported military duties,User confirmed,
+U001,SAT002,,,Self-reported military duties,User confirmed,
+U001,SAT003,,,Self-reported military duties,User confirmed,
+U001,RAD001,,,Self-reported military duties,User confirmed,
+U001,RAD002,,,Self-reported military duties,User confirmed,
+U001,RAD003,,,Self-reported military duties,User confirmed,
+U001,OPS001,,,Self-reported military duties,User confirmed,
+U001,LED001,,,Self-reported military duties,User confirmed,
+U001,COM001,,,Self-reported military duties,User confirmed,
+U001,TRN001,,,Self-reported Reserve duties,User confirmed,Current duties; specific duration not reported
+U001,TRN002,,,Self-reported Reserve duties,User confirmed,Current duties; specific duration not reported
+U001,SAT004,,,Self-reported Reserve duties,User confirmed,Current duties; specific duration not reported

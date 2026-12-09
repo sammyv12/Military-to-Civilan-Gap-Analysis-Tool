@@ -1,0 +1,12 @@
+user_id,skill_id,skill_name,proficiency,years_experience,source
+1,SK001,Network Configuration,,,Military
+1,SK002,Network Troubleshooting,,,Military
+1,SK003,Linux Administration,,,Military
+1,SK004,IT Helpdesk Support,,,Military
+1,SK005,User Account Administration,,,Military
+1,SK006,Network Deployment,,,Military
+1,SK007,Satellite Communications,,,Military
+1,SK008,Radio Communications,,,Military
+1,SK009,Team Leadership,,,Military
+1,SK010,Technical Presentations,,,Military
+1,SK011,IT Operations Support,,,Military

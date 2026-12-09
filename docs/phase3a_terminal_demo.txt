@@ -1,0 +1,902 @@
+Data notice: career_requirements.csv: no data records.
+
+MILITARY-TO-CIVILIAN CAREER GAP ANALYSIS
+Profile
+  User ID: U001
+  Branch: Army
+  MOS: 25S
+  Rank: SSG (E-6)
+  Unit context: 75th Ranger Regiment
+  Current component: Army Reserve
+  Active duty years: 4
+  Reserve years: 4
+  Total service years: 8
+
+Service history
+  Component: Active duty
+  Years: 4
+  Unit context: 75th Ranger Regiment
+  Notes: Tactical SATCOM and IT/network operations
+  Component: Reserve
+  Years: 4
+  Unit context: Not recorded
+  Notes: SATCOM and technical instruction responsibilities
+
+Leadership
+  Role: Team leader
+  Personnel supervised: 5
+  Years in role: 1
+  Source: Self-reported
+  Role: Platoon sergeant (current)
+  Personnel supervised: Not recorded
+  Years in role: Not recorded
+  Source: Self-reported
+
+Certifications and other credentials
+  Credential: CompTIA Security+
+  Type: Certification
+  Status: Reported held
+  Verification method: Self-reported
+
+Standardized user skills
+  NET001: Router configuration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET002: Switch configuration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET003: VLAN configuration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET004: IP subnetting
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET005: IP routing
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET006: Network troubleshooting
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET007: Network security / ACL configuration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  NET008: Network deployment and testing
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SYS001: Linux command-line administration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SYS002: Linux user and permission management
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SYS003: Linux software installation and updates
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SYS004: Server installation and setup
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SYS005: Server administration
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SUP001: IT helpdesk support
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SUP002: User account management
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SAT001: Tactical satellite communications
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SAT002: Tactical satellite dish setup
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  SAT003: Satellite data connectivity
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  RAD001: Radio operations
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  RAD002: Radio over IP
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  RAD003: ISR over IP support
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  OPS001: Command operations network support
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  LED001: Team leadership
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  COM001: Technical presentations / briefings
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported military duties
+  Verification: User confirmed
+  TRN001: Technical instruction
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported Reserve duties
+  Verification: User confirmed
+  Notes: Current duties; specific duration not reported
+  TRN002: Personnel training and mentoring
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported Reserve duties
+  Verification: User confirmed
+  Notes: Current duties; specific duration not reported
+  SAT004: Satellite communications training
+  Proficiency (0-5): Not recorded
+  Skill-specific years: Not recorded
+  Evidence source: Self-reported Reserve duties
+  Verification: User confirmed
+  Notes: Current duties; specific duration not reported
+
+CIVILIAN CAREERS
+1. Network Engineer (Computer Network Architects) [15-1241.00]
+2. Telecommunications Engineering Specialists [15-1241.01]
+3. Network and Computer Systems Administrators [15-1244.00]
+4. IT Manager (Computer and Information Systems Managers) [11-3021.00]
+Select a career (1-4) or Q to exit: 
+CAREER: Network Engineer (Computer Network Architects)
+O*NET: 15-1241.00
+
+EXPERIMENTAL METRICS - SAMPLED O*NET TASKS ONLY
+Sampled O*NET Tasks: 8
+Supported Tasks: 3
+Partially Supported Tasks: 3
+Explicitly Unsupported Tasks: 0
+Unknown or Unverified Tasks: 2
+Preliminary Task Alignment (experimental): 73.83/100
+Evidence Coverage (experimental): 74.25%
+Tasks with valid importance used in metrics: 8
+  Calculation explanation: Alignment = 100 x 330 / 447 (known-evidence importance). Coverage = 100 x
+    447 / 602 (all valid task importance). Supported = 1.0, partial = 0.5, explicitly unsupported =
+    0.0. Unknown evidence affects coverage only; it is not a confirmed skill gap. Known means a
+    recorded assessment, not independent verification.
+This is a preliminary comparison based on a subset of O*NET occupational tasks,
+not an employment eligibility determination.
+
+15-1241.00-S01
+  Task: Develop disaster recovery plans.
+  O*NET importance (0-100, original CSV value): 86
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: No confirmed disaster-recovery planning
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S02
+  Task: Develop or recommend network security measures, such as firewalls, network security audits,
+    or automated security probes.
+  O*NET importance (0-100, original CSV value): 84
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: ACL configuration and Security+; not evidence of designing security programs
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S03
+  Task: Develop and implement solutions for network problems.
+  O*NET importance (0-100, original CSV value): 80
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: IP routing and network troubleshooting
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S04
+  Task: Coordinate network operations, maintenance, repairs, or upgrades.
+  O*NET importance (0-100, original CSV value): 79
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Network deployment and leadership; coordination of upgrades unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S05
+  Task: Coordinate installation of new equipment.
+  O*NET importance (0-100, original CSV value): 74
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Led deployment of tactical networks
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S06
+  Task: Participate in network technology upgrade or expansion projects, including installation of
+    hardware and software and integration testing.
+  O*NET importance (0-100, original CSV value): 71
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Network deployments and testing; upgrade planning unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S07
+  Task: Develop conceptual, logical, or physical network designs.
+  O*NET importance (0-100, original CSV value): 69
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: Used predetermined configurations; independent design unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.00-S08
+  Task: Design, organize, and deliver product awareness, skills transfer, or product education
+    sessions for staff or suppliers.
+  O*NET importance (0-100, original CSV value): 59
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Platoon sergeant instruction and teaching
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+GAP ANALYSIS
+
+Supported (recorded evidence): 3
+  15-1241.00-S03: Develop and implement solutions for network problems.
+  15-1241.00-S05: Coordinate installation of new equipment.
+  15-1241.00-S08: Design, organize, and deliver product awareness, skills transfer, or product
+    education sessions for staff or suppliers.
+
+Partially supported: 3
+  15-1241.00-S02: Develop or recommend network security measures, such as firewalls, network
+    security audits, or automated security probes.
+  15-1241.00-S04: Coordinate network operations, maintenance, repairs, or upgrades.
+  15-1241.00-S06: Participate in network technology upgrade or expansion projects, including
+    installation of hardware and software and integration testing.
+
+Not yet verified: 2
+  15-1241.00-S01: Develop disaster recovery plans.
+  15-1241.00-S07: Develop conceptual, logical, or physical network designs.
+
+Unsupported (explicitly recorded): 0
+
+Tasks with no recorded evidence: 0
+  This is a subset of 'Not yet verified', not an additional task count.
+  Missing evidence does not establish that a skill is lacking.
+
+Preliminary or unreviewed evidence records: 8 tasks
+  Supporting evidence remains subject to its recorded review status.
+
+Profile details requiring further verification (not career requirements)
+  - Skill proficiency and/or skill-specific years need entry and verification: NET001, NET002,
+    NET003, NET004, NET005, NET006, NET007, NET008, SYS001, SYS002, SYS003, SYS004, SYS005, SUP001,
+    SUP002, SAT001, SAT002, SAT003, RAD001, RAD002, RAD003, OPS001, LED001, COM001, TRN001, TRN002,
+    SAT004. Total military service is not used to fill these values.
+  - Credential CompTIA Security+: status 'Reported held', verification 'Self-reported'. Confirm
+    details before using it in scoring.
+  - Leadership role 'Platoon sergeant (current)': personnel count and/or years in role are not
+    recorded.
+  - V1.2 has no education field or education records; education alignment is not assessed.
+  Qualification requirements: No career requirement records available. Degree, certification, and
+    licensing requirements are not assessed.
+
+Press Enter to return to careers, or Q to exit: 
+CIVILIAN CAREERS
+1. Network Engineer (Computer Network Architects) [15-1241.00]
+2. Telecommunications Engineering Specialists [15-1241.01]
+3. Network and Computer Systems Administrators [15-1244.00]
+4. IT Manager (Computer and Information Systems Managers) [11-3021.00]
+Select a career (1-4) or Q to exit: 
+CAREER: Telecommunications Engineering Specialists
+O*NET: 15-1241.01
+
+EXPERIMENTAL METRICS - SAMPLED O*NET TASKS ONLY
+Sampled O*NET Tasks: 8
+Supported Tasks: 4
+Partially Supported Tasks: 2
+Explicitly Unsupported Tasks: 0
+Unknown or Unverified Tasks: 2
+Preliminary Task Alignment (experimental): 83.22/100
+Evidence Coverage (experimental): 73.16%
+Tasks with valid importance used in metrics: 8
+  Calculation explanation: Alignment = 100 x 372 / 447 (known-evidence importance). Coverage = 100 x
+    447 / 611 (all valid task importance). Supported = 1.0, partial = 0.5, explicitly unsupported =
+    0.0. Unknown evidence affects coverage only; it is not a confirmed skill gap. Known means a
+    recorded assessment, not independent verification.
+This is a preliminary comparison based on a subset of O*NET occupational tasks,
+not an employment eligibility determination.
+
+15-1241.01-S01
+  Task: Document technical specifications and operating standards for telecommunications equipment.
+  O*NET importance (0-100, original CSV value): 87
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: Technical documentation of specs not explicitly confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S02
+  Task: Provide user support by diagnosing network and device problems and implementing technical or
+    procedural solutions.
+  O*NET importance (0-100, original CSV value): 82
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Helpdesk and network troubleshooting
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S03
+  Task: Use computer-aided design (CAD) software to prepare or evaluate network diagrams, floor
+    plans, or site configurations for existing facilities, renovations, or new systems.
+  O*NET importance (0-100, original CSV value): 78
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Civilian AutoCAD drafting, but network CAD diagram duties unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S04
+  Task: Develop, maintain, or implement telecommunications disaster recovery plans to ensure
+    business continuity.
+  O*NET importance (0-100, original CSV value): 77
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: No confirmed disaster recovery planning
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S05
+  Task: Install, or coordinate installation of, new or modified hardware, software, or programming
+    modules of telecommunications systems.
+  O*NET importance (0-100, original CSV value): 77
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Tactical SATCOM / equipment and network setup
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S06
+  Task: Supervise maintenance of telecommunications equipment.
+  O*NET importance (0-100, original CSV value): 72
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Platoon leadership and SATCOM duties, specific maintenance supervision unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S07
+  Task: Instruct in use of voice, video, and data communications systems.
+  O*NET importance (0-100, original CSV value): 69
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Teaching SATCOM-related skills
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1241.01-S08
+  Task: Manage user access to systems and equipment through account management and password
+    administration.
+  O*NET importance (0-100, original CSV value): 69
+  O*NET scale: IM
+  Task category: Supplemental
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1241.01
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: User account and permissions management
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+GAP ANALYSIS
+
+Supported (recorded evidence): 4
+  15-1241.01-S02: Provide user support by diagnosing network and device problems and implementing
+    technical or procedural solutions.
+  15-1241.01-S05: Install, or coordinate installation of, new or modified hardware, software, or
+    programming modules of telecommunications systems.
+  15-1241.01-S07: Instruct in use of voice, video, and data communications systems.
+  15-1241.01-S08: Manage user access to systems and equipment through account management and
+    password administration.
+
+Partially supported: 2
+  15-1241.01-S03: Use computer-aided design (CAD) software to prepare or evaluate network diagrams,
+    floor plans, or site configurations for existing facilities, renovations, or new systems.
+  15-1241.01-S06: Supervise maintenance of telecommunications equipment.
+
+Not yet verified: 2
+  15-1241.01-S01: Document technical specifications and operating standards for telecommunications
+    equipment.
+  15-1241.01-S04: Develop, maintain, or implement telecommunications disaster recovery plans to
+    ensure business continuity.
+
+Unsupported (explicitly recorded): 0
+
+Tasks with no recorded evidence: 0
+  This is a subset of 'Not yet verified', not an additional task count.
+  Missing evidence does not establish that a skill is lacking.
+
+Preliminary or unreviewed evidence records: 8 tasks
+  Supporting evidence remains subject to its recorded review status.
+
+Profile details requiring further verification (not career requirements)
+  - Skill proficiency and/or skill-specific years need entry and verification: NET001, NET002,
+    NET003, NET004, NET005, NET006, NET007, NET008, SYS001, SYS002, SYS003, SYS004, SYS005, SUP001,
+    SUP002, SAT001, SAT002, SAT003, RAD001, RAD002, RAD003, OPS001, LED001, COM001, TRN001, TRN002,
+    SAT004. Total military service is not used to fill these values.
+  - Credential CompTIA Security+: status 'Reported held', verification 'Self-reported'. Confirm
+    details before using it in scoring.
+  - Leadership role 'Platoon sergeant (current)': personnel count and/or years in role are not
+    recorded.
+  - V1.2 has no education field or education records; education alignment is not assessed.
+  Qualification requirements: No career requirement records available. Degree, certification, and
+    licensing requirements are not assessed.
+
+Press Enter to return to careers, or Q to exit: 
+CIVILIAN CAREERS
+1. Network Engineer (Computer Network Architects) [15-1241.00]
+2. Telecommunications Engineering Specialists [15-1241.01]
+3. Network and Computer Systems Administrators [15-1244.00]
+4. IT Manager (Computer and Information Systems Managers) [11-3021.00]
+Select a career (1-4) or Q to exit: 
+CAREER: Network and Computer Systems Administrators
+O*NET: 15-1244.00
+
+EXPERIMENTAL METRICS - SAMPLED O*NET TASKS ONLY
+Sampled O*NET Tasks: 7
+Supported Tasks: 4
+Partially Supported Tasks: 2
+Explicitly Unsupported Tasks: 0
+Unknown or Unverified Tasks: 1
+Preliminary Task Alignment (experimental): 82.52/100
+Evidence Coverage (experimental): 83.72%
+Tasks with valid importance used in metrics: 7
+  Calculation explanation: Alignment = 100 x 356.5 / 432 (known-evidence importance). Coverage = 100
+    x 432 / 516 (all valid task importance). Supported = 1.0, partial = 0.5, explicitly unsupported
+    = 0.0. Unknown evidence affects coverage only; it is not a confirmed skill gap. Known means a
+    recorded assessment, not independent verification.
+This is a preliminary comparison based on a subset of O*NET occupational tasks,
+not an employment eligibility determination.
+
+15-1244.00-S01
+  Task: Plan, coordinate, and implement network security measures to protect data, software, and
+    hardware.
+  O*NET importance (0-100, original CSV value): 89
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: ACL configuration and Security+; full security planning unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S02
+  Task: Perform data backups and disaster recovery operations.
+  O*NET importance (0-100, original CSV value): 84
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: No backup or disaster recovery experience confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S03
+  Task: Diagnose, troubleshoot, and resolve hardware, software, or other network and system
+    problems, and replace defective components when necessary.
+  O*NET importance (0-100, original CSV value): 78
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Cisco/IP routing troubleshooting and helpdesk
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S04
+  Task: Maintain and administer computer networks and related computing environments, including
+    computer hardware, systems software, applications software, and all configurations.
+  O*NET importance (0-100, original CSV value): 77
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Cisco Linux and server administration
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S05
+  Task: Confer with network users about solutions to existing system problems.
+  O*NET importance (0-100, original CSV value): 70
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Helpdesk support
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S06
+  Task: Design, configure, and test computer hardware, networking software and operating system
+    software.
+  O*NET importance (0-100, original CSV value): 62
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Configured and tested predesigned networks; design not confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+15-1244.00-S07
+  Task: Train people in computer system use.
+  O*NET importance (0-100, original CSV value): 56
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/15-1244.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Technical instruction / leadership
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+GAP ANALYSIS
+
+Supported (recorded evidence): 4
+  15-1244.00-S03: Diagnose, troubleshoot, and resolve hardware, software, or other network and
+    system problems, and replace defective components when necessary.
+  15-1244.00-S04: Maintain and administer computer networks and related computing environments,
+    including computer hardware, systems software, applications software, and all configurations.
+  15-1244.00-S05: Confer with network users about solutions to existing system problems.
+  15-1244.00-S07: Train people in computer system use.
+
+Partially supported: 2
+  15-1244.00-S01: Plan, coordinate, and implement network security measures to protect data,
+    software, and hardware.
+  15-1244.00-S06: Design, configure, and test computer hardware, networking software and operating
+    system software.
+
+Not yet verified: 1
+  15-1244.00-S02: Perform data backups and disaster recovery operations.
+
+Unsupported (explicitly recorded): 0
+
+Tasks with no recorded evidence: 0
+  This is a subset of 'Not yet verified', not an additional task count.
+  Missing evidence does not establish that a skill is lacking.
+
+Preliminary or unreviewed evidence records: 7 tasks
+  Supporting evidence remains subject to its recorded review status.
+
+Profile details requiring further verification (not career requirements)
+  - Skill proficiency and/or skill-specific years need entry and verification: NET001, NET002,
+    NET003, NET004, NET005, NET006, NET007, NET008, SYS001, SYS002, SYS003, SYS004, SYS005, SUP001,
+    SUP002, SAT001, SAT002, SAT003, RAD001, RAD002, RAD003, OPS001, LED001, COM001, TRN001, TRN002,
+    SAT004. Total military service is not used to fill these values.
+  - Credential CompTIA Security+: status 'Reported held', verification 'Self-reported'. Confirm
+    details before using it in scoring.
+  - Leadership role 'Platoon sergeant (current)': personnel count and/or years in role are not
+    recorded.
+  - V1.2 has no education field or education records; education alignment is not assessed.
+  Qualification requirements: No career requirement records available. Degree, certification, and
+    licensing requirements are not assessed.
+
+Press Enter to return to careers, or Q to exit: 
+CIVILIAN CAREERS
+1. Network Engineer (Computer Network Architects) [15-1241.00]
+2. Telecommunications Engineering Specialists [15-1241.01]
+3. Network and Computer Systems Administrators [15-1244.00]
+4. IT Manager (Computer and Information Systems Managers) [11-3021.00]
+Select a career (1-4) or Q to exit: 
+CAREER: IT Manager (Computer and Information Systems Managers)
+O*NET: 11-3021.00
+
+EXPERIMENTAL METRICS - SAMPLED O*NET TASKS ONLY
+Sampled O*NET Tasks: 8
+Supported Tasks: 1
+Partially Supported Tasks: 4
+Explicitly Unsupported Tasks: 0
+Unknown or Unverified Tasks: 3
+Preliminary Task Alignment (experimental): 59.92/100
+Evidence Coverage (experimental): 63.74%
+Tasks with valid importance used in metrics: 8
+  Calculation explanation: Alignment = 100 x 226.5 / 378 (known-evidence importance). Coverage = 100
+    x 378 / 593 (all valid task importance). Supported = 1.0, partial = 0.5, explicitly unsupported
+    = 0.0. Unknown evidence affects coverage only; it is not a confirmed skill gap. Known means a
+    recorded assessment, not independent verification.
+This is a preliminary comparison based on a subset of O*NET occupational tasks,
+not an employment eligibility determination.
+
+11-3021.00-S01
+  Task: Direct daily operations of department, analyzing workflow, establishing priorities,
+    developing standards and setting deadlines.
+  O*NET importance (0-100, original CSV value): 78
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Platoon leadership; civilian IT department-level responsibility unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S02
+  Task: Meet with department heads, managers, supervisors, vendors, and others, to solicit
+    cooperation and resolve problems.
+  O*NET importance (0-100, original CSV value): 78
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: Meeting/vendor responsibilities not established
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S03
+  Task: Review project plans to plan and coordinate project activity.
+  O*NET importance (0-100, original CSV value): 77
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Team deployments and leadership; formal IT project plans unconfirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S04
+  Task: Assign and review the work of systems analysts, programmers, and other computer-related
+    workers.
+  O*NET importance (0-100, original CSV value): 76
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Supervised five personnel; technical worker assignments not specified
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S05
+  Task: Provide users with technical support for computer problems.
+  O*NET importance (0-100, original CSV value): 75
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Supported (recorded evidence)
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: confirmed
+  Evidence notes: Helpdesk support
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S06
+  Task: Develop computer information resources, providing for data security and control, strategic
+    computing, and disaster recovery.
+  O*NET importance (0-100, original CSV value): 74
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: Strategic resource management and disaster recovery not confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S07
+  Task: Recruit, hire, train and supervise staff, or participate in staffing decisions.
+  O*NET importance (0-100, original CSV value): 72
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Partially supported
+  Explanation: Based on the recorded assessment; see its review status.
+  Recorded personal evidence status: partial
+  Evidence notes: Supervised and trained personnel; recruiting and hiring not confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+11-3021.00-S08
+  Task: Control operational budget and expenditures.
+  O*NET importance (0-100, original CSV value): 63
+  O*NET scale: IM
+  Task category: Core
+  Source edition: O*NET OnLine 2026
+  Source URL: https://www.onetonline.org/link/details/11-3021.00
+  Evidence result: Not yet verified
+  Explanation: An evidence review exists, but support is not established.
+  Recorded personal evidence status: unknown
+  Evidence notes: Budget authority not confirmed
+  Evidence source: User-reported military duties and prior civilian context
+  Review status: Manual preliminary assessment; requires review
+
+GAP ANALYSIS
+
+Supported (recorded evidence): 1
+  11-3021.00-S05: Provide users with technical support for computer problems.
+
+Partially supported: 4
+  11-3021.00-S01: Direct daily operations of department, analyzing workflow, establishing
+    priorities, developing standards and setting deadlines.
+  11-3021.00-S03: Review project plans to plan and coordinate project activity.
+  11-3021.00-S04: Assign and review the work of systems analysts, programmers, and other computer-
+    related workers.
+  11-3021.00-S07: Recruit, hire, train and supervise staff, or participate in staffing decisions.
+
+Not yet verified: 3
+  11-3021.00-S02: Meet with department heads, managers, supervisors, vendors, and others, to solicit
+    cooperation and resolve problems.
+  11-3021.00-S06: Develop computer information resources, providing for data security and control,
+    strategic computing, and disaster recovery.
+  11-3021.00-S08: Control operational budget and expenditures.
+
+Unsupported (explicitly recorded): 0
+
+Tasks with no recorded evidence: 0
+  This is a subset of 'Not yet verified', not an additional task count.
+  Missing evidence does not establish that a skill is lacking.
+
+Preliminary or unreviewed evidence records: 8 tasks
+  Supporting evidence remains subject to its recorded review status.
+
+Profile details requiring further verification (not career requirements)
+  - Skill proficiency and/or skill-specific years need entry and verification: NET001, NET002,
+    NET003, NET004, NET005, NET006, NET007, NET008, SYS001, SYS002, SYS003, SYS004, SYS005, SUP001,
+    SUP002, SAT001, SAT002, SAT003, RAD001, RAD002, RAD003, OPS001, LED001, COM001, TRN001, TRN002,
+    SAT004. Total military service is not used to fill these values.
+  - Credential CompTIA Security+: status 'Reported held', verification 'Self-reported'. Confirm
+    details before using it in scoring.
+  - Leadership role 'Platoon sergeant (current)': personnel count and/or years in role are not
+    recorded.
+  - V1.2 has no education field or education records; education alignment is not assessed.
+  Qualification requirements: No career requirement records available. Degree, certification, and
+    licensing requirements are not assessed.
+
+Press Enter to return to careers, or Q to exit: Goodbye.

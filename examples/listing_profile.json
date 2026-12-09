@@ -1,0 +1,10 @@
+{
+  "note": "Synthetic profile for the fictional listing example.",
+  "selections": [
+    {"feature_id": "element:2.B.3.e", "status": "self_reported", "level": 4, "scale_id": "LV"},
+    {"feature_id": "certification:3497", "status": "not_held"}
+  ],
+  "listing_assessments": {
+    "demo-network-01": {"network-experience": 2, "change-planning": 1}
+  }
+}

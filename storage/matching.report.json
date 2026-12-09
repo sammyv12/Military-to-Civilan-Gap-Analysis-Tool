@@ -1,0 +1,2301 @@
+{
+  "database": "C:\\Users\\samue\\Capstone Project\\storage\\matching.sqlite3",
+  "checks": {
+    "integrity": "ok",
+    "foreign_key_errors": 0,
+    "out_of_range_ratings": 0,
+    "duplicate_rating_keys": 0
+  },
+  "counts": {
+    "source_files": 50,
+    "source_sheets": 50,
+    "occupations": 1016,
+    "elements": 3006,
+    "features": 82506,
+    "occupation_ratings": 921369,
+    "occupation_features": 557994,
+    "feature_relationships": 30063,
+    "occupation_titles": 62458,
+    "certifications": 6448,
+    "certification_types": 6484,
+    "career_resources": 5197,
+    "import_issues": 0,
+    "military_occupations": 0,
+    "military_feature_defaults": 0
+  },
+  "source_rows": 1131687,
+  "sources": [
+    {
+      "path": "Abilities to Work Activities.xlsx",
+      "sheet": "Abilities to Work Activities",
+      "table": "source_001",
+      "rows": 381
+    },
+    {
+      "path": "Abilities to Work Context.xlsx",
+      "sheet": "Abilities to Work Context",
+      "table": "source_002",
+      "rows": 139
+    },
+    {
+      "path": "Abilities.xlsx",
+      "sheet": "Abilities",
+      "table": "source_003",
+      "rows": 94640
+    },
+    {
+      "path": "Career Interest Type Keywords.xlsx",
+      "sheet": "Career Interest Type Keywords",
+      "table": "source_004",
+      "rows": 75
+    },
+    {
+      "path": "Career Interest Types.xlsx",
+      "sheet": "Career Interest Types",
+      "table": "source_005",
+      "rows": 8307
+    },
+    {
+      "path": "Content Model Reference.xlsx",
+      "sheet": "Content Model Reference",
+      "table": "source_006",
+      "rows": 3006
+    },
+    {
+      "path": "Education Categories.xlsx",
+      "sheet": "Education Categories",
+      "table": "source_007",
+      "rows": 24
+    },
+    {
+      "path": "Education.xlsx",
+      "sheet": "Education",
+      "table": "source_008",
+      "rows": 11495
+    },
+    {
+      "path": "Emerging Tasks.xlsx",
+      "sheet": "Emerging Tasks",
+      "table": "source_009",
+      "rows": 338
+    },
+    {
+      "path": "Essential Skills to Work Activities.xlsx",
+      "sheet": "Essential Skills to Work Activi",
+      "table": "source_010",
+      "rows": 110
+    },
+    {
+      "path": "Essential Skills to Work Context.xlsx",
+      "sheet": "Essential Skills to Work Contex",
+      "table": "source_011",
+      "rows": 39
+    },
+    {
+      "path": "Essential Skills.xlsx",
+      "sheet": "Essential Skills",
+      "table": "source_012",
+      "rows": 18200
+    },
+    {
+      "path": "GWAs to IWAs to DWAs.xlsx",
+      "sheet": "GWAs to IWAs to DWAs",
+      "table": "source_013",
+      "rows": 2087
+    },
+    {
+      "path": "GWAs to IWAs.xlsx",
+      "sheet": "GWAs to IWAs",
+      "table": "source_014",
+      "rows": 332
+    },
+    {
+      "path": "Interests Illustrative Activities.xlsx",
+      "sheet": "Interests Illustrative Activiti",
+      "table": "source_015",
+      "rows": 188
+    },
+    {
+      "path": "Interests Illustrative Occupations.xlsx",
+      "sheet": "Interests Illustrative Occupati",
+      "table": "source_016",
+      "rows": 186
+    },
+    {
+      "path": "Job Titles.xlsx",
+      "sheet": "Job Titles",
+      "table": "source_017",
+      "rows": 54269
+    },
+    {
+      "path": "Job Zone Reference.xlsx",
+      "sheet": "Job Zone Reference",
+      "table": "source_018",
+      "rows": 4
+    },
+    {
+      "path": "Job Zones.xlsx",
+      "sheet": "Job Zones",
+      "table": "source_019",
+      "rows": 923
+    },
+    {
+      "path": "Knowledge.xlsx",
+      "sheet": "Knowledge",
+      "table": "source_020",
+      "rows": 60060
+    },
+    {
+      "path": "Level Scale Anchors.xlsx",
+      "sheet": "Level Scale Anchors",
+      "table": "source_021",
+      "rows": 483
+    },
+    {
+      "path": "Occupation Data.xlsx",
+      "sheet": "Occupation Data",
+      "table": "source_022",
+      "rows": 1016
+    },
+    {
+      "path": "Occupation Level Metadata.xlsx",
+      "sheet": "Occupation Level Metadata",
+      "table": "source_023",
+      "rows": 32280
+    },
+    {
+      "path": "Related Occupations.xlsx",
+      "sheet": "Related Occupations",
+      "table": "source_024",
+      "rows": 18460
+    },
+    {
+      "path": "Sample of Reported Titles.xlsx",
+      "sheet": "Sample of Reported Titles",
+      "table": "source_025",
+      "rows": 8189
+    },
+    {
+      "path": "Scales Reference.xlsx",
+      "sheet": "Scales Reference",
+      "table": "source_026",
+      "rows": 33
+    },
+    {
+      "path": "Software Skills.xlsx",
+      "sheet": "Software Skills",
+      "table": "source_027",
+      "rows": 31821
+    },
+    {
+      "path": "Specific Interest Areas to Career Interest Types.xlsx",
+      "sheet": "Specific Interest Areas to Care",
+      "table": "source_028",
+      "rows": 53
+    },
+    {
+      "path": "Specific Interest Areas.xlsx",
+      "sheet": "Specific Interest Areas",
+      "table": "source_029",
+      "rows": 73062
+    },
+    {
+      "path": "Survey Booklet Locations.xlsx",
+      "sheet": "Survey Booklet Locations",
+      "table": "source_030",
+      "rows": 211
+    },
+    {
+      "path": "Task Categories.xlsx",
+      "sheet": "Task Categories",
+      "table": "source_031",
+      "rows": 7
+    },
+    {
+      "path": "Task Ratings.xlsx",
+      "sheet": "Task Ratings",
+      "table": "source_032",
+      "rows": 165780
+    },
+    {
+      "path": "Task Statements.xlsx",
+      "sheet": "Task Statements",
+      "table": "source_033",
+      "rows": 18838
+    },
+    {
+      "path": "Tasks to DWAs.xlsx",
+      "sheet": "Tasks to DWAs",
+      "table": "source_034",
+      "rows": 24087
+    },
+    {
+      "path": "Training and Experience Categories.xlsx",
+      "sheet": "Training and Experience Categor",
+      "table": "source_040",
+      "rows": 29
+    },
+    {
+      "path": "Training and Experience.xlsx",
+      "sheet": "Training and Experience",
+      "table": "source_041",
+      "rows": 26812
+    },
+    {
+      "path": "Transferable Skills to Work Activities.xlsx",
+      "sheet": "Transferable Skills to Work Act",
+      "table": "source_042",
+      "rows": 122
+    },
+    {
+      "path": "Transferable Skills to Work Context.xlsx",
+      "sheet": "Transferable Skills to Work Con",
+      "table": "source_043",
+      "rows": 57
+    },
+    {
+      "path": "Transferable Skills.xlsx",
+      "sheet": "Transferable Skills",
+      "table": "source_044",
+      "rows": 45500
+    },
+    {
+      "path": "Work Activities.xlsx",
+      "sheet": "Work Activities",
+      "table": "source_045",
+      "rows": 74702
+    },
+    {
+      "path": "Work Context Categories.xlsx",
+      "sheet": "Work Context Categories",
+      "table": "source_046",
+      "rows": 281
+    },
+    {
+      "path": "Work Context.xlsx",
+      "sheet": "Work Context",
+      "table": "source_047",
+      "rows": 305389
+    },
+    {
+      "path": "Work Styles to Work Activities.xlsx",
+      "sheet": "Work Styles to Work Activities",
+      "table": "source_048",
+      "rows": 303
+    },
+    {
+      "path": "Work Styles to Work Context.xlsx",
+      "sheet": "Work Styles to Work Context",
+      "table": "source_049",
+      "rows": 266
+    },
+    {
+      "path": "Work Styles.xlsx",
+      "sheet": "Work Styles",
+      "table": "source_050",
+      "rows": 37422
+    },
+    {
+      "path": "tcm24-51446_XLS_AJC_Data_ACC.xlsx",
+      "sheet": "AJC Data",
+      "table": "source_035",
+      "rows": 2139
+    },
+    {
+      "path": "tcm24-54602_XLS_State_WDB_ACC.xlsx",
+      "sheet": "State WDB",
+      "table": "source_036",
+      "rows": 57
+    },
+    {
+      "path": "tcm24-54603_XLS_Local_WDB_ACC.xlsx",
+      "sheet": "Local WDB",
+      "table": "source_037",
+      "rows": 538
+    },
+    {
+      "path": "tcm24-57093_XLS_Certification_Finder_Data_ACC.xlsx",
+      "sheet": "Certification Finder Data",
+      "table": "source_038",
+      "rows": 6484
+    },
+    {
+      "path": "tcm24-63014_XLS_PA_Data_ACC.xlsx",
+      "sheet": "Professional Associations",
+      "table": "source_039",
+      "rows": 2463
+    }
+  ],
+  "issues": [],
+  "military": {
+    "counts": {
+      "military_public_sources": 207,
+      "military_codes": 30598,
+      "military_code_observations": 114462,
+      "military_descriptions": 5174,
+      "military_code_descriptions": 5025,
+      "military_rank_evidence": 4581,
+      "military_civilian_links": 44372,
+      "military_description_features": 32556
+    },
+    "branches": [
+      {
+        "branch": "Air Force",
+        "codes": 9445,
+        "codes_with_descriptions": 879,
+        "codes_without_descriptions": 8566,
+        "source_status_counts": {
+          "active_in_snapshot": 3399,
+          "listed_in_manual": 257,
+          "obsolete_in_snapshot": 5715,
+          "supplemental_only": 74
+        }
+      },
+      {
+        "branch": "Army",
+        "codes": 2823,
+        "codes_with_descriptions": 872,
+        "codes_without_descriptions": 1951,
+        "source_status_counts": {
+          "active_in_snapshot": 346,
+          "listed_in_manual": 926,
+          "obsolete_in_snapshot": 1532,
+          "supplemental_only": 19
+        }
+      },
+      {
+        "branch": "Coast Guard",
+        "codes": 282,
+        "codes_with_descriptions": 22,
+        "codes_without_descriptions": 260,
+        "source_status_counts": {
+          "active_in_snapshot": 91,
+          "listed_in_manual": 21,
+          "obsolete_in_snapshot": 169,
+          "supplemental_only": 1
+        }
+      },
+      {
+        "branch": "Marine Corps",
+        "codes": 2176,
+        "codes_with_descriptions": 848,
+        "codes_without_descriptions": 1328,
+        "source_status_counts": {
+          "active_in_snapshot": 208,
+          "listed_in_manual": 848,
+          "obsolete_in_snapshot": 1117,
+          "supplemental_only": 3
+        }
+      },
+      {
+        "branch": "Navy",
+        "codes": 12268,
+        "codes_with_descriptions": 1195,
+        "codes_without_descriptions": 11073,
+        "source_status_counts": {
+          "active_in_snapshot": 5013,
+          "listed_in_manual": 1105,
+          "obsolete_in_snapshot": 6144,
+          "supplemental_only": 6
+        }
+      },
+      {
+        "branch": "Space Force",
+        "codes": 3604,
+        "codes_with_descriptions": 5,
+        "codes_without_descriptions": 3599,
+        "source_status_counts": {
+          "active_in_snapshot": 3059,
+          "listed_in_manual": 5,
+          "obsolete_in_snapshot": 540
+        }
+      }
+    ],
+    "issues": {
+      "career_page_without_exact_code_link": 72,
+      "identifier_not_current": 32,
+      "identifier_requires_referenced_table": 54,
+      "no_explicit_pay_grade_evidence": 28464,
+      "no_normalized_rank_range_in_marine_header": 31,
+      "no_public_description_imported": 26777
+    },
+    "unresolved_civilian_links": 289,
+    "consolidation": {
+      "removed_by_branch": {
+        "Air Force": 4141,
+        "Coast Guard": 35,
+        "Navy": 140,
+        "Space Force": 3321
+      },
+      "removed": 7637,
+      "level_descriptions": 958
+    },
+    "rules_version": "public-descriptions-v1",
+    "snapshot_scope": "Public DMDC 2024 catalog plus saved public branch manuals and recruiting descriptions. Historical and auxiliary codes retained.",
+    "sources": [
+      {
+        "source_id": "army_classification",
+        "title": "Army enlisted classification system, Table 9-2",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/8f9be702/chapter-9-enlisted-classification-system.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "army_enlisted",
+        "title": "Army enlisted MOS specifications, public consolidation",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/20612de5/chapter-10c-enlisted-mos-specifications.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "army_enlisted_identifiers",
+        "title": "Army Chapter 12, enlisted SQI and ASI specifications",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/1b53beff/chapter-12-enlisted-identifiers.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "army_ksa_2017",
+        "title": "RAND Army KSA civilian crosswalk",
+        "publisher": "O*NET / U.S. Department of Labor",
+        "url": "https://www.onetcenter.org/dl_files/2010/army_ksa_crosswalk.xlsx",
+        "published_date": "2017",
+        "extraction_method": "download",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "army_officer",
+        "title": "Army officer branches and functional areas",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/e1190672/chapter-3-officer-branches-and-fas.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "army_officer_identifiers",
+        "title": "Army Chapter 4, officer skill identifier specifications",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/91054acc/chapter-4-officer-skill-identifiers.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "army_warrant",
+        "title": "Army warrant officer MOS specifications",
+        "publisher": "U.S. Army",
+        "url": "https://api.army.mil/e2/c/downloads/2025/12/04/720183c2/chapter-8b-wo-specifications.pdf",
+        "published_date": "2025-12-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "citm_2024",
+        "title": "ASVAB Careers in the Military supplemental codes and links",
+        "publisher": "O*NET / U.S. Department of Labor",
+        "url": "https://www.onetcenter.org/dl_files/2019/citm_supplemental_data.xlsx",
+        "published_date": "2024-08",
+        "extraction_method": "download",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "cool_2024",
+        "title": "DoD COOL supplemental codes and civilian links",
+        "publisher": "O*NET / U.S. Department of Labor",
+        "url": "https://www.onetcenter.org/dl_files/2019/cool_supplemental_data.xlsx",
+        "published_date": "2024-08",
+        "extraction_method": "download",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "daf_enlisted_2026",
+        "title": "Department of the Air Force enlisted classification directory, April 30, 2026",
+        "publisher": "U.S. Department of the Air Force; public Texas Military Department copy",
+        "url": "https://tmd.texas.gov/Data/Sites/1/media/tmd-jobs/ang-dsg-vacancy/fy26/quarter-3/air-force-enlisted-classification-directory-afecd-30-april-2025.pdf",
+        "published_date": "2026-04-30",
+        "extraction_method": "download",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "daf_officer_2026",
+        "title": "Department of the Air Force officer classification directory, April 30, 2026",
+        "publisher": "U.S. Department of the Air Force; public Texas Military Department copy",
+        "url": "https://tmd.texas.gov/Data/Sites/1/media/tmd-jobs/ang-dsg-vacancy/fy26/quarter-3/air-force-officer-classification-directory-afocd-30-april-2025.pdf",
+        "published_date": "2026-04-30",
+        "extraction_method": "download",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "dmdc_2024",
+        "title": "DMDC Military Occupational Classification crosswalk, July 2024 / August 2024 release",
+        "publisher": "Defense Manpower Data Center via O*NET",
+        "url": "https://www.onetcenter.org/dl_files/2019/military_crosswalk.zip",
+        "published_date": "2024-08",
+        "extraction_method": "download",
+        "coverage_note": "Status A/O is as of this snapshot, not a current recruiting availability claim."
+      },
+      {
+        "source_id": "marine_fy27",
+        "title": "NAVMC 1200.1M, effective October 1, 2026",
+        "publisher": "U.S. Marine Corps",
+        "url": "https://www.marines.mil/Portals/1/Publications/NAVMC%201200.1M%20%28SECURED%29.pdf?ver=QvLxU3pzxGuEJ9nrIYZD5A%3D%3D",
+        "published_date": "2026-03-02",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "navy_nec",
+        "title": "NAVPERS 18068F Volume II, April 2025 archive",
+        "publisher": "U.S. Navy",
+        "url": "https://www.mynavyhr.navy.mil/Portals/55/Reference/NEOCS/Vol2/Entire_NEOCS_Vol_II_Apr_25.pdf",
+        "published_date": "2025-04",
+        "extraction_method": "public_web_text",
+        "coverage_note": "Complete indexed public text, checked for missing lines. SHA-256 applies to extracted snapshot, not the PDF bytes."
+      },
+      {
+        "source_id": "public_af_careers_0000",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=0",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0010",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=10",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0020",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=20",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0030",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=30",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0040",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=40",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0050",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=50",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0060",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=60",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0070",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=70",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0080",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=80",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0090",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=90",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0100",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=100",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0110",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=110",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0120",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=120",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0130",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=130",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0140",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=140",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0150",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=150",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0160",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=160",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0170",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=170",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0180",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=180",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0190",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=190",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0200",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=200",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0210",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=210",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "public_af_careers_0220",
+        "title": "Official Air Force public career catalog page",
+        "publisher": "U.S. Air Force recruiting",
+        "url": "https://www.airforce.com/bin/api/careers?careersRootPath=/content/airforce/en/careers&limit=10&offset=220",
+        "published_date": null,
+        "extraction_method": "public_json",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_aet",
+        "title": "Avionics Electrical Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/aet",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_amt",
+        "title": "Aviation Maintenance Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/amt",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_ast",
+        "title": "Aviation Survival Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/ast",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_bm",
+        "title": "Boatswain\u2019s Mate \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/bm",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_cms",
+        "title": "Cyber Mission Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/cms",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_cs",
+        "title": "Culinary Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/cs",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_dc",
+        "title": "Damage Controlman \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/dc",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_dv",
+        "title": "Diver \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/dv",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_em",
+        "title": "Electrician\u2019s Mate \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/em",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_et",
+        "title": "Electronics Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/et",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_gm",
+        "title": "Gunner\u2019s Mate \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/gm",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_hs",
+        "title": "Health Services Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/hs",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_is",
+        "title": "Intelligence Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/is",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_it",
+        "title": "Information Systems Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/it",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_me",
+        "title": "Maritime Enforcement Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/me",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_mk",
+        "title": "Machinery Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/mk",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_mst",
+        "title": "Marine Science Technician \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/mst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_afloat",
+        "title": "Afloat \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/afloat",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_aviation",
+        "title": "Aviation \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/aviation",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_engineering-c5i",
+        "title": "Engineering & C5I \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/engineering-c5i",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_healthcare",
+        "title": "Healthcare \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/healthcare",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_prevention",
+        "title": "Prevention \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/prevention",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_response",
+        "title": "Response \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/response",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_officer_support",
+        "title": "Support \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/officer/support",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_os",
+        "title": "Operations Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/os",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_pa",
+        "title": "Public Affairs Specialist \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/pa",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_sk",
+        "title": "Storekeeper \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/sk",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_cg_yn",
+        "title": "Yeoman \u2014 official public career description",
+        "publisher": "Coast Guard recruiting",
+        "url": "https://www.gocoastguard.com/careers/enlisted/yn",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aerographers-mate",
+        "title": "Aerographer\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/aerographers-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aerospace-experimental-psychology",
+        "title": "Aerospace Experimental Psychologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/aerospace-experimental-psychology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aerospace-operational-physiology",
+        "title": "Aerospace & Operational Physiologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/aerospace-operational-physiology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_air-traffic-controller",
+        "title": "Air Traffic Controller \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/air-traffic-controller",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_air-vehicle-pilot",
+        "title": "Air Vehicle Pilot \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/air-vehicle-pilot",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircraft-handling-officer",
+        "title": "Aircraft Handling Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aircraft-handling-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircrew-rescue-swimmer",
+        "title": "Aircrew Rescue Swimmer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/special-operations/aircrew-rescue-swimmer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircrewman-helicopter",
+        "title": "Aircrewman Helicopter \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aircrewman-helicopter",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircrewman-mechanical",
+        "title": "Aircrewman Mechanical \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aircrewman-mechanical",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircrewman-operator",
+        "title": "Aircrewman Operator \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aircrewman-operator",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aircrewman-tactical-romeo-helicopter",
+        "title": "Aircrewman Tactical Romeo Helicopter \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aircrewman-tactical-romeo-helicopter",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_audiology",
+        "title": "Audiologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/audiology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-boatswains-mate-fuel",
+        "title": "Aviation Boatswain\u2019s Mate \u2013 Fuel \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aviation-boatswains-mate-fuel",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-boatswains-mate-handling",
+        "title": "Aviation Boatswain\u2019s Mate \u2013 Aircraft Handling \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aviation-boatswains-mate-handling",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-boatswains-mate-launch-and-recovery",
+        "title": "Aviation Boatswain\u2019s Mate \u2013 Launch & Recovery \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aviation-boatswains-mate-launch-and-recovery",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-electricians-mate",
+        "title": "Aviation Electrician\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-electricians-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-electronics-technician",
+        "title": "Aviation Electronics Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/aviation-electronics-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-machinists-mate",
+        "title": "Aviation Machinist\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-machinists-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-maintenance-administrationman",
+        "title": "Aviation Maintenance Administrationman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/aviation-maintenance-administrationman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-maintenance-duty-officer",
+        "title": "Aviation Maintenance Duty Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aviation-maintenance-duty-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-ordnanceman",
+        "title": "Aviation Ordnanceman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/aviation-ordnanceman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-structural-mechanic",
+        "title": "Aviation Structural Mechanic \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-structural-mechanic",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-structural-mechanic-safety-equipment",
+        "title": "Aviation Structural Mechanic \u2013 Safety Equipment \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-structural-mechanic-safety-equipment",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-support-equipment-technician",
+        "title": "Aviation Support Equipment Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-support-equipment-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_aviation-survival-equipmentman",
+        "title": "Aviation Survival Equipmentman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/aviation-survival-equipmentman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_biochemistry",
+        "title": "Research Biochemist & Forensic Toxicologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/biochemistry",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_boatswains-mate",
+        "title": "Boatswain\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/boatswains-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_builder",
+        "title": "Builder \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/builder",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_catapult-officer",
+        "title": "Catapult Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/catapult-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_civil-engineering",
+        "title": "Civil Engineer Corps (CEC) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/civil-engineering",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_clinical-psychology",
+        "title": "Clinical Psychologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/clinical-psychology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_communications-systems-warfare-officer",
+        "title": "Communications Systems Warfare Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/communications-systems-warfare-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_construction-electrician",
+        "title": "Construction Electrician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/construction-electrician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_construction-mechanic",
+        "title": "Construction Mechanic \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/construction-mechanic",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cryptologic-technician-interpretive",
+        "title": "Cryptologic Technician Interpretive \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cryptologic-technician-interpretive",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cryptologic-technician-maintenance",
+        "title": "Cryptologic Technician Maintenance \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cryptologic-technician-maintenance",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cryptologic-technician-technical",
+        "title": "Cryptologic Technician Technical \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cryptologic-technician-technical",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cryptologic-warfare-officer",
+        "title": "Cryptologic Warfare Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cryptologic-warfare-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_culinary-specialist",
+        "title": "Culinary Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/culinary-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cyber-warfare-engineer",
+        "title": "Cyber Warfare Engineer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cyber-warfare-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_cyber-warfare-technician",
+        "title": "Cyber Warfare Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/cyber-warfare-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_damage-controlman",
+        "title": "Damage Controlman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/first-responder/damage-controlman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_dentist",
+        "title": "Dentist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/dentist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_dietitian",
+        "title": "Registered Dietitian \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/dietitian",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_electricians-mate",
+        "title": "Electrician\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/electricians-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_electricians-mate-nuclear",
+        "title": "Electrician\u2019s Mate (Nuclear) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/electricians-mate-nuclear",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_electronics",
+        "title": "Electronics Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/electronics",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_electronics-technician-navigation",
+        "title": "Electronics Technician Navigation \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/electronics-technician-navigation",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_electronics-technician-nuclear",
+        "title": "Electronics Technician (Nuclear) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/electronics-technician-nuclear",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_engineering-aide",
+        "title": "Engineering Aide \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/engineering-aide",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_engineering-duty-officer",
+        "title": "Engineering Duty Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/engineering-duty-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_engineman",
+        "title": "Engineman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/engineman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_entomology",
+        "title": "Entomologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/entomology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_environmental-health",
+        "title": "Environmental Health Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/environmental-health",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_equipment-operator",
+        "title": "Equipment Operator \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/equipment-operator",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_explosive-ordnance-disposal-technician",
+        "title": "Explosive Ordnance Disposal Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/special-operations/explosive-ordnance-disposal-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_fire-control-technician",
+        "title": "Fire Control Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/fire-control-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_fire-controlman",
+        "title": "Fire Controlman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/fire-controlman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_fixed-wing-pilot",
+        "title": "Fixed Wing Pilot \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/fixed-wing-pilot",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_gas-turbine-systems-technician-electrical",
+        "title": "Gas Turbine Systems Technician \u2013 Electrical \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/gas-turbine-systems-technician-electrical",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_gas-turbine-systems-technician-mechanical",
+        "title": "Gas Turbine Systems Technician \u2013 Mechanical \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/gas-turbine-systems-technician-mechanical",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_gunners-mate",
+        "title": "Gunner\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/gunners-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_health-care-administration",
+        "title": "Health Care Administrator \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/health-care-administration",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_helicopter-pilot",
+        "title": "Helicopter Pilot \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/helicopter-pilot",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_hospital-corpsman",
+        "title": "Hospital Corpsman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/hospital-corpsman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_hospital-corpsman-atf",
+        "title": "Hospital Corpsman Advanced Technical Field \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/hospital-corpsman-atf",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_hull-maintenance-technician",
+        "title": "Hull Maintenance Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/hull-maintenance-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_human-resources-officer",
+        "title": "Human Resources Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/human-resources-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_industrial-hygiene",
+        "title": "Industrial Hygiene Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/industrial-hygiene",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_information-systems-technician",
+        "title": "Information Systems Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/information-systems-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_intelligence-officer",
+        "title": "Intelligence Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/intelligence-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_interior-communications-electrician",
+        "title": "Interior Communications Electrician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/interior-communications-electrician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_jag",
+        "title": "Judge Advocate General\u2019s Corps (JAG) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/legal/jag",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_legalman",
+        "title": "Legalman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/legal/legalman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_logistics-specialist",
+        "title": "Logistics Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/logistics-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_machinery-repairman",
+        "title": "Machinery Repairman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/machinery-repairman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_machinists-mate",
+        "title": "Machinist\u2019s Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/machinists-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_machinists-mate-auxiliary",
+        "title": "Machinist\u2019s Mate Auxiliary \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/machinists-mate-auxiliary",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_machinists-mate-nuclear",
+        "title": "Machinist\u2019s Mate (Nuclear) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/machinists-mate-nuclear",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_maritime-cyber-warfare-officer",
+        "title": "Maritime Cyber Warfare Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/maritime-cyber-warfare-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_mass-communication-specialist",
+        "title": "Mass Communication Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/arts-communications/mass-communication-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_master-at-arms",
+        "title": "Master-at-Arms \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/first-responder/master-at-arms",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_medical-technologist",
+        "title": "Medical Technologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/medical-technologist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_meteorology-oceanography",
+        "title": "Meteorology & Oceanography Officer (METOC) \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/meteorology-oceanography",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_microbiology",
+        "title": "Microbiologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/microbiology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_mineman",
+        "title": "Mineman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/industrial-mechanical/mineman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_missile-technician",
+        "title": "Missile Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/electronics-technology/missile-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_mortician",
+        "title": "Mortician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/mortician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_naval-aircrewman-avionics",
+        "title": "Naval Aircrewman Avionics \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/naval-aircrewman-avionics",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_naval-flight-officer",
+        "title": "Naval Flight Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/aviation/naval-flight-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_naval-reactors-engineer",
+        "title": "Naval Reactors Engineer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/naval-reactors-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_navy-chaplain",
+        "title": "Navy Chaplain \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/religious-services/navy-chaplain",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_navy-diver",
+        "title": "Navy Diver \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/special-operations/navy-diver",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_navy-intelligence-specialist",
+        "title": "Intelligence Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/navy-intelligence-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_navy-musician",
+        "title": "Navy Musician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/arts-communications/navy-musician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_navy-seal",
+        "title": "Navy SEAL \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/special-operations/navy-seal",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_nptu-nuclear-power-training-unit-instructor",
+        "title": "Nuclear Power Training Unit Instructor \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/nptu-nuclear-power-training-unit-instructor",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_nupoc-instructor",
+        "title": "Nuclear Power School Instructor \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/nupoc-instructor",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_nupoc-submarine-officer",
+        "title": "Submarine Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/nupoc-submarine-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_nursing",
+        "title": "Navy Nurse \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/nursing",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_occupational-therapy",
+        "title": "Occupational Therapist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/occupational-therapy",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_operations-specialist",
+        "title": "Operations Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/operations-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_optometry",
+        "title": "Optometrist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/optometry",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_personnel-specialist",
+        "title": "Personnel Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/personnel-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_pharmacy",
+        "title": "Pharmacist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/pharmacy",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_physical-therapy",
+        "title": "Physical Therapist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/physical-therapy",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_physician",
+        "title": "Physician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/physician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_physician-assistant",
+        "title": "Physician Assistant \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/physician-assistant",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_podiatry",
+        "title": "Podiatrist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/podiatry",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_public-affairs-officer",
+        "title": "Public Affairs Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/arts-communications/public-affairs-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_quartermaster",
+        "title": "Quartermaster \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/quartermaster",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_radiation-health",
+        "title": "Radiation Health Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/radiation-health",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_religious-program-specialist",
+        "title": "Religious Program Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/religious-services/religious-program-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_research-physiology",
+        "title": "Research Physiologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/research-physiology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_research-psychology",
+        "title": "Research Psychologist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/research-psychology",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_retail-services-specialist",
+        "title": "Retail Services Specialist \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/retail-services-specialist",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_social-work",
+        "title": "Social Worker \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/medical/social-work",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_sonar-technician",
+        "title": "Sonar Technician \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/sonar-technician",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_special-warfare-combat-crewman",
+        "title": "Special Warfare Combat Crewman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/special-operations/special-warfare-combat-crewman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_steelworker",
+        "title": "Steelworker \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/steelworker",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_supply-corps-officer",
+        "title": "Supply Corps Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/supply-corps-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_surface-warfare-officer-nuclear",
+        "title": "Nuclear Surface Warfare Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/surface-warfare-officer-nuclear",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_surface-warfare-officer-swo",
+        "title": "Surface Warfare Officer \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/intelligence-information-cryptology/surface-warfare-officer-swo",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_torpedomans-mate",
+        "title": "Torpedoman's Mate \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/science-engineering/torpedomans-mate",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_utilitiesman",
+        "title": "Utilitiesman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/construction/utilitiesman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_navy_yeoman",
+        "title": "Yeoman \u2014 official public career description",
+        "publisher": "Navy recruiting",
+        "url": "https://www.navy.com/careers-benefits/careers/business-logistics-administration/yeoman",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_aeronautical-engineer",
+        "title": "Aeronautical Engineer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/aeronautical-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_all-source-analyst",
+        "title": "All Source Analyst \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/all-source-analyst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_astronautical-engineer",
+        "title": "Astronautical Engineer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/astronautical-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_computer-systems-engineer",
+        "title": "Computer Systems Engineer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/computer-systems-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_cryptologic-analyst",
+        "title": "CRYPTOLOGIC ANALYST \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/cryptologic-analyst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_cyber-operations",
+        "title": "Cyber Operations \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/cyber-operations",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_cyberspace-effects-operations-officer",
+        "title": "Cyberspace Effects Operations Officer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/cyberspace-effects-operations-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_electrical-electronic-engineer",
+        "title": "Electrical/Electronic Engineer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/electrical-electronic-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_geospatial-intelligence-analyst",
+        "title": "Geospatial Intelligence Analyst \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/geospatial-intelligence-analyst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_human-factors-engineer-human-systems-integration",
+        "title": "Human Factors Engineer/Human Systems Integration \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/human-factors-engineer-human-systems-integration",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_intelligence-officer",
+        "title": "Intelligence Officer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/intelligence-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_mechanical-engineer",
+        "title": "Mechanical Engineer Officer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/mechanical-engineer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_signals-intelligence-analyst",
+        "title": "Signals Intelligence Analyst \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/signals-intelligence-analyst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_space-operations-officer",
+        "title": "Space Operations Officer \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/officer-careers/space-operations-officer",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_space-systems-operator",
+        "title": "Space Systems Operator \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/space-systems-operator",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      },
+      {
+        "source_id": "web_sf_targeting-analyst",
+        "title": "Targeting Analyst \u2014 official public career description",
+        "publisher": "Space Force recruiting",
+        "url": "https://www.spaceforce.com/enlisted-careers/targeting-analyst",
+        "published_date": null,
+        "extraction_method": "public_html",
+        "coverage_note": ""
+      }
+    ]
+  }
+}

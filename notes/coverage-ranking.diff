@@ -1,0 +1,332 @@
+--- a/src/career_matching.py
++++ b/src/career_matching.py
+@@ -1,6 +1,7 @@
+ """Explainable SQLite career discovery and target comparison (experimental v1).
+ 
+-Scores describe selected-input relevance, not hiring probability or readiness.
++Scores blend selected-input relevance with coverage of the target's rated
++profile. They are not a hiring probability or proof of readiness.
+ Run: python -m src.career_matching --profile examples/matching_profile.json
+ """
+ 
+@@ -14,7 +15,7 @@
+ from .catalog import connect, pagination
+ from .build_catalog import DEFAULT_DATABASE
+ 
+-VERSION = 'career-matching-v2'
++VERSION = 'career-matching-v3'
+ # Product hypotheses, not coefficients established by research.
+ DEFAULT_WEIGHTS = {'skills':30, 'knowledge':20, 'activities':20, 'tools':10,
+                    'interests':10, 'abilities':0}
+@@ -25,6 +26,13 @@
+           'specific_interests':'interests', 'abilities':'abilities'}
+ HELD = {'self_reported', 'verified'}
+ STATUSES = HELD | {'not_held', 'unknown', 'suggested', 'rejected'}
++# Share of the final score taken by coverage of the occupation's importance-rated
++# skills, knowledge, and work activities. The rest is selected-input relevance.
++# Without it, a job where the user holds 3 of 40 important skills can outrank one
++# where they hold 30 of 40. 0.5 is a product hypothesis to evaluate, like the weights.
++DEFAULT_COVERAGE_SHARE = 0.5
++COVERAGE_CATEGORIES = ('essential_skills','transferable_skills','knowledge','work_activities')
++_TOTALS_CACHE = {}
+ DEGREES = {'none':0, 'high_school':1, 'associates':2, 'bachelors':3,
+            'masters':4, 'doctorate':5}
+ 
+@@ -169,8 +177,10 @@
+ 
+ 
+ class CareerMatcher:
+-    def __init__(self,db,profile,weights=None,requirements=None):
++    def __init__(self,db,profile,weights=None,requirements=None,coverage_share=DEFAULT_COVERAGE_SHARE):
+         self.db=db;self.profile=profile
++        self.coverage_share=number(coverage_share,'coverage_share',0,1)
++        self._importance_totals=None
+         self.selections=normalize_profile(db,profile)
+         self.weights=dict(DEFAULT_WEIGHTS)
+         if weights is not None and not isinstance(weights,dict):
+@@ -219,6 +229,49 @@
+                 'level_source_reference':entry.get('LV'),
+                 'contribution':salience*adequacy if item['status'] in HELD else 0.0}
+ 
++    def importance_totals(self):
++        """Normalized importance mass of each occupation's rated coverage profile."""
++        if self._importance_totals is None:
++            # The catalog is read-only, so cache per database file and modification
++            # time; a rebuilt catalog gets a fresh total. In-memory databases are not cached.
++            path=next((row[2] for row in self.db.execute('PRAGMA database_list') if row[1]=='main'),'')
++            key=(path,Path(path).stat().st_mtime_ns) if path and Path(path).is_file() else None
++            if key in _TOTALS_CACHE:
++                self._importance_totals=_TOTALS_CACHE[key]
++                return self._importance_totals
++            placeholders=','.join('?' for _ in COVERAGE_CATEGORIES)
++            self._importance_totals={row[0]:row[1] for row in self.db.execute(
++                "SELECT r.soc_code, SUM(MAX(0, (r.value-s.minimum)*1.0/(s.maximum-s.minimum))) "
++                "FROM occupation_ratings r JOIN features f USING(feature_id) JOIN scales s USING(scale_id) "
++                f"WHERE r.scale_id='IM' AND s.maximum>s.minimum AND f.category_id IN ({placeholders}) "
++                "AND COALESCE(r.recommend_suppress,'N')<>'Y' AND COALESCE(r.not_relevant,'N')<>'Y' "
++                "GROUP BY r.soc_code",COVERAGE_CATEGORIES)}
++            if key is not None:
++                _TOTALS_CACHE.clear()
++                _TOTALS_CACHE[key]=self._importance_totals
++        return self._importance_totals
++
++    def coverage(self,soc):
++        """Importance-weighted share of the target's rated profile the user holds.
++
++        Matches assessment()['documented_support_pct']: held items count at their
++        level adequacy; unknown, suggested, and not-held items count as zero.
++        None means the occupation has no importance-rated profile to cover.
++        """
++        total=self.importance_totals().get(soc)
++        if not total:
++            return None
++        supported=0.0
++        for item in self.selections.values():
++            if item['status'] not in HELD or item['category_id'] not in COVERAGE_CATEGORIES:
++                continue
++            rating=self.evidence[soc].get(item['feature_id'],{}).get('IM')
++            if not rating or rating['maximum']<=rating['minimum']:
++                continue
++            weight=max(0,(rating['value']-rating['minimum'])/(rating['maximum']-rating['minimum']))
++            supported+=weight*self.feature_match(soc,item)['level_adequacy']
++        return 100*supported/total
++
+     def compare(self,soc,include_gaps=True):
+         if soc not in self.jobs:
+             raise ValueError(f'Unknown occupation: {soc}')
+@@ -234,18 +287,25 @@
+         checks=qualification_checks(self.profile,self.selections,self.requirements.get(soc,[]),soc)
+         education=[c for c in checks if c['kind'] in ('minimum_degree','degree_field')]
+         denominator=sum(g['weight'] for g in groups.values())
+-        score=sum(g['weight']*g['score'] for g in groups.values())/denominator if denominator else None
++        relevance=sum(g['weight']*g['score'] for g in groups.values())/denominator if denominator else None
++        coverage=self.coverage(soc)
++        # An occupation without a rated profile earns no coverage credit, rather than
++        # being ranked on relevance alone from a handful of unrated associations.
++        score=None if relevance is None else (1-self.coverage_share)*relevance+self.coverage_share*(coverage or 0)
+         for group in groups.values():
+             group['effective_weight_pct']=100*group['weight']/denominator
+             group['points']=group['score']*group['weight']/denominator
+             group['score']=round(group['score'],4)
+         result={**self.jobs[soc],'algorithm_version':VERSION,
+                 'score':round(score,4) if score is not None else None,
+-                'score_kind':'selected_input_relevance','groups':groups,
++                'score_kind':'relevance_and_coverage',
++                'relevance_score':round(relevance,4) if relevance is not None else None,
++                'coverage_pct':round(coverage,4) if coverage is not None else None,
++                'coverage_share':self.coverage_share,'groups':groups,
+                 'qualification_status':qualification_status(checks),'qualification_checks':checks,
+                 'education_status':'assessed' if education and all(c['status']!='unknown' for c in education) else 'unassessed',
+                 'features':features,'unscored_selections':[i['feature_id'] for i in self.selections.values() if i['group'] is None or self.weights.get(i['group'],0)==0],
+-                'interpretation':'Experimental selected-input relevance, not hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Unassessed domains are excluded; effective weights are shown.'}
++                'interpretation':'Experimental score blending selected-input relevance with coverage of the occupation\'s importance-rated skills, knowledge, and activities. Not a hiring probability or proof of readiness. Missing catalog associations are not confirmed skill gaps. Effective weights and the coverage share are shown.'}
+         if include_gaps:
+             result['assessment']=self.assessment(soc)
+         return result
+@@ -427,6 +487,8 @@
+     parser.add_argument('--listing',type=Path,action='append',default=[])
+     parser.add_argument('--limit',type=int,default=20)
+     parser.add_argument('--offset',type=int,default=0)
++    parser.add_argument('--coverage-share',type=float,default=DEFAULT_COVERAGE_SHARE,
++                        help='Share of the score from target coverage, 0 to 1 (default 0.5)')
+     args=parser.parse_args()
+     if args.listing and args.target:
+         parser.error('Choose --listing for posting comparison or --target for occupation comparison')
+@@ -434,7 +496,7 @@
+         parser.error('Listing comparisons take their criteria and weights from the listing file')
+     read=lambda path: json.loads(path.read_text(encoding='utf-8')) if path else None
+     with connect(args.database) as db:
+-        matcher=CareerMatcher(db,read(args.profile),read(args.weights),read(args.requirements))
++        matcher=CareerMatcher(db,read(args.profile),read(args.weights),read(args.requirements),args.coverage_share)
+         if args.listing:
+             result=[matcher.compare_listing(read(path)) for path in args.listing]
+         else:
+--- a/app/app.js
++++ b/app/app.js
+@@ -1179,11 +1179,16 @@
+   const card = el("article", null, "result");
+   card.append(el("h3", result.title));
+   const measures = el("div", null, "metrics");
+-  measures.append(metric(pct(result.score), "Profile relevance"),
+-    metric(pct(result.assessment.assessed_importance_coverage_pct), "Evidence coverage"));
+-  card.append(measures, scoreBar(result.score, "Profile relevance"));
++  measures.append(metric(pct(result.score), "Match score"),
++    metric(pct(result.coverage_pct), "Skill coverage"),
++    metric(pct(result.relevance_score), "Profile relevance"));
++  card.append(measures, scoreBar(result.score, "Match score"));
+   const details = el("details");
+-  details.append(el("summary", "Score breakdown"), el("p", result.description));
++  const share = Math.round((result.coverage_share ?? 0) * 100);
++  details.append(el("summary", "Score breakdown"), el("p", result.description),
++    el("p", `Match score combines profile relevance (${100 - share}%) with skill coverage (${share}%). ` +
++      "Skill coverage is the share of this job's important skills, knowledge, and activities that you hold. " +
++      `Evidence coverage, including skills marked not held: ${pct(result.assessment.assessed_importance_coverage_pct)}.`, "muted"));
+   const groups = el("div", null, "pills");
+   for (const [name, group] of Object.entries(result.groups)) {
+     groups.append(el("span", names(name) + " · " + group.points.toFixed(1) + " points", "pill"));
+--- a/tests/test_career_matching.py
++++ b/tests/test_career_matching.py
+@@ -56,20 +56,20 @@
+ 
+     def test_component_weights_and_source_scale_normalization(self):
+         m=self.matcher(['skill','know'])
+-        self.assertEqual(m.compare('A')['score'],100)
+-        self.assertEqual(m.compare('B')['score'],30)
++        self.assertEqual(m.compare('A')['relevance_score'],100)
++        self.assertEqual(m.compare('B')['relevance_score'],30)
+         self.assertEqual(m.compare('A')['groups']['skills']['effective_weight_pct'],60)
+         self.assertEqual(m.compare('A')['features'][0]['source_reference']['scale_id'],'IM')
+ 
+     def test_duplicate_selection_cannot_increase_score(self):
+-        self.assertEqual(self.matcher(['skill','know']).compare('B')['score'],
+-                         self.matcher(['skill','skill','know']).compare('B')['score'])
++        self.assertEqual(self.matcher(['skill','know']).compare('B')['relevance_score'],
++                         self.matcher(['skill','skill','know']).compare('B')['relevance_score'])
+         with self.assertRaises(ValueError):
+             self.matcher(['skill',{'feature_id':'skill','status':'not_held'}])
+ 
+     def test_missing_evidence_is_not_a_confirmed_gap(self):
+         r=self.matcher(['skill']).compare('A')
+-        self.assertEqual(r['score'],100)
++        self.assertEqual(r['relevance_score'],100)
+         self.assertLess(r['assessment']['assessed_importance_coverage_pct'],50)
+         self.assertEqual(r['assessment']['confirmed_or_reported_gaps'],[])
+         self.assertIn('other',{x['feature_id'] for x in r['assessment']['important_unassessed_features']})
+@@ -100,7 +100,7 @@
+     def test_suggestions_cannot_become_possessed_skills(self):
+         for status in ['suggested','unknown','rejected']:
+             r=self.matcher([{'feature_id':'skill','status':status}]).compare('A')
+-            self.assertIsNone(r['score'])
++            self.assertIsNone(r['relevance_score'])
+             self.assertEqual(r['assessment']['assessed_importance_coverage_pct'],0)
+ 
+     def test_explicit_absence_is_separate_from_unknown(self):
+@@ -111,25 +111,25 @@
+ 
+     def test_proficiency_uses_explicit_compatible_scale_and_is_capped(self):
+         m=self.matcher([{'feature_id':'skill','level':2,'scale_id':'LV'}])
+-        self.assertEqual(m.compare('A')['score'],50)
+-        self.assertEqual(m.compare('B')['score'],50)
++        self.assertEqual(m.compare('A')['relevance_score'],50)
++        self.assertEqual(m.compare('B')['relevance_score'],50)
+         self.assertEqual(m.compare('A')['assessment']['confirmed_or_reported_gaps'][0]['reason'],'reported_level_below_target')
+         with self.assertRaises(ValueError):
+             self.matcher([{'feature_id':'skill','level':4,'scale_id':'IM'}])
+ 
+     def test_suppression_and_unknown_source_association_do_not_fabricate_links(self):
+         r=self.matcher(['suppressed']).compare('A')
+-        self.assertEqual(r['score'],0)
++        self.assertEqual(r['relevance_score'],0)
+         self.assertIsNone(r['features'][0]['source_reference'])
+         self.assertNotIn('suppressed',{x['feature_id'] for x in r['assessment']['important_unassessed_features']})
+ 
+     def test_software_uses_published_association(self):
+-        self.assertEqual(self.matcher(['tool']).compare('A')['score'],100)
+-        self.assertEqual(self.matcher(['tool']).compare('B')['score'],0)
++        self.assertEqual(self.matcher(['tool']).compare('A')['relevance_score'],100)
++        self.assertEqual(self.matcher(['tool']).compare('B')['relevance_score'],0)
+ 
+     def test_general_activity_with_children_is_a_measured_domain(self):
+         r=self.matcher(['activity']).compare('A')
+-        self.assertEqual(r['score'],50)
++        self.assertEqual(r['relevance_score'],50)
+         self.assertIn('activities',r['groups'])
+         self.assertEqual(r['assessment']['assessed_importance_coverage_pct'],16.6667)
+ 
+@@ -139,7 +139,40 @@
+         self.assertTrue(ranked['has_more'])
+         self.assertEqual(ranked['results'][0]['score'],m.compare(ranked['results'][0]['soc_code'])['score'])
+         self.assertEqual(m.rank(1,1)['results'][0]['soc_code'],'B')
+-        self.assertEqual(m.compare('C')['score'],0)
++        self.assertEqual(m.compare('C')['relevance_score'],0)
++
++    def test_coverage_is_blended_into_score_and_matches_assessment(self):
++        m=self.matcher(['skill','know'])
++        r=m.compare('A')
++        self.assertAlmostEqual(r['coverage_pct'],r['assessment']['documented_support_pct'],places=4)
++        self.assertAlmostEqual(r['score'],0.5*r['relevance_score']+0.5*r['coverage_pct'],places=3)
++        self.assertEqual(self.matcher(['skill','know'],coverage_share=0).compare('A')['score'],r['relevance_score'])
++        with self.assertRaises(ValueError):
++            self.matcher(['skill'],coverage_share=1.5)
++
++    def test_broad_coverage_outranks_narrow_relevance(self):
++        # A: both held items are top-importance, but A also rates ten other important skills.
++        # D: the held items are less important but are everything D rates.
++        for i in range(10):
++            fid=f'wide-{i}'
++            self.db.execute("INSERT INTO features VALUES (?,'transferable_skills',?,?,NULL,NULL,1,1)",(fid,fid,fid))
++            self.db.execute("INSERT INTO occupation_ratings(soc_code,feature_id,scale_id,value,sheet_id,row_number) VALUES ('A',?,'IM',5,1,?)",(fid,200+i))
++        self.db.execute("INSERT INTO occupations VALUES ('D','Narrow profile','Narrow profile',1,1)")
++        self.db.executemany("INSERT INTO occupation_ratings(soc_code,feature_id,scale_id,value,sheet_id,row_number) VALUES ('D',?,'IM',4,1,?)",
++                            [('skill',300),('know',301)])
++        m=self.matcher(['skill','know'])
++        a,d=m.compare('A'),m.compare('D')
++        self.assertGreater(a['relevance_score'],d['relevance_score'])
++        self.assertGreater(d['coverage_pct'],a['coverage_pct'])
++        self.assertEqual(m.rank(1)['results'][0]['soc_code'],'D')
++        self.assertEqual(self.matcher(['skill','know'],coverage_share=0).rank(1)['results'][0]['soc_code'],'A')
++
++    def test_occupation_without_rated_profile_gets_no_coverage_credit(self):
++        r=self.matcher(['tool']).compare('A')
++        self.assertEqual(r['relevance_score'],100)
++        self.assertEqual(r['coverage_pct'],0)
++        self.assertEqual(r['score'],50)
++        self.assertIsNone(self.matcher(['skill']).compare('C')['coverage_pct'])
+ 
+     def test_education_does_not_get_a_bonus_without_target_criteria(self):
+         m=CareerMatcher(self.db,{'selections':['skill'],'education':{'level':'bachelors','field':'history'}})
+@@ -154,7 +187,7 @@
+         unrelated=CareerMatcher(self.db,{'selections':['skill'],'education':{'level':'bachelors','field':'history'}},requirements=requirements).compare('A')
+         none=CareerMatcher(self.db,{'selections':['skill'],'education':{'level':'none'}},requirements=requirements).compare('A')
+         unknown=self.matcher(['skill'],requirements=requirements).compare('A')
+-        self.assertEqual([r['score'] for r in (related,unrelated,none,unknown)],[100]*4)
++        self.assertEqual([r['relevance_score'] for r in (related,unrelated,none,unknown)],[100]*4)
+         self.assertEqual(related['qualification_checks'][1]['status'],'met')
+         self.assertEqual(unrelated['qualification_checks'][1]['status'],'not_met')
+         self.assertEqual(none['qualification_checks'][0]['status'],'not_met')
+@@ -165,7 +198,7 @@
+     def test_high_relevance_cannot_erase_required_credential_flag(self):
+         req={'A':[{'kind':'certification','feature_id':'cert','source_reference':'Published target license criteria'}]}
+         r=self.matcher(['skill',{'feature_id':'cert','status':'not_held'}],requirements=req).compare('A')
+-        self.assertEqual(r['score'],100)
++        self.assertEqual(r['relevance_score'],100)
+         self.assertEqual(r['qualification_status'],'not_met')
+         self.assertEqual(self.matcher(['skill'],requirements=req).compare('A')['qualification_status'],'unknown')
+ 
+--- a/docs/matching_algorithm.md
++++ b/docs/matching_algorithm.md
+@@ -79,9 +79,24 @@
+ adequacy_ji = min(1, reported_LV / occupational_LV)  # only with both LV values
+ contribution_ji = salience_ji * adequacy_ji
+ group_score_gj = 100 * sum(priority_i * contribution_ji) / sum(priority_i)
+-score_j = sum(group_weight_g * group_score_gj) / sum(active_group_weight_g)
++relevance_j = sum(group_weight_g * group_score_gj) / sum(active_group_weight_g)
++coverage_j = 100 * sum(importance_k * adequacy_jk for held k) / sum(importance_k)
++score_j = (1 - c) * relevance_j + c * coverage_j      # c = coverage share, default 0.5
+ ```
+ 
++**Coverage (added December 2, 2026, `career-matching-v3`).** Relevance alone
++averages the importance of the items a person *holds*, so a job where they hold
++3 of 40 important skills could outrank one where they hold 30 of 40. Coverage
++fixes that: `k` runs over the occupation's importance-rated skills, knowledge,
++and general work activities (`importance_k` is the normalized IM rating). Held
++items count at their LV adequacy; unknown, suggested, and not-held items count
++as zero. This equals the comparison's *documented support* figure. An
++occupation with no rated profile gets zero coverage credit. Results report
++`score`, `relevance_score`, `coverage_pct`, and `coverage_share`. The 0.5 share
++is a product hypothesis like the group weights; change it with
++`--coverage-share` or `CareerMatcher(..., coverage_share=...)`, where 0 restores
++the earlier relevance-only ranking.
++
+ Ratings use IM importance, or OI/DS for interests. Values are normalized using
+ the recorded scale limits. Associations such as software or task/activity
+ links receive binary salience 1 where there is no usable importance rating.
+@@ -98,7 +113,7 @@
+ analysis when the target has a positive importance rating for it.
+ 
+ The default LV adequacy is neutral when no comparable proficiency was entered.
+-Consequently **the discovery score is selected-input relevance, not overall
++Consequently **the relevance component is selected-input relevance, not overall
+ qualification, a hiring probability, or a complete skill match**. One very
+ relevant input can produce a high relevance score while coverage is very low.
+ Display coverage beside the score; never label this simply “90% qualified.”

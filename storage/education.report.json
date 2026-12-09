@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "institutions": 5974,
+    "program_subjects": 2325,
+    "program_occupations": 5723,
+    "offered_programs": 267408
+  },
+  "unknown_subjects_excluded": [],
+  "program_year": "2023-24",
+  "institution_year": "2024-25",
+  "mapping": "CIP 2020 / SOC 2018",
+  "retrieved_at_utc": "2026-11-12T23:43:29.511592+00:00"
+}

@@ -1,0 +1,54 @@
+{
+  "retrieved_at_utc": "2026-11-12T23:43:29.511592+00:00",
+  "sources": [
+    {
+      "filename": "hd2024.zip",
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "description": "IPEDS HD2024 institution directory, 2024-25",
+      "sha256": "d98425c123d7c0e872aec6e83960dfb501884818bf17385c340790f3d1f28345",
+      "bytes": 1088372
+    },
+    {
+      "filename": "c2024dep.zip",
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/C2024DEP.zip",
+      "description": "IPEDS C2024DEP programs offered, 2023-24; provisional release",
+      "sha256": "dafe0cbfa3a3d7deccf5ebe31acff8cfeaa06a8eac4cc296c115bf41708807ba",
+      "bytes": 1440373
+    },
+    {
+      "filename": "cip2020.csv",
+      "url": "https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv",
+      "description": "NCES CIP 2020 six-digit subject titles and definitions",
+      "sha256": "6cf0882c1f5beb94981d0a1a72285ab5cf633759f45433fb909afbfb6d6b2657",
+      "bytes": 1099448
+    },
+    {
+      "filename": "cip_soc_2020.xlsx",
+      "url": "https://nces.ed.gov/ipeds/cipcode/Files/CIP2020_SOC2018_Crosswalk.xlsx",
+      "description": "NCES/BLS CIP 2020 to SOC 2018 crosswalk",
+      "sha256": "ba3d59a191b9d977a5c457a66b9348c4f2f7963aafacf72c0b80113b46bf0ab8",
+      "bytes": 428901
+    },
+    {
+      "filename": "c2024dep_dict.zip",
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/C2024DEP_Dict.zip",
+      "description": "IPEDS program/delivery variable definitions",
+      "sha256": "ad6d22aa157df85372a5fc9cf80082fc745ce3bce08d6681ade12dcd70b8bef4",
+      "bytes": 73506
+    },
+    {
+      "filename": "hd2024_dict.zip",
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024_Dict.zip",
+      "description": "IPEDS institution variable definitions",
+      "sha256": "a68c38003a9e56b1b5f444377540d5120d86cecc35855f84f1393480b862487d",
+      "bytes": 140379
+    },
+    {
+      "filename": "subject_aliases.json",
+      "url": "project:subject_aliases.json",
+      "description": "Project-maintained exact field-name aliases",
+      "sha256": "93bace9dc04aa6d4ae78e4ee6a2cb0808acde132245b326c617583ea86084991",
+      "bytes": 826
+    }
+  ]
+}

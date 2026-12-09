@@ -1,0 +1,1 @@
+const e=()=>{!function(){const e=document.getElementById("alljobs-loader"),o=e?.querySelector(".hero-heading"),t=document.createElement("span");t.className="loader-dots",o?.appendChild(t)}()};export{e as alljobs};

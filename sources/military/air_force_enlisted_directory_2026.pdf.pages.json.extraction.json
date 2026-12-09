@@ -1,0 +1,6 @@
+{
+  "source_pdf_sha256": "521e4a1b9a7b78850d4d27c29997d96a3324ce3bc1a25bf248789f6c1b165075",
+  "extracted_text_sha256": "c5920b56431b9773f3dcc7c55e0d5337429d63eac44e800675f19d0844ab65e0",
+  "pages": 409,
+  "method": "pypdf text extraction"
+}

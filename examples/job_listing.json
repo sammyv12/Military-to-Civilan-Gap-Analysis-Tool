@@ -1,0 +1,38 @@
+{
+  "listing_id": "demo-network-01",
+  "title": "Network Automation Specialist (fictional example)",
+  "soc_code": "15-1244.00",
+  "source_reference": "Synthetic posting written for this demonstration; no real employer requirements implied.",
+  "hard_requirements": [
+    {
+      "kind": "certification",
+      "feature_id": "certification:3497",
+      "listing_text": "CompTIA Security+ required.",
+      "source_reference": "Synthetic posting, mandatory qualifications"
+    }
+  ],
+  "graded_criteria": [
+    {
+      "criterion_id": "automation",
+      "kind": "proficiency",
+      "feature_id": "element:2.B.3.e",
+      "listing_text": "Write and maintain scripts for network automation.",
+      "target_level": 5,
+      "weight": 60
+    },
+    {
+      "criterion_id": "network-experience",
+      "kind": "experience_years",
+      "listing_text": "Four years of network automation experience preferred.",
+      "target_years": 4,
+      "weight": 20
+    },
+    {
+      "criterion_id": "change-planning",
+      "kind": "rubric",
+      "listing_text": "Plan and coordinate network changes.",
+      "anchors": ["No change planning experience", "Assisted with a change plan", "Owned a change plan through approval and rollout"],
+      "weight": 20
+    }
+  ]
+}

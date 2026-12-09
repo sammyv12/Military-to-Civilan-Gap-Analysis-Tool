@@ -1,0 +1,7 @@
+{
+  "described_job_records": 3187,
+  "records_with_scored_skill_candidates": 3031,
+  "pending_supported_mapping": 156,
+  "errors": [],
+  "scope": "Every occupation, duty, and skill-level description. Qualification-only identifiers are excluded from default job skills. Candidates require user confirmation; pending records can include administrative codes or descriptions without mappable curriculum/duty content."
+}

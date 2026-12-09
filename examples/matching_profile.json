@@ -1,0 +1,10 @@
+{
+  "note": "Synthetic demonstration, not a real user or an automatically granted MOS profile.",
+  "selections": [
+    {"feature_id": "element:2.B.3.e", "status": "self_reported", "level": 4, "scale_id": "LV"},
+    {"feature_id": "element:2.C.3.a", "status": "self_reported"},
+    {"feature_id": "element:2.C.9.a", "status": "self_reported"},
+    {"feature_id": "element:4.A.3.b.1", "status": "self_reported"}
+  ],
+  "education": {"level": "bachelors", "field": "history"}
+}

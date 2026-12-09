@@ -1,0 +1,62 @@
+{
+  "entries": 1619,
+  "mapped_entries": 330,
+  "skill_links": 790,
+  "branches": {
+    "Army": {
+      "entries": 222,
+      "mapped": 16,
+      "links": 28,
+      "pending_curriculum_mapping": 2,
+      "pending_public_curriculum": 204
+    },
+    "Air Force": {
+      "entries": 311,
+      "mapped": 157,
+      "links": 320,
+      "pending_curriculum_mapping": 51,
+      "pending_public_curriculum": 103
+    },
+    "Navy": {
+      "entries": 892,
+      "mapped": 44,
+      "links": 95,
+      "pending_curriculum_mapping": 9,
+      "pending_public_curriculum": 839
+    },
+    "Marine Corps": {
+      "entries": 76,
+      "mapped": 9,
+      "links": 13,
+      "pending_curriculum_mapping": 4,
+      "pending_public_curriculum": 63
+    },
+    "Coast Guard": {
+      "entries": 78,
+      "mapped": 72,
+      "links": 247,
+      "pending_curriculum_mapping": 1,
+      "pending_public_curriculum": 5
+    },
+    "Space Force": {
+      "entries": 25,
+      "mapped": 20,
+      "links": 37,
+      "pending_curriculum_mapping": 4,
+      "pending_public_curriculum": 1
+    },
+    "Joint": {
+      "entries": 15,
+      "mapped": 12,
+      "links": 50,
+      "pending_curriculum_mapping": 0,
+      "pending_public_curriculum": 3
+    }
+  },
+  "errors": [],
+  "source_sha256": {
+    "courses.json": "5e0df5799f939935601d822f03c5ae00731db68d8cbdd645484ba9ebf4f91d3f",
+    "courses_public.json": "d04a754b0d7704cca881225175d6398e9a7c7b898b282553b516127a86a84295"
+  },
+  "scope": "All imported entries and links checked for integrity and provenance. Pending entries require additional curriculum or reviewed mappings; this is not certification of exhaustive syllabus coverage."
+}

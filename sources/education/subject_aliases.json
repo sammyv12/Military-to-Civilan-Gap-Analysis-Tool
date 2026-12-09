@@ -1,0 +1,23 @@
+{
+  "description": "Project-maintained exact subject-name aliases to CIP 2020. These resolve named fields only; they never create occupation links or broaden to a CIP family.",
+  "aliases": {
+    "computer science": ["11.0701"],
+    "computer sciences": ["11.0701"],
+    "information technology": ["11.0103"],
+    "cybersecurity": ["11.1003"],
+    "cyber security": ["11.1003"],
+    "information security": ["11.1003"],
+    "network administration": ["11.1001"],
+    "networking": ["11.0901"],
+    "registered nursing": ["51.3801"],
+    "nursing": ["51.3801"],
+    "business administration": ["52.0201"],
+    "finance": ["52.0801"],
+    "psychology": ["42.0101"],
+    "biology": ["26.0101"],
+    "chemistry": ["40.0501"],
+    "mathematics": ["27.0101"],
+    "education": ["13.0101"],
+    "criminal justice": ["43.0104"]
+  }
+}

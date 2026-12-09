@@ -1,0 +1,28 @@
+alias_id,skill_id,alias
+A001,NET001,Cisco routers
+A002,NET001,Router setup
+A003,NET001,Cisco IOS router configuration
+A004,NET002,Cisco switching
+A005,NET003,VLANs
+A006,NET004,Subnetting
+A007,NET005,IP routing and troubleshooting
+A008,NET007,ACLs
+A009,NET007,Network ACL configuration
+A010,NET008,Deploy tactical networks
+A011,SYS001,Linux CLI
+A012,SYS001,Command line Linux
+A013,SYS002,Linux permissions
+A014,SYS003,Linux software updates
+A015,SYS005,Server management
+A016,SAT001,SATCOM
+A017,SAT001,Satellite communications
+A018,SAT002,Satellite antenna setup
+A019,SAT003,Satellite data links
+A020,RAD002,RoIP
+A021,RAD003,ISR data over IP
+A022,TRN001,Teaching technical skills
+A023,TRN001,Technical instructor
+A024,TRN002,Training soldiers
+A025,TRN002,Mentorship
+A026,SAT004,Teaching SATCOM
+A027,SAT004,SATCOM instruction

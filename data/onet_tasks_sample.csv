@@ -1,0 +1,32 @@
+local_task_id,career_id,onet_soc_code,onet_task_text,onet_importance_0_to_100,scale,source_edition,task_category,source_url
+15-1241.00-S01,C001,15-1241.00,Develop disaster recovery plans.,86,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S02,C001,15-1241.00,"Develop or recommend network security measures, such as firewalls, network security audits, or automated security probes.",84,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S03,C001,15-1241.00,Develop and implement solutions for network problems.,80,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S04,C001,15-1241.00,"Coordinate network operations, maintenance, repairs, or upgrades.",79,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S05,C001,15-1241.00,Coordinate installation of new equipment.,74,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S06,C001,15-1241.00,"Participate in network technology upgrade or expansion projects, including installation of hardware and software and integration testing.",71,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S07,C001,15-1241.00,"Develop conceptual, logical, or physical network designs.",69,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.00-S08,C001,15-1241.00,"Design, organize, and deliver product awareness, skills transfer, or product education sessions for staff or suppliers.",59,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.00
+15-1241.01-S01,C002,15-1241.01,Document technical specifications and operating standards for telecommunications equipment.,87,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S02,C002,15-1241.01,Provide user support by diagnosing network and device problems and implementing technical or procedural solutions.,82,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S03,C002,15-1241.01,"Use computer-aided design (CAD) software to prepare or evaluate network diagrams, floor plans, or site configurations for existing facilities, renovations, or new systems.",78,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S04,C002,15-1241.01,"Develop, maintain, or implement telecommunications disaster recovery plans to ensure business continuity.",77,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S05,C002,15-1241.01,"Install, or coordinate installation of, new or modified hardware, software, or programming modules of telecommunications systems.",77,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S06,C002,15-1241.01,Supervise maintenance of telecommunications equipment.,72,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S07,C002,15-1241.01,"Instruct in use of voice, video, and data communications systems.",69,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1241.01
+15-1241.01-S08,C002,15-1241.01,Manage user access to systems and equipment through account management and password administration.,69,IM,O*NET OnLine 2026,Supplemental,https://www.onetonline.org/link/details/15-1241.01
+15-1244.00-S01,C003,15-1244.00,"Plan, coordinate, and implement network security measures to protect data, software, and hardware.",89,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S02,C003,15-1244.00,Perform data backups and disaster recovery operations.,84,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S03,C003,15-1244.00,"Diagnose, troubleshoot, and resolve hardware, software, or other network and system problems, and replace defective components when necessary.",78,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S04,C003,15-1244.00,"Maintain and administer computer networks and related computing environments, including computer hardware, systems software, applications software, and all configurations.",77,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S05,C003,15-1244.00,Confer with network users about solutions to existing system problems.,70,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S06,C003,15-1244.00,"Design, configure, and test computer hardware, networking software and operating system software.",62,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+15-1244.00-S07,C003,15-1244.00,Train people in computer system use.,56,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/15-1244.00
+11-3021.00-S01,C004,11-3021.00,"Direct daily operations of department, analyzing workflow, establishing priorities, developing standards and setting deadlines.",78,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S02,C004,11-3021.00,"Meet with department heads, managers, supervisors, vendors, and others, to solicit cooperation and resolve problems.",78,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S03,C004,11-3021.00,Review project plans to plan and coordinate project activity.,77,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S04,C004,11-3021.00,"Assign and review the work of systems analysts, programmers, and other computer-related workers.",76,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S05,C004,11-3021.00,Provide users with technical support for computer problems.,75,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S06,C004,11-3021.00,"Develop computer information resources, providing for data security and control, strategic computing, and disaster recovery.",74,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S07,C004,11-3021.00,"Recruit, hire, train and supervise staff, or participate in staffing decisions.",72,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00
+11-3021.00-S08,C004,11-3021.00,Control operational budget and expenditures.,63,IM,O*NET OnLine 2026,Core,https://www.onetonline.org/link/details/11-3021.00

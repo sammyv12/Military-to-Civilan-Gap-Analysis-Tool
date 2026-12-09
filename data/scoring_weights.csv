@@ -1,0 +1,6 @@
+category,weight_percent,notes
+Education,25,Initial hypothesis; tune through testing
+Certifications,20,Credential credit only when actually held
+Skills,30,Weighted skill-by-skill proficiency alignment
+Relevant experience,15,Avoid overlapping year double count
+Leadership,10,Reweight if not relevant to role

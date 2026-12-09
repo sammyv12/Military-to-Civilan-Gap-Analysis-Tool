@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Military Career Match</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Crect width='56' height='56' rx='10' fill='%23112e51'/%3E%3Cpath d='M11 41V30h15V17h17m-8-8 8 8-8 8' fill='none' stroke='white' stroke-width='5' stroke-linejoin='round'/%3E%3Ccircle cx='11' cy='41' r='5' fill='%23f4c145'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#career-workspace">Skip to career profile</a>
+  <header class="topbar">
+    <a class="brand" href="#welcome" aria-label="Military Career Match home">
+      <svg class="brand-icon" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
+        <path d="M11 41V30h15V17h17m-8-8 8 8-8 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="11" cy="41" r="5" fill="#f4c145"/>
+      </svg>
+      <span>Military Career Match</span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#career-workspace" id="nav-profile">Career profile</a>
+      <a href="#saved-profiles-menu" id="nav-saved">Saved profiles</a>
+    </nav>
+  </header>
+  <main>
+    <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-copy">
+        <h1 id="welcome-title">Your service.<br>Your next chapter.</h1>
+        <p class="welcome-lead">Put the experience you earned in uniform to work in a civilian career.</p>
+        <p>Build a picture of your military career, recognize your transferable skills, and explore where they can take you next.</p>
+        <div class="actions welcome-actions">
+          <a class="primary-link" href="#career-workspace" id="start-profile">Start my career profile <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+        </div>
+        <p class="welcome-privacy">No account needed. Save profiles in this browser and download a backup for your records.</p>
+      </div>
+      <div class="welcome-guide">
+        <h2>A path built around your experience</h2>
+        <ol class="career-path">
+          <li><h3>Record your military career</h3><p>Add each job title, MOS, and the skills and qualifications you earned.</p></li>
+          <li><h3>Add your general credentials</h3><p>Include your degree and civilian certifications, such as CompTIA.</p></li>
+          <li><h3>Explore civilian matches</h3><p>Discover careers, compare occupations, or check a job posting.</p></li>
+        </ol>
+        <p class="guide-note">For service members, Veterans, and the counselors supporting them.</p>
+      </div>
+    </section>
+    <section id="career-workspace" class="career-workspace" aria-labelledby="workspace-title" tabindex="-1">
+      <div class="workspace-intro">
+        <div><h2 id="workspace-title">Build your career profile</h2><p>Start with the work you did. You can add more jobs as you go.</p></div>
+        <div id="demo-profiles" class="demo-profiles" aria-label="Demo profiles"></div>
+      </div>
+      <div class="workspace">
+      <aside class="card profile" aria-labelledby="profile-title">
+        <div class="heading-row"><h2 id="profile-title">Your profile</h2><button id="clear" class="text-button">Clear</button></div>
+        <ol id="wizard-progress" class="wizard-progress" aria-label="Profile steps"></ol>
+        <div id="rebuild-panel" class="rebuild-panel" hidden>
+          <p class="rebuild-title">Updating career data</p>
+          <p class="muted hint">The career database is being rebuilt. This page opens your profile automatically when it finishes.</p>
+          <div id="rebuild-track" class="rebuild-track" role="progressbar" aria-label="Career data update" aria-valuemin="0" aria-valuemax="100">
+            <div id="rebuild-bar" class="rebuild-bar"></div>
+          </div>
+          <p id="rebuild-detail" class="rebuild-detail hint" aria-live="polite"></p>
+        </div>
+        <section class="wizard-page" data-page="about" data-title="About you" aria-labelledby="about-title">
+          <h3 id="about-title">About you</h3>
+          <p class="muted hint">Your name becomes the profile name if you save it.</p>
+          <label for="name">Name</label>
+          <input id="name" autocomplete="name" maxlength="120">
+          <label for="zip-code">ZIP code for training and career resources</label>
+          <input id="zip-code" autocomplete="postal-code" inputmode="numeric" maxlength="10" placeholder="e.g., 21201" aria-describedby="zip-hint">
+          <p id="zip-hint" class="muted hint">Use a US ZIP code to explore local training contacts and online options for gaps in a career match.</p>
+        </section>
+        <section id="service" class="wizard-page" data-page="job" data-title="Military job" aria-labelledby="service-title" hidden>
+          <h3 id="service-title">Military job / MOS</h3>
+          <p class="muted hint">Record one job at a time. You can add more jobs after its skills and training.</p>
+          <div id="branch-step" class="step" hidden>
+            <label for="branch">Branch</label>
+            <select id="branch"></select>
+          </div>
+          <div id="title-step" class="step" hidden>
+            <label>Job title held</label>
+            <div id="title-picker"></div>
+            <button id="custom-role" type="button" class="text-button">Add my own job title</button>
+            <p id="role-selection" class="muted" hidden></p>
+          </div>
+          <div id="custom-step" class="step" hidden>
+            <label for="custom-title">Your job title</label>
+            <input id="custom-title" maxlength="120" placeholder="e.g. Satellite network planner">
+          </div>
+          <div id="mos-step" class="step" hidden>
+            <label>MOS / military occupation for this job (optional)</label>
+            <div id="military-picker"></div>
+            <button id="remove-military-code" type="button" class="text-button" hidden>Remove selected MOS</button>
+            <p class="muted hint">A catalog title suggests an MOS. You can change it for this assignment, including codes such as 00G. No school or course is required to record the job.</p>
+            <p id="military-selection" class="muted" hidden></p>
+          </div>
+          <div id="rank-step" class="step" hidden>
+            <label for="grade">Rank / pay grade held in this job (optional)</label>
+            <select id="grade"></select>
+          </div>
+          <div id="scope-step" class="step" hidden>
+            <label for="role-scope">Responsibility in this role</label>
+            <select id="role-scope"></select>
+            <p class="muted hint">Required with an MOS: it sets which skill level of the MOS (for example apprentice, journeyman or craftsman) adds its skills.</p>
+            <p id="scope-description" class="muted hint" hidden></p>
+          </div>
+          <p id="military-status" class="status" role="status" hidden></p>
+          <div class="actions"><button id="manual" type="button" class="text-button">Use civilian skills only (no military career)</button></div>
+        </section>
+        <section class="wizard-page" data-page="skills" data-title="Skills" aria-label="Skills" hidden>
+        <div id="custom-role-skills-host"></div>
+        <div id="standard-evidence-host"></div>
+        <section id="evidence-step" class="step" hidden aria-labelledby="evidence-title">
+          <h3 id="evidence-title">Skills earned in this military job</h3>
+          <p id="military-earned-context" class="muted hint"></p>
+          <p id="role-instruction" class="muted hint"></p>
+          <div id="custom-skill-sections" hidden></div>
+          <section id="role-skills-step" class="profile-section" hidden>
+            <h3>Skills linked to this job title</h3>
+            <p class="muted hint">Confirm skills you used. Skills also learned in a course count once in your profile.</p>
+            <div id="role-skill-candidates"></div>
+          </section>
+          <div id="general-skill-picker">
+            <label for="category">Skill category</label>
+            <select id="category"></select>
+            <div id="feature-picker"></div>
+          </div>
+          <section id="suggestion-step" class="profile-section" hidden aria-labelledby="suggested-title">
+            <h3 id="suggested-title">Suggested skills</h3>
+            <div id="military-results" aria-live="polite"></div>
+          </section>
+          <div id="selections"></div>
+        </section>
+        </section>
+        <section class="wizard-page" data-page="training" data-title="Military training" aria-labelledby="training-title" hidden>
+          <h3 id="training-title">Military qualifications and training</h3>
+          <section id="military-credentials-step" class="profile-section">
+            <h3>Military certifications and qualifications earned in this job / MOS</h3>
+            <p class="muted hint">Record only what you earned during this assignment. Repeat for each job held, or use this one job for your whole military career.</p>
+            <div id="military-certificate-picker"></div>
+            <div id="military-credentials"></div>
+            <label for="military-qualification-name">Other military qualification or award</label>
+            <input id="military-qualification-name" maxlength="160" placeholder="e.g. military qualification not in the catalog">
+            <button id="add-military-qualification" type="button" class="secondary">Add military qualification to this job</button>
+            <p class="muted hint">Qualifications entered by name are retained in your military history. Catalog-linked certificates are also used in matching.</p>
+            <div id="military-qualifications"></div>
+          </section>
+          <details id="military-courses-step" class="profile-section">
+            <summary>Military schools and courses completed in this job / MOS</summary>
+            <label for="course-branch">Course branch</label>
+            <select id="course-branch"></select>
+            <p class="hint">Training added here belongs to the job and MOS being edited. Choose another branch to find joint or cross-service training.</p>
+            <div id="course-picker"></div>
+            <div id="completed-courses"></div>
+          </details>
+          <section id="career-history" class="profile-section" hidden>
+            <h3>Jobs held throughout your career</h3>
+            <p class="muted hint">Matching combines all jobs and counts each skill once at its highest reported level.</p>
+            <div id="career-roles"></div>
+            <button id="add-career-role" type="button" class="secondary">Add another job title</button>
+            <details><summary id="career-skill-summary">Combined career skills</summary><div id="career-skills"></div></details>
+          </section>
+          <div id="military-next-actions" class="actions" hidden>
+            <button id="add-next-career-role" type="button" class="secondary">Add another military job</button>
+          </div>
+        </section>
+        <section id="earned-step" class="wizard-page" data-page="education" data-title="Education" aria-labelledby="earned-title" hidden>
+          <h3 id="earned-title">General education and certifications</h3>
+          <p class="muted hint">Add general credentials such as a bachelor’s degree or CompTIA Security+. These apply to your overall profile. Military qualifications belong to the job and MOS you recorded.</p>
+          <label for="degree">Highest degree</label>
+          <select id="degree"></select>
+          <div id="degree-field-step" hidden>
+            <label for="degree-field">Field of study</label>
+            <input id="degree-field" placeholder="e.g. Computer science">
+          </div>
+          <label>General civilian certifications (e.g. CompTIA)</label>
+          <div id="certificate-picker"></div>
+          <div id="credentials"></div>
+          <p id="earned-status" class="error hint" role="status" hidden></p>
+        </section>
+        <section class="wizard-page" data-page="review" data-title="Search" aria-labelledby="review-title" hidden>
+          <h3 id="review-title">Review and search matches</h3>
+          <p class="muted hint">Check your profile, then search for civilian careers that fit it. Use Back to change anything.</p>
+          <dl id="review-summary" class="review-summary"></dl>
+          <button id="search-matches" type="button" class="search-button">Search matches</button>
+          <p id="search-status" class="error hint" role="status" hidden></p>
+        </section>
+        <p id="wizard-status" class="error hint" role="status" hidden></p>
+        <div class="wizard-nav">
+          <button id="wizard-back" type="button" class="secondary">Back</button>
+          <button id="wizard-next" type="button">Next</button>
+        </div>
+        <div class="profile-section">
+          <button id="save-profile" type="button" class="secondary">Save to profile</button>
+          <p id="profile-status" class="hint" role="status"></p>
+          <details id="saved-profiles-menu">
+            <summary>Saved profiles and matches</summary>
+            <label for="saved-profile">Open a saved profile</label>
+            <select id="saved-profile"></select>
+            <p class="muted hint">Profiles use your name, MOS, and job titles. Saved profiles update automatically as you make changes.</p>
+            <div class="actions">
+              <button id="export-profiles" type="button" class="secondary">Download backup</button>
+              <button id="import-profiles" type="button" class="secondary">Import backup</button>
+              <button id="delete-profile" type="button" class="text-button">Delete profile</button>
+            </div>
+            <input id="profile-file" type="file" accept="application/json,.json" hidden>
+            <h3>Saved matches <span id="saved-match-count">(0)</span></h3>
+            <div id="saved-matches"></div>
+          </details>
+        </div>
+      </aside>
+      <section id="matching" class="card results" aria-label="Career matching" hidden>
+        <nav class="tabs" aria-label="Matching modes">
+          <button data-mode="discover" aria-pressed="true">Discover careers</button>
+          <button data-mode="compare" aria-pressed="false">Compare careers</button>
+          <button data-mode="posting" aria-pressed="false">Check a posting</button>
+          <button data-mode="insights" aria-pressed="false">Career insights</button>
+        </nav>
+        <div class="results-body">
+          <div id="mode-controls"></div>
+          <p id="status" role="status" class="status" hidden></p>
+          <div id="results"></div>
+        </div>
+      </section>
+      </div>
+    </section>
+    <dialog id="save-dialog" class="save-dialog" aria-labelledby="save-dialog-title">
+      <form method="dialog" id="save-dialog-form">
+        <h2 id="save-dialog-title">Save this profile before searching?</h2>
+        <p id="save-dialog-text">Saving keeps your profile and any matches you save in this browser, so you can come back to it later.</p>
+        <label for="save-dialog-name">Profile name</label>
+        <input id="save-dialog-name" maxlength="120" autocomplete="name">
+        <p id="save-dialog-error" class="error hint" role="status" hidden></p>
+        <div class="actions">
+          <button id="save-dialog-save" value="save">Save and search</button>
+          <button id="save-dialog-skip" value="skip" class="secondary">Search without saving</button>
+          <button id="save-dialog-cancel" value="cancel" class="text-button">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+    <footer class="site-footer">
+      <p><strong>Your experience stays yours.</strong> Profiles are saved locally in this browser. Download a backup before clearing browser data or changing devices.</p>
+      <p>Military Career Match is an independent capstone prototype, not a VA service. Matches support career exploration and do not guarantee employment.</p>
+    </footer>
+  </main>
+</body>
+</html>

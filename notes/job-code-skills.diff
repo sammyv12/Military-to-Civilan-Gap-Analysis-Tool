@@ -1,0 +1,343 @@
+--- a/src/skill_picker.py
++++ b/src/skill_picker.py
+@@ -39,35 +39,82 @@
+ """
+ 
+ 
+-def automatic_skills(db, code_id, grade, role=None):
+-    """Return up to three catalog starters per category, ranked by MOS and rank."""
+-    if not code_id or not grade or grade == "unknown":
+-        raise ValueError("Select both an MOS and rank to attach skills.")
+-    if military.profile(db, code_id, grade) is None:
++def automatic_skills(db, code_id, grade=None, role=None):
++    """Skills to show for a selected MOS, with or without a recorded rank.
++
++    Every skill the official description links to the MOS (and selected duty
++    title) is returned. Families with fewer than three are topped up from the
++    civilian occupations the MOS crosswalks to. When a code has neither, skills
++    come from another code with exactly the same title. Users can remove any.
++    """
++    if not code_id:
++        raise ValueError("Select an MOS to attach skills.")
++    if grade in ("", "unknown"):
++        grade = None
++    military.parse_grade(grade)
++    if not db.execute("SELECT 1 FROM military_codes WHERE military_code_id=?", (code_id,)).fetchone():
+         raise ValueError("Choose a military occupation from the search results.")
++    options = mos_starters(db, code_id, grade, role)
++    source = "description" if any(item["relevance"] >= 8 for item in options) else "crosswalk" if options else "none"
++    donor = None
++    if not options:
++        # Same exact title in another branch or code system, best-documented first.
++        for row in db.execute("""
++            SELECT o.military_code_id, o.branch, o.code, o.title
++            FROM military_codes c JOIN military_codes o
++              ON lower(o.title)=lower(c.title) AND o.military_code_id<>c.military_code_id
++            WHERE c.military_code_id=?
++            ORDER BY EXISTS(SELECT 1 FROM military_skill_candidates s WHERE s.military_code_id=o.military_code_id) DESC,
++                     o.branch=c.branch DESC, o.source_status<>'obsolete_in_snapshot' DESC, o.military_code_id
++            LIMIT 5
++        """, (code_id,)).fetchall():
++            options = mos_starters(db, row[0], None, None)
++            if options:
++                donor = {"military_code_id": row[0], "branch": row[1], "code": row[2], "title": row[3]}
++                for item in options:
++                    item["reason"] = f"From {row[1]} {row[2]}, which has the same job title"
++                source = "same_title"
++                break
++    return {"options": options, "source": source, "donor": donor}
++
++
++def mos_starters(db, code_id, grade, role):
+     ranking = relevance(db, code_id, grade, role, ())
+     scores, reasons, _ = ranking
+-    for fid, jobs in db.execute("""
+-        SELECT feature_id, count(DISTINCT soc_code)
+-        FROM matchable_occupation_features
+-        WHERE soc_code IN (SELECT soc_code FROM military_civilian_links WHERE military_code_id=?)
+-          AND relation NOT IN ('illustrative_interest', 'response_distribution')
+-          AND (value IS NULL OR value>0)
+-        GROUP BY feature_id
++    # Crosswalk evidence: how important each capability is, on average, across the
++    # civilian occupations linked to this MOS. O*NET rates every skill for every
++    # occupation, so counting linked jobs alone ranked skills alphabetically.
++    # Only items that matter in those jobs qualify (mean importance at least
++    # mid-scale, or an association shared by at least half of the jobs).
++    for fid, strength in db.execute("""
++        WITH linked AS (SELECT DISTINCT soc_code FROM military_civilian_links
++                        WHERE military_code_id=? AND soc_code IS NOT NULL),
++        total AS (SELECT count(*) AS n FROM linked)
++        SELECT r.feature_id, avg(MAX(0, (r.value-s.minimum)*1.0/(s.maximum-s.minimum)))
++        FROM occupation_ratings r JOIN scales s USING(scale_id)
++        WHERE r.soc_code IN linked AND r.scale_id='IM' AND s.maximum>s.minimum
++          AND COALESCE(r.recommend_suppress,'N')<>'Y' AND COALESCE(r.not_relevant,'N')<>'Y'
++        GROUP BY r.feature_id HAVING avg(MAX(0, (r.value-s.minimum)*1.0/(s.maximum-s.minimum)))>=0.5
++        UNION ALL
++        SELECT feature_id, count(DISTINCT soc_code)*1.0/(SELECT n FROM total)
++        FROM occupation_features
++        WHERE soc_code IN linked AND relation IN ('software','task_activity','task','emerging_task')
++        GROUP BY feature_id HAVING count(DISTINCT soc_code)*2>=(SELECT n FROM total)
+     """, (code_id,)):
+         if fid not in scores:
+-            scores[fid] = 4 + min(jobs, 20) / 10
+-            reasons[fid] = "Used in civilian occupations linked to your MOS"
++            scores[fid] = 4 + 3 * min(strength, 1)
++            reasons[fid] = "Important in civilian occupations linked to your MOS"
+     options = []
+     for family in SKILL_FAMILIES:
+         if family in ("all", "interests"):
+             continue
+-        # Prefer description evidence, then the MOS civilian crosswalk.
++        # Keep every skill named in the job description (relevance 8+), then
++        # top up thin families from the MOS civilian crosswalk.
+         result = search_skills(db, "", family, strict_family=True, ranking=ranking)
+-        for item in result["options"][:3]:
+-            if item["relevance"] > 0:
+-                options.append(item)
+-    return {"options": options}
++        direct = [item for item in result["options"] if item["relevance"] >= 8]
++        crosswalk = [item for item in result["options"] if 0 < item["relevance"] < 8]
++        options += direct + crosswalk[:max(0, 3 - len(direct))]
++    return options
+ 
+ 
+ def relevance(db, code_id, grade, role, selected):
+--- a/app/app.js
++++ b/app/app.js
+@@ -89,6 +89,8 @@
+     // Older saves held courses globally; preserve their links when upgrading.
+     if (entry.credentials === undefined) entry.credentials = new Map();
+     if (entry.qualifications === undefined) entry.qualifications = new Map();
++    if (entry.dismissedSkills === undefined) entry.dismissedSkills = new Set();
++    if (!(entry.dismissedSkills instanceof Set)) throw new Error("Invalid removed-skill list.");
+     if (entry.courseIds === undefined) entry.courseIds = new Set(
+       [...entry.selections.values()].flatMap((skill) => [...skill.courses || []]));
+     if (!(entry.credentials instanceof Map) || !(entry.qualifications instanceof Map) ||
+@@ -497,6 +499,7 @@
+   if (!manual && !role) { militaryStatus("Choose the job title that this military skill was earned in.", true); return; }
+   if (courseId && role) role.entry.courseIds.add(courseId);
+   const id = item.feature_id || item.id;
++  role?.entry.dismissedSkills?.delete(id);
+   const collection = role && item.category_id === "certifications" ? role.entry.credentials : selections;
+   const existing = collection.get(id);
+   if (existing) {
+@@ -557,6 +560,8 @@
+     const heading = el("div", null, "heading-row");
+     const remove = button("Remove", () => {
+       selections.delete(item.feature_id);
++      // Keep a removed job-code skill from being re-attached when rank or title changes.
++      if (role?.entry) (role.entry.dismissedSkills ??= new Set()).add(item.feature_id);
+       refreshSkills();
+     }, "text-button");
+     remove.setAttribute("aria-label", "Remove " + item.label);
+@@ -1453,7 +1458,7 @@
+     .some((item) => ["self_reported", "verified"].includes(item.status));
+   $("matching").hidden = ((!manual && !hasTitle) || !skillsReady) && !hasCareerSkills;
+   $("role-instruction").textContent = role
+-    ? "Select both MOS and rank to attach up to 3 database skills per category. Review them, remove any you haven’t used, or add others with the search below each category."
++    ? "Choosing an MOS attaches the skills linked to that job code. Adding your rank can add rank-specific duties. Review them, remove any you haven’t used, or add others with the search below each category."
+       : "Add civilian work or general experience skills here. For military skills, record the military job title and MOS first.";
+   renderMilitaryCredentials();
+   $("military-next-actions").hidden = !role;
+@@ -1554,40 +1559,41 @@
+ }
+ 
+ let automaticSkillVersion = 0;
++// Attach the job code's linked skills as soon as an MOS is chosen. Rank is optional;
++// choosing one later adds any rank-specific duties. Skills the user removed stay removed.
+ async function attachAutomaticSkills() {
+   const version = ++automaticSkillVersion;
+   const entry = role?.entry;
+-  const grade = $("grade").value;
+-  if (manual || !entry || !militaryCode || !grade || grade === "unknown") return;
++  const grade = $("grade").value === "unknown" ? "" : $("grade").value;
++  if (manual || !entry || !militaryCode) return;
+   const context = JSON.stringify([militaryCode.military_code_id, grade, role.id]);
+   if (entry.automaticSkillContexts?.includes(context)) return;
+-  militaryStatus("Attaching skills for your MOS and rank…");
+-  const params = new URLSearchParams({mos: militaryCode.military_code_id, grade});
++  militaryStatus("Attaching skills for this job code…");
++  const params = new URLSearchParams({mos: militaryCode.military_code_id});
++  if (grade) params.set("grade", grade);
+   if (role.id !== "custom") params.set("role", role.id);
+   try {
+     const result = await api("/api/skills/automatic?" + params);
+     if (version !== automaticSkillVersion || role?.entry !== entry) return;
+-    const counts = new Map();
+-    for (const item of entry.selections.values()) {
+-      const family = profileSkillFamily(item);
+-      counts.set(family, (counts.get(family) || 0) + 1);
+-    }
++    entry.dismissedSkills ??= new Set();
+     let added = 0;
+     for (const item of result.options) {
+-      if (entry.selections.has(item.id) || (counts.get(item.family) || 0) >= 3 || !canAddSelection(item.id)) continue;
++      if (entry.selections.has(item.id) || entry.dismissedSkills.has(item.id) || !canAddSelection(item.id)) continue;
+       entry.selections.set(item.id, {feature_id: item.id, label: item.label,
+         category_id: item.category_id, family: item.family, status: "self_reported",
+         level: null, direct: true, courses: new Set(), automatic: true, reason: item.reason});
+-      counts.set(item.family, (counts.get(item.family) || 0) + 1);
+       added++;
+     }
+     entry.automaticSkillContexts = [...entry.automaticSkillContexts || [], context];
+     refreshSkills();
+-    militaryStatus(`${added} skills attached. Review each category; remove or add skills below.`);
++    const donor = result.donor ? ` from ${result.donor.branch} ${result.donor.code}, which has the same title` : "";
++    militaryStatus(result.source === "none"
++      ? "No skills are linked to this job code yet. Add the skills you used with the search under each category below."
++      : `${added} skills attached${donor}. They appear under each category below; remove any you didn’t use.`);
+     saveActiveProfile();
+   } catch (error) {
+     if (version !== automaticSkillVersion || role?.entry !== entry) return;
+-    militaryStatus("Skills could not be attached. Choose your rank again to retry, or add skills below. " + error.message, true);
++    militaryStatus("Skills could not be attached. Choose the MOS again to retry, or add skills below. " + error.message, true);
+   }
+ }
+ 
+--- a/tests/test_automatic_skills.py
++++ b/tests/test_automatic_skills.py
+@@ -1,4 +1,4 @@
+-"""Exercise MOS/rank starters against the actual catalog when available."""
++"""Exercise MOS skill attachment against the actual catalog when available."""
+ from collections import Counter
+ from pathlib import Path
+ import unittest
+@@ -6,23 +6,47 @@
+ from src import catalog
+ from src.skill_picker import automatic_skills
+ 
++DATABASE = Path(__file__).resolve().parents[1] / 'storage/matching.sqlite3'
++
+ 
+ class AutomaticSkillsTests(unittest.TestCase):
+-    def test_requires_mos_and_recorded_rank(self):
+-        for code, grade in ((None, 'E5'), ('test', None), ('test', 'unknown')):
++    def test_requires_mos_and_a_valid_rank_if_given(self):
++        for code, grade in ((None, 'E5'), ('', None), ('test', 'X9')):
+             with self.assertRaises(ValueError):
+                 automatic_skills(None, code, grade)
+ 
+-    def test_catalog_starters_are_relevant_unique_and_bounded(self):
+-        database = Path(__file__).resolve().parents[1] / 'storage/matching.sqlite3'
+-        if not database.exists():
++    def catalog(self):
++        if not DATABASE.exists():
+             self.skipTest('Built military catalog is unavailable')
+-        with catalog.connect(database) as db:
+-            result = automatic_skills(db, 'A:enlisted:25B', 'E5')['options']
+-            counts = Counter(item['family'] for item in result)
+-            self.assertEqual(set(counts), {'leadership', 'technical', 'communication',
+-                'problem_solving', 'activities', 'knowledge', 'tools'})
+-            self.assertTrue(all(1 <= count <= 3 for count in counts.values()))
+-            self.assertEqual(len(result), len({item['id'] for item in result}))
+-            self.assertTrue(all(item['relevance'] > 0 and item['reason'] for item in result))
+-            self.assertTrue(any(item['reason'] == 'Linked to your MOS and pay grade' for item in result))
++        return catalog.connect(DATABASE)
++
++    def test_description_skills_are_all_attached_with_or_without_rank(self):
++        with self.catalog() as db:
++            for grade in ('E5', None, 'unknown'):
++                result = automatic_skills(db, 'A:enlisted:25B', grade)
++                options = result['options']
++                self.assertEqual(result['source'], 'description')
++                self.assertEqual(set(Counter(item['family'] for item in options)),
++                                 {'leadership', 'technical', 'communication', 'problem_solving',
++                                  'activities', 'knowledge', 'tools'})
++                self.assertEqual(len(options), len({item['id'] for item in options}))
++                self.assertTrue(all(item['relevance'] > 0 and item['reason'] for item in options))
++            direct = [item for item in automatic_skills(db, 'A:enlisted:25B', 'E5')['options'] if item['relevance'] >= 8]
++            self.assertTrue(direct)
++            self.assertTrue(any(item['reason'] == 'Linked to your MOS and pay grade' for item in direct))
++
++    def test_crosswalk_skills_are_ranked_by_importance_not_alphabet(self):
++        with self.catalog() as db:
++            result = automatic_skills(db, 'N:officer:250', None)  # Judge Advocate General Corps
++            labels = {item['label'] for item in result['options']}
++            self.assertEqual(result['source'], 'crosswalk')
++            self.assertIn('Law and Government', labels)
++            self.assertNotIn('Equipment Maintenance', labels)
++
++    def test_code_without_mappings_borrows_from_same_title(self):
++        with self.catalog() as db:
++            result = automatic_skills(db, 'P:officer:250', None)
++            self.assertEqual(result['source'], 'same_title')
++            self.assertEqual(result['donor']['military_code_id'], 'N:officer:250')
++            self.assertTrue(result['options'])
++            self.assertTrue(all('same job title' in item['reason'] for item in result['options']))
+--- a/tests/test_automatic_skills.cjs
++++ b/tests/test_automatic_skills.cjs
+@@ -16,7 +16,7 @@
+   const options = ['leadership','technical','communication','problem_solving','activities','knowledge','tools']
+     .flatMap(family => Array.from({length:3}, (_,i) => ({id:family+i,label:family+i,family,category_id:'software',relevance:8})));
+   let calls=0;
+-  api = async () => { calls++; return {options}; };
++  api = async () => { calls++; return {options, source:'description'}; };
+   manual=false;
+   role={id:'custom',entry:{selections:new Map()}};
+   selections=role.entry.selections;
+@@ -24,37 +24,39 @@
+   assert.equal(calls,0,'blank assignment stays empty');
+   militaryCode={military_code_id:'A:enlisted:25B'};
+   await attachAutomaticSkills();
+-  assert.equal(calls,0,'MOS alone does not attach skills');
++  assert.equal(calls,1,'choosing an MOS attaches skills without a rank');
++  assert.equal(selections.size,21,'every returned skill is attached');
+   $('grade').value='unknown';
+   await attachAutomaticSkills();
+-  assert.equal(calls,0,'unrecorded rank does not attach skills');
++  assert.equal(calls,1,'an unrecorded rank is the same as no rank');
++  selections.delete('leadership0');
++  role.entry.dismissedSkills=new Set(['leadership0']);
+   $('grade').value='E5';
+   await attachAutomaticSkills();
+-  assert.equal(calls,1);
+-  assert.equal(selections.size,21);
+-  selections.delete('leadership0');
++  assert.equal(calls,2,'a recorded rank fetches rank-specific skills');
++  assert.equal(selections.size,20,'removed skills stay removed when the rank changes');
+   await attachAutomaticSkills();
+-  assert.equal(calls,1,'removed skills stay removed for this MOS/rank');
+-  assert.equal(selections.size,20);
++  assert.equal(calls,2,'the same MOS and rank is fetched once');
+   const saved=decodeState(encodeState(role.entry));
+-  assert.equal(saved.automaticSkillContexts.length,1,'attachment history survives saving');
++  assert.equal(saved.automaticSkillContexts.length,2,'attachment history survives saving');
++  assert.equal(saved.dismissedSkills.has('leadership0'),true,'removed skills survive saving');
+   assert.equal(saved.selections.has('leadership0'),false);
+   $('grade').value='E6';
+   await attachAutomaticSkills();
+-  assert.equal(selections.size,21,'changing rank does not duplicate skills');
++  assert.equal(selections.size,20,'changing rank does not duplicate or restore skills');
+   $('grade').value='E7';
+   let resolve;
+   api=()=>new Promise(done=>{resolve=done;});
+   const pending=attachAutomaticSkills();
+   role={id:'custom',entry:{selections:new Map()}};
+   selections=role.entry.selections;
+-  resolve({options});
++  resolve({options, source:'description'});
+   await pending;
+   assert.equal(selections.size,0,'late responses cannot populate another job');
+   militaryCode=null;
+   $('grade').value='E5';
+   await attachAutomaticSkills();
+   assert.equal(selections.size,0,'rank alone does not attach skills');
+-  console.log('Automatic skill gating, counts, removal, persistence, deduplication, and stale-response checks passed');
++  console.log('MOS-only attachment, all skills, removal memory, persistence, deduplication, and stale-response checks passed');
+ })()
+ `, {document,assert,console,URLSearchParams}).catch(error => {console.error(error);process.exitCode=1;});
+--- a/README.md
++++ b/README.md
+@@ -34,6 +34,12 @@
+   suggests an MOS that can be changed for the assignment, including `00G`.
+   MOS and rank are optional context; changing them preserves the held title and
+   confirmed skills. No school or course is required to record a job or MOS.
++  Choosing an MOS immediately attaches the skills linked to that job code:
++  every skill named in its official description, topped up with the most
++  important skills of the civilian occupations it crosswalks to. Codes with no
++  links of their own borrow from a code with the same exact title. Adding a
++  rank can attach rank-specific duties. Each skill appears under its category
++  with a **Remove** button, and removed skills are not re-attached for that job.
+   Custom titles require at least one confirmed skill
+   before matching. The title search opens suggestions as you type. You can
+   also type a title and select **Next: use this job title** to reveal MOS and

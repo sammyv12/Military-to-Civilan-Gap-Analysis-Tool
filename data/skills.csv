@@ -1,0 +1,28 @@
+skill_id,skill_name,category,user_reported_status
+NET001,Router configuration,Networking,Confirmed
+NET002,Switch configuration,Networking,Confirmed
+NET003,VLAN configuration,Networking,Confirmed
+NET004,IP subnetting,Networking,Confirmed
+NET005,IP routing,Networking,Confirmed
+NET006,Network troubleshooting,Networking,Confirmed
+NET007,Network security / ACL configuration,Network security,Confirmed
+NET008,Network deployment and testing,Networking,Confirmed
+SYS001,Linux command-line administration,Systems,Confirmed
+SYS002,Linux user and permission management,Systems,Confirmed
+SYS003,Linux software installation and updates,Systems,Confirmed
+SYS004,Server installation and setup,Systems,Confirmed
+SYS005,Server administration,Systems,Confirmed
+SUP001,IT helpdesk support,IT support,Confirmed
+SUP002,User account management,Identity and access,Confirmed
+SAT001,Tactical satellite communications,Telecommunications,Confirmed
+SAT002,Tactical satellite dish setup,Telecommunications,Confirmed
+SAT003,Satellite data connectivity,Telecommunications,Confirmed
+RAD001,Radio operations,Telecommunications,Confirmed
+RAD002,Radio over IP,Telecommunications,Confirmed
+RAD003,ISR over IP support,Telecommunications,Confirmed
+OPS001,Command operations network support,IT operations,Confirmed
+LED001,Team leadership,Leadership,Confirmed
+COM001,Technical presentations / briefings,Communication,Confirmed
+TRN001,Technical instruction,Training,Confirmed
+TRN002,Personnel training and mentoring,Training,Confirmed
+SAT004,Satellite communications training,Telecommunications,Confirmed

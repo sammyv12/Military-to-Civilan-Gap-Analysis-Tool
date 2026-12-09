@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School and certification directory · Military Career Match</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/directory.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory-search">Skip to directory search</a>
+  <header class="topbar">
+    <a class="brand" href="/"><svg class="brand-icon" viewBox="0 0 56 56" aria-hidden="true" focusable="false"><path d="M11 41V30h15V17h17m-8-8 8 8-8 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="11" cy="41" r="5" fill="#f4c145"/></svg><span>Military Career Match</span></a>
+    <nav class="header-nav" aria-label="Main navigation"><a href="/">Return to career profile</a></nav>
+  </header>
+  <main>
+    <h1>Explore schools and certifications</h1>
+    <p>Search the full school program and professional certification catalog. Change locations, compare degree options, and contact providers to learn more.</p>
+    <form id="directory-search" class="directory-filters" role="search">
+      <div><label for="school">School or certification organization</label><input id="school" name="school" maxlength="150" placeholder="School or issuer name"></div>
+      <div><label for="q">Program, subject, or certification</label><input id="q" name="q" maxlength="150" placeholder="e.g., nursing or Security+"></div>
+      <div><label for="type">Program type</label><select id="type" name="type"><option value="">All types</option><option value="degree">Degrees</option><option value="academic_certificate">School certificates</option><option value="professional_certification">Professional certifications</option></select></div>
+      <div><label for="degree">Degree level</label><select id="degree" name="degree"><option value="">Any degree or certificate</option><option value="associates">Associate’s</option><option value="bachelors">Bachelor’s</option><option value="masters">Master’s</option><option value="doctorate">Doctorate</option></select></div>
+      <div><label for="zip">US ZIP code</label><input id="zip" name="zip" inputmode="numeric" maxlength="10" pattern="[0-9]{5}(-[0-9]{4})?" placeholder="Leave blank for nationwide"></div>
+      <div><label for="zip_scope">ZIP search area</label><select id="zip_scope" name="zip_scope"><option value="exact">Exact five-digit ZIP</option><option value="region">Same three-digit ZIP region</option></select></div>
+      <div><label for="delivery">Delivery</label><select id="delivery" name="delivery"><option value="">Any delivery format</option><option value="online">Fully distance-deliverable options</option><option value="onsite">On-site coursework required</option></select></div>
+      <div><label for="school_type">School type</label><select id="school_type" name="school_type"><option value="">All schools and issuers</option><option value="degree_granting">Degree-granting schools</option><option value="other">Other training institutions</option></select></div>
+      <div id="job-filter" class="directory-wide" hidden><label class="directory-job"><input id="limit-job" type="checkbox"> Limit school programs to this job’s subjects</label><p id="job-context" class="muted hint"></p></div>
+      <p class="muted hint directory-wide">ZIP and delivery filters apply to school programs. Clear them and turn off the job-subject filter to search all professional certifications; their locations and delivery formats are not structured in this catalog.</p>
+      <div class="actions directory-wide"><button type="submit">Search directory</button><button id="reset-directory" type="button" class="secondary">Clear all filters</button></div>
+    </form>
+    <section class="directory-results" aria-labelledby="directory-title">
+      <h2 id="directory-title">Directory results</h2>
+      <p id="directory-status" role="status" aria-live="polite"></p>
+      <div id="directory-results"></div>
+      <nav id="directory-pagination" class="actions" aria-label="Directory result pages"></nav>
+    </section>
+    <footer class="site-footer"><p>School programs: IPEDS 2023–24; institution contacts: 2024–25. Professional certifications come from the supplied directory snapshot. Confirm current offerings, admissions, delivery, costs, and licensing eligibility with providers. Directory exploration does not establish a job qualification.</p></footer>
+  </main>
+</body>
+</html>
