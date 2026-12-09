@@ -81,7 +81,8 @@ contribution_ji = salience_ji * adequacy_ji
 group_score_gj = 100 * sum(priority_i * contribution_ji) / sum(priority_i)
 relevance_j = sum(group_weight_g * group_score_gj) / sum(active_group_weight_g)
 coverage_j = 100 * sum(importance_k * adequacy_jk for held k) / sum(importance_k)
-score_j = (1 - c) * relevance_j + c * coverage_j      # c = coverage share, default 0.5
+skill_score_j = (1 - c) * relevance_j + c * coverage_j  # c = coverage share, default 0.5
+score_j = skill_score_j * experience_multiplier_j       # 1 when experience is unassessed; see below
 ```
 
 **Coverage (added December 2, 2026, `career-matching-v3`).** Relevance alone
@@ -151,7 +152,42 @@ If an accepted field is mandatory, a failed check is clearly flagged;
 other skills cannot erase the requirement. No automatic judgment of “related”
 is made from text similarity between degree names. A professional credential
 must use its own source-backed criterion. Related experience years must be
-entered for the particular target SOC; total military tenure is not substituted.
+entered for the particular target SOC; total military tenure is not substituted
+in that mandatory checklist.
+
+### Experience adjustment in discovery (added December 9, 2026, `career-matching-v4`)
+
+Skills alone ranked Chief Executives first for the Marcus Lee demo (a 91B
+mechanic turned 92Y supply team lead), because his leadership skills overlap a
+chief executive's rated profile. Real executive roles also expect many years of
+related experience at that level, so discovery now compares work history with
+the experience each occupation typically needs:
+
+```
+typical_years_j  = median of O*NET RW (element 3.A.1) responses for j,
+                   at each category's lower bound ("Over 10 years" -> 10);
+                   occupations without RW ratings use their Job Zone's median
+qualifying_years = sum over jobs of years * credit
+credit           = 1 if the job's responsibility reaches j's level, else 0.5
+fit_j            = min(1, qualifying_years / typical_years_j)
+score_j          = skill_score_j * (1 - e * (1 - fit_j))   # e = experience share, default 0.5
+```
+
+The responsibility level comes from the SOC: top executives (11-1000) need
+`executive`, other management occupations (11-xxxx) need `manager`, and
+first-line supervisors need `lead`; other occupations accept years at any level.
+Years the user enters for a specific target (`related_experience_years_by_soc`)
+replace the estimate for that target. If no job has years entered, experience is
+unassessed and the score is unchanged, so missing data is never a penalty.
+The half credit, the SOC-based levels and the 0.5 share are product hypotheses
+like the weights; `--experience-share 0` (or `experience_share=0`) turns the
+adjustment off. Results report `skill_score`, `experience` (typical, total and
+qualifying years, fit, status and multiplier) and `experience_share`.
+
+With 4 years as a junior 91B and 5 as a 92Y team lead, Marcus has 4.5 qualifying
+years for a role whose typical requirement is 10, so Chief Executives drops from
+first (52.3) to 37.9 and Security Managers (51.4) becomes his top match. The
+other demo profiles keep the same top career.
 
 Mandatory checks remain visible independently of relevance. A missing mandatory
 qualification does not hide the occupation from someone exploring retraining.

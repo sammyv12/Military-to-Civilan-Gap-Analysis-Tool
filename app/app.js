@@ -83,7 +83,7 @@ function decodeState(value) {
 
 function captureState() {
   return encodeState({
-    fields: Object.fromEntries(["name", "branch", "grade", "custom-title", "role-scope",
+    fields: Object.fromEntries(["name", "branch", "grade", "custom-title", "role-scope", "role-years",
       "degree", "degree-field", "course-branch", "category", "zip-code"].map((id) => [id, $(id).value])),
     manualSelections, roleSelections, credentials, completedCourses, targets, savedMatches,
     militaryCode, militaryTitles, role: role ? {id: role.id, label: role.label,
@@ -158,9 +158,10 @@ function restoreState(encoded) {
     selectOptions($("grade"), rankOptions(militaryCode?.personnel_category));
     $("zip-code").value = "";
     for (const [id, value] of Object.entries(state.fields)) {
-      if (["name", "branch", "grade", "custom-title", "role-scope", "degree", "degree-field", "course-branch", "category", "zip-code"].includes(id)) $(id).value = value;
+      if (["name", "branch", "grade", "custom-title", "role-scope", "role-years", "degree", "degree-field", "course-branch", "category", "zip-code"].includes(id)) $(id).value = value;
     }
     role = state.role ? {...state.role, entry: roleSelections.get(state.role.key)} : null;
+    $("role-years").value = role?.entry.years ?? "";
     if (role) {
       role.entry.skillLoading = false;
       Object.assign(role.entry, {roleId: role.id, label: role.label, code: militaryCode,
@@ -920,7 +921,9 @@ function profilePayload() {
       feature_id, status, ...(level == null ? {} : {level, scale_id: "LV"})
     })),
     listing_assessments: listingAnswers,
-    related_experience_years_by_soc: experienceYears
+    related_experience_years_by_soc: experienceYears,
+    work_experience: [...roleSelections.values()].map((entry) => ({
+      years: entry.years ?? null, responsibility: entry.scope || null}))
   };
   if ($("degree").value) {
     profile.education = {level: $("degree").value, field: degreeNeedsField() ? $("degree-field").value.trim() || null : null};
@@ -964,6 +967,20 @@ function roleMetadata(entry, key) {
   };
 }
 
+function yearsLabel(years) {
+  return years == null ? "" : `${years} ${years === 1 ? "year" : "years"}`;
+}
+
+// Years in the job being edited; blank or invalid entries are left unassessed.
+function setRoleYears() {
+  if (!role) return;
+  const value = $("role-years").value.trim();
+  const years = Number(value);
+  role.entry.years = value !== "" && Number.isFinite(years) && years >= 0 && years <= 70 ? years : null;
+  updateSteps();
+  invalidate();
+}
+
 function renderCareerHistory() {
   $("career-history").hidden = !roleSelections.size;
   const host = $("career-roles");
@@ -972,7 +989,7 @@ function renderCareerHistory() {
     const info = roleMetadata(entry, key);
     const row = el("div", null, "selection");
     row.append(el("strong", entry.title || info.label || "Untitled job"),
-      el("p", [info.branch, info.code?.code, info.grade, `${entry.selections.size} skills`,
+      el("p", [info.branch, info.code?.code, info.grade, yearsLabel(entry.years), `${entry.selections.size} skills`,
         `${entry.credentials?.size || 0} military certificates`, `${entry.qualifications?.size || 0} qualifications`,
         `${entry.courseIds?.size || 0} courses`].filter(Boolean).join(" · "), "muted hint"));
     const actions = el("div", null, "actions");
@@ -1001,7 +1018,7 @@ function editCareerRole(key) {
   state.skillsReady = true;
   state.role = {id: info.id, label: info.label, key};
   Object.assign(state.fields, {branch: info.branch, grade: info.grade,
-    "custom-title": entry.title, "role-scope": entry.scope});
+    "custom-title": entry.title, "role-scope": entry.scope, "role-years": entry.years ?? ""});
   restoreState(encodeState(state));
   invalidate();
 }
@@ -1241,6 +1258,27 @@ function qualificationResources(result, listing = null) {
   return section;
 }
 
+// Plain-language comparison of the user's years with the career's typical experience.
+function experienceNote(experience) {
+  if (!experience || experience.typical_years == null) return "";
+  const typical = experience.typical_years >= 1 ? yearsLabel(experience.typical_years)
+    : experience.typical_years > 0 ? "less than a year" : "no prior experience";
+  const basis = experience.typical_years_basis === "job_zone_median"
+    ? "for its preparation level (O*NET Job Zone)" : "of related work (O*NET)";
+  const level = {executive: "executive", manager: "manager", lead: "team lead"}[experience.responsibility_level];
+  if (experience.status === "unassessed") {
+    return `This career typically asks for ${experience.typical_years > 0 ? "at least " : ""}${typical} ${basis}. ` +
+      "Add years to each job in your profile to include experience in the match score.";
+  }
+  const have = experience.qualifying_basis === "user_report_for_target"
+    ? `you reported ${yearsLabel(experience.qualifying_years)} for this career`
+    : `you have ${yearsLabel(experience.qualifying_years)} that count` +
+      (level ? ` (years below ${level} level count half)` : "");
+  const effect = experience.status === "met" ? "Experience is not reducing this score."
+    : `Match score reduced by ${pct((1 - experience.multiplier) * 100)} for the experience gap.`;
+  return `Typically needs ${experience.typical_years > 0 ? "at least " : ""}${typical} ${basis}; ${have}. ${effect}`;
+}
+
 function careerCard(result) {
   const card = el("article", null, "result");
   card.append(el("h3", result.title));
@@ -1249,12 +1287,15 @@ function careerCard(result) {
     metric(pct(result.coverage_pct), "Skill coverage"),
     metric(pct(result.relevance_score), "Profile relevance"));
   card.append(measures, scoreBar(result.score, "Match score"));
+  const experience = experienceNote(result.experience);
+  if (experience && result.experience.status === "below_typical") card.append(el("p", experience, "hint"));
   const details = el("details");
   const share = Math.round((result.coverage_share ?? 0) * 100);
   details.append(el("summary", "Score breakdown"), el("p", result.description),
     el("p", `Match score combines profile relevance (${100 - share}%) with skill coverage (${share}%). ` +
       "Skill coverage is the share of this job's important skills, knowledge, and activities that you hold. " +
       `Evidence coverage, including skills marked not held: ${pct(result.assessment.assessed_importance_coverage_pct)}.`, "muted"));
+  if (experience) details.append(el("p", experience, "muted"));
   const groups = el("div", null, "pills");
   for (const [name, group] of Object.entries(result.groups)) {
     groups.append(el("span", names(name) + " · " + group.points.toFixed(1) + " points", "pill"));
@@ -1535,6 +1576,7 @@ function updateSteps() {
   $("custom-step").hidden = !customRole;
   const hasProfile = manual || hasTitle || customRole;
   $("scope-step").hidden = !hasTitle && !customRole;
+  $("years-step").hidden = !hasTitle && !customRole;
   $("evidence-step").hidden = !hasProfile || !skillsReady;
   $("matching").hidden = !searchStarted || !profileReadyToSearch();
   $("role-instruction").textContent = role
@@ -1558,6 +1600,7 @@ function resetRole() {
   $("custom-title").value = "";
   $("military-qualification-name").value = "";
   $("role-scope").value = "";
+  $("role-years").value = "";
   $("scope-description").hidden = true;
   $("military-results").replaceChildren();
   $("suggestion-step").hidden = true;
@@ -1744,7 +1787,7 @@ function chooseRole(title) {
     $("grade").value = "";
   } else if (!militaryCode) selectOptions($("grade"), rankOptions());
   const key = crypto.randomUUID();
-  roleSelections.set(key, {selections: new Map(), scope: "", title: "", roleId: title.id,
+  roleSelections.set(key, {selections: new Map(), scope: "", years: null, title: "", roleId: title.id,
     credentials: new Map(), qualifications: new Map(), courseIds: new Set(),
     label: title.label, code: militaryCode, grade: $("grade").value,
     branch: $("branch").value, titles: militaryTitles});
@@ -1753,6 +1796,7 @@ function chooseRole(title) {
   skillsReady = true;
   $("custom-title").value = role.entry.title;
   $("role-scope").value = role.entry.scope;
+  $("role-years").value = role.entry.years ?? "";
   updateScope();
   $("role-selection").textContent = title.label;
   $("role-selection").hidden = title.id === "custom";
@@ -2011,9 +2055,13 @@ function renderReview() {
   if ($("zip-code").value.trim()) row("ZIP code", $("zip-code").value.trim());
   const jobs = [...roleSelections].map(([key, entry]) => {
     const info = roleMetadata(entry, key);
-    return [entry.title || info.label || "Untitled job", info.code?.code].filter(Boolean).join(" · ");
+    return [entry.title || info.label || "Untitled job", info.code?.code, yearsLabel(entry.years)].filter(Boolean).join(" · ");
   });
   row("Military jobs", jobs.length ? jobs.join("; ") : manual ? "Civilian skills only" : "None recorded");
+  const years = [...roleSelections.values()].map((entry) => entry.years).filter((value) => value != null);
+  if (roleSelections.size) row("Years of experience", years.length
+    ? yearsLabel(years.reduce((sum, value) => sum + value, 0)) + (years.length < roleSelections.size ? " · some jobs have no years entered" : "")
+    : "Not entered · career matches will not consider experience");
   const combined = [...combinedCareerSkills().values()];
   const held = combined.filter((item) => ["self_reported", "verified"].includes(item.status));
   row("Skills and certificates", `${held.length} held` + (combined.length > held.length ? ` · ${combined.length - held.length} not held or not assessed` : ""));
@@ -2404,6 +2452,7 @@ async function start() {
       invalidate();
     });
     $("role-scope").addEventListener("change", updateScope);
+    $("role-years").addEventListener("input", setRoleYears);
     $("manual").addEventListener("click", () => { enterManual(); showMode("discover"); });
     $("degree").addEventListener("change", () => { updateDegreeField(); invalidate(); });
     $("degree-field").addEventListener("input", () => { earnedStatus(); invalidate(); });

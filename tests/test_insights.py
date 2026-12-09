@@ -27,13 +27,16 @@ class ReadinessTests(unittest.TestCase):
 def demo_payload(profile):
     state = json.loads(profile["state"])
     held = {}
+    jobs = []
     for _, entry in state["roleSelections"]["entries"]:
         for fid, _ in entry["selections"]["entries"] + entry["credentials"]["entries"]:
             held[fid] = True
+        jobs.append({"years": entry.get("years"), "responsibility": entry.get("scope") or None})
     for fid, _ in state["credentials"]["entries"]:
         held[fid] = True
     return {"selections": [{"feature_id": fid, "status": "self_reported"} for fid in held],
-            "education": {"level": state["fields"]["degree"], "field": state["fields"]["degree-field"] or None}}
+            "education": {"level": state["fields"]["degree"], "field": state["fields"]["degree-field"] or None},
+            "work_experience": jobs}
 
 
 def demo_payload_ids(profile):
@@ -104,6 +107,24 @@ class InsightsCatalogTests(unittest.TestCase):
             for variant in VARIANTS:
                 self.assertNotEqual(tops[variant["key"]], best(variant["base"]), variant["name"])
             self.assertEqual(len(set(tops.values())), len(tops))
+
+    def test_years_of_experience_keep_executive_roles_from_leading_marcus(self):
+        """Marcus (4 years as a junior mechanic, 5 as a supply team lead) once matched Chief Executives first."""
+        from src.catalog import connect
+        from src.career_matching import CareerMatcher
+        store = json.loads((ROOT / "examples" / "demo_profiles.json").read_text(encoding="utf-8"))
+        marcus = next(p for p in store["profiles"] if p["demo"] == "mechanic-to-supply")
+        payload = demo_payload(marcus)
+        self.assertEqual([job["years"] for job in payload["work_experience"]], [4, 5])
+        with connect(DEFAULT_DATABASE) as db:
+            without = CareerMatcher(db, {**payload, "work_experience": []}).rank(1, 0)["results"][0]
+            self.assertEqual(without["soc_code"], "11-1011.00")
+            ranked = CareerMatcher(db, payload).rank(10, 0)["results"]
+            self.assertNotIn("11-1011.00", [r["soc_code"] for r in ranked])
+            ceo = CareerMatcher(db, payload).compare("11-1011.00", include_gaps=False)["experience"]
+            self.assertEqual(ceo["typical_years"], 10)
+            self.assertEqual(ceo["qualifying_years"], 4.5)
+            self.assertEqual(ceo["status"], "below_typical")
 
 
 if __name__ == "__main__":

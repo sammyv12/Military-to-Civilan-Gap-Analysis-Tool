@@ -104,6 +104,11 @@
             <p class="muted hint">Required with an MOS: it sets which skill level of the MOS (for example apprentice, journeyman or craftsman) adds its skills.</p>
             <p id="scope-description" class="muted hint" hidden></p>
           </div>
+          <div id="years-step" class="step" hidden>
+            <label for="role-years">Years in this job (optional)</label>
+            <input id="role-years" type="number" min="0" max="70" step="0.5" inputmode="decimal" placeholder="e.g., 4" aria-describedby="years-hint">
+            <p id="years-hint" class="muted hint">Matching compares your years of work with the related experience a career typically needs. Management and executive careers count years at a lower responsibility level at half credit.</p>
+          </div>
           <p id="military-status" class="status" role="status" hidden></p>
           <div class="actions"><button id="manual" type="button" class="text-button">Use civilian skills only (no military career)</button></div>
         </section>
