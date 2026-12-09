@@ -29,3 +29,6 @@ desktop.ini
 
 # Cleanup staging folder (not part of the project)
 _removed-unused/
+
+# Local deck backups
+presentation/*.backup-*.pptx
